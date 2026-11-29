@@ -1,0 +1,719 @@
+{
+  "date": "2026-11-28",
+  "alerts": [],
+  "items": [
+    {
+      "date_basis": "published_at",
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=RTbwIiqkmEk",
+      "author_masked": "M***",
+      "text_th": "【🔴Play Together】วันนี้ไม่เจ็บข้อมือแล้ว เล็ทสุโก!!! | Mellowlop",
+      "text_vn": "【🔴Play Together】Hôm nay hết đau cổ tay rồi, quẩy thôi!!! | Mellowlop",
+      "text_en": "【🔴Play Together】My wrist doesn’t hurt today, let’s go!!! | Mellowlop",
+      "summary_vn": "VTuber Thái Mellowlop livestream Play Together trở lại sau thời gian đau cổ tay.",
+      "summary_en": "Thai VTuber Mellowlop livestreams Play Together again after a wrist injury break.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "20:02 28/11 (bắt đầu livestream 2026-11-28T13:02:28Z)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "livestream",
+        "creator"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Views: 116"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-a1c734404c153704",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "engagement": {
+        "reactions": [
+          "Views: 1001"
+        ],
+        "comment_count": 4
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713052821523942677",
+      "author_masked": "P***",
+      "text_th": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG",
+      "text_vn": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (video không có chú thích, chỉ hashtag)",
+      "text_en": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (no caption, hashtags only)",
+      "summary_vn": "Video creator trong chiến dịch #PTGCREATORTH, tiếp tục khoe nhân vật \"bạn gái\" trong game.",
+      "summary_en": "Creator video in the #PTGCREATORTH campaign, again showing the in-game \"girlfriend\" character.",
+      "published_label": "10:04 28/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "creator",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-989c6cc296eba8eb",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "engagement": {
+        "reactions": [
+          "Views: 1191"
+        ],
+        "comment_count": 7
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713095025210445076",
+      "author_masked": "P***",
+      "text_th": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG",
+      "text_vn": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (video không có chú thích, chỉ hashtag)",
+      "text_en": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (no caption, hashtags only)",
+      "summary_vn": "Video creator trong chiến dịch #PTGCREATORTH, tiếp tục khoe nhân vật \"bạn gái\" trong game.",
+      "summary_en": "Creator video in the #PTGCREATORTH campaign, again showing the in-game \"girlfriend\" character.",
+      "published_label": "12:47 28/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "creator",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-645a3f82bdd6499a",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "engagement": {
+        "reactions": [
+          "Views: 901"
+        ],
+        "comment_count": 3
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713189399336340757",
+      "author_masked": "P***",
+      "text_th": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG",
+      "text_vn": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (video không có chú thích, chỉ hashtag)",
+      "text_en": "#PTGCREATORTH #PLAYTOGETHER #PLAYTOGETHERVNG (no caption, hashtags only)",
+      "summary_vn": "Video creator trong chiến dịch #PTGCREATORTH, tiếp tục khoe nhân vật \"bạn gái\" trong game.",
+      "summary_en": "Creator video in the #PTGCREATORTH campaign, again showing the in-game \"girlfriend\" character.",
+      "published_label": "18:54 28/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "creator",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-e55c45beef7e1763",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713052821523942677?comment_id=7713111186783781638",
+      "author_masked": "k***",
+      "text_th": "แฟนพี่ปากแดงสวยมาก",
+      "text_vn": "Bạn gái anh môi đỏ đẹp quá.",
+      "text_en": "Your girlfriend’s red lips look so pretty.",
+      "summary_vn": "Khen nhân vật \"bạn gái\" trong video môi đỏ, rất đẹp.",
+      "summary_en": "Compliments the \"girlfriend\" character’s red lips.",
+      "published_label": "13:51 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-06a6e0171f48dfe1",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713052821523942677?comment_id=7713091745190757141",
+      "author_masked": "s***",
+      "text_th": "ขาวจัดหมวยด้วยอะขอได้มะอะแฟนพี่อะ😂😂",
+      "text_vn": "Trắng trẻo lại kiểu gái Hoa nữa, cho em xin bạn gái anh được không 😂😂",
+      "text_en": "So fair and cute-looking, can I have your girlfriend? 😂😂",
+      "summary_vn": "Đùa xin \"bạn gái\" nhân vật của creator vì quá xinh.",
+      "summary_en": "Jokingly asks for the creator’s in-game \"girlfriend\" because she is so pretty.",
+      "published_label": "12:35 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-406180f20cfa4140",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713095025210445076?comment_id=7713112020287456006",
+      "author_masked": "k***",
+      "text_th": "เอาที่สวยมากแต่ใน รีโพสต์มีแต่รูปแตงโมเบิ้มๆ",
+      "text_vn": "Muốn xem cái thật đẹp mà trong mục đăng lại toàn ảnh dưa hấu to bự (?)",
+      "text_en": "Wanted the really pretty one, but the reposts are all big watermelon pictures (?)",
+      "summary_vn": "Bình luận đùa về mục đăng lại của creator, ý không rõ.",
+      "summary_en": "Joking comment about the creator’s reposts; meaning unclear.",
+      "published_label": "13:54 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "đùa"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-34e1c351f872d526",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713189399336340757?comment_id=7713218662228689685",
+      "author_masked": "a***",
+      "text_th": "เห็นหน้าแฟนพี่ถึงกับพูดคำว่า หะ",
+      "text_vn": "Thấy mặt bạn gái anh mà phải thốt lên \"hả?\"",
+      "text_en": "Seeing your girlfriend’s face made me go \"huh?\"",
+      "summary_vn": "Bất ngờ khi thấy khuôn mặt nhân vật \"bạn gái\".",
+      "summary_en": "Surprised by the \"girlfriend\" character’s face.",
+      "published_label": "20:48 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "ngoại hình nhân vật",
+        "đùa"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-9bf540ff41360b41",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713189399336340757?comment_id=7713211578275562261",
+      "author_masked": "b***",
+      "text_th": "ตอนผมเห็นแฟนพี่ผมเกือบเป็นลมเลย",
+      "text_vn": "Lúc thấy bạn gái anh em suýt ngất luôn.",
+      "text_en": "When I saw your girlfriend I almost fainted.",
+      "summary_vn": "Đùa rằng nhân vật \"bạn gái\" đẹp tới mức suýt ngất.",
+      "summary_en": "Jokes that the \"girlfriend\" character nearly made them faint.",
+      "published_label": "20:20 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "ngoại hình nhân vật",
+        "đùa"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-85bc8da996025b4e",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713071768449106695",
+      "author_masked": "h***",
+      "text_th": "แฟนพี่น่ารักโครตตตตตตตตตตตตต",
+      "text_vn": "Bạn gái anh dễ thương cực kỳ luôn.",
+      "text_en": "Your girlfriend is sooo cute.",
+      "summary_vn": "Khen nhân vật \"bạn gái\" rất dễ thương.",
+      "summary_en": "Says the \"girlfriend\" character is super cute.",
+      "published_label": "11:17 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-52ce7adcf8e72015",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713084399542616853",
+      "author_masked": "t***",
+      "text_th": "หนูเห็นแต่ลิง",
+      "text_vn": "Em chỉ thấy con khỉ thôi.",
+      "text_en": "I only see a monkey.",
+      "summary_vn": "Trêu nhân vật \"bạn gái\" trông như con khỉ.",
+      "summary_en": "Teases that the \"girlfriend\" character looks like a monkey.",
+      "published_label": "12:07 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-b9786df6106a9985",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713111448277156609",
+      "author_masked": "u***",
+      "text_th": "หนูไม่เคยเลยค่ะคุณแจ๊สหน่อยได้ไหมกดตรงปุ่มเลยหรอ",
+      "text_vn": "Em chưa làm bao giờ, chỉ em với được không, bấm vào nút đó luôn hả?",
+      "text_en": "I’ve never done this, can you show me? Do I just press that button?",
+      "summary_vn": "Người xem hỏi cách làm theo video, có phải chỉ cần bấm nút không.",
+      "summary_en": "Viewer asks how to do what is shown in the video, and whether it’s just pressing a button.",
+      "published_label": "13:51 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "hướng dẫn"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "id": "tiktok-c15a2e48a2b771d4",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713113321172845330",
+      "author_masked": "f***",
+      "text_th": "จีบแฟนพี่",
+      "text_vn": "Tán bạn gái anh nè.",
+      "text_en": "Hitting on your girlfriend.",
+      "summary_vn": "Đùa muốn tán nhân vật \"bạn gái\" của creator.",
+      "summary_en": "Jokes about flirting with the creator’s \"girlfriend\" character.",
+      "published_label": "13:59 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "đùa"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-51671cff085e582a",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713159498827711233",
+      "author_masked": "c***",
+      "text_th": "หนูเห็นแฟนพี่แล้วสลบเลยค่ะสวยมาก",
+      "text_vn": "Em thấy bạn gái anh mà xỉu luôn, đẹp quá.",
+      "text_en": "I saw your girlfriend and passed out, she’s so pretty.",
+      "summary_vn": "Khen nhân vật \"bạn gái\" đẹp tới mức \"xỉu\".",
+      "summary_en": "Says the \"girlfriend\" character is so pretty they \"passed out\".",
+      "published_label": "16:58 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-08a88c99e8997ec4",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713177236359463688",
+      "author_masked": "w***",
+      "text_th": "เเฟนพี่ปากเเดงเด็กมาก",
+      "text_vn": "Bạn gái anh môi đỏ, trông trẻ con quá.",
+      "text_en": "Your girlfriend has red lips and looks really young.",
+      "summary_vn": "Nhận xét nhân vật \"bạn gái\" môi đỏ, trông trẻ.",
+      "summary_en": "Remarks that the \"girlfriend\" character has red lips and looks young.",
+      "published_label": "18:07 28/11 (theo ID bình luận)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-f1ae63b2c8feecbc",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713179795789906708",
+      "author_masked": "3***",
+      "text_th": "พี่ขอแฟนพี่ได้ไหม🥰🥰",
+      "text_vn": "Anh ơi cho em xin bạn gái anh được không 🥰🥰",
+      "text_en": "Can I have your girlfriend? 🥰🥰",
+      "summary_vn": "Đùa xin \"bạn gái\" nhân vật của creator.",
+      "summary_en": "Jokingly asks for the creator’s in-game \"girlfriend\".",
+      "published_label": "18:17 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-692d9e71a3372cc1",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713181272898503432",
+      "author_masked": "f***",
+      "text_th": "แฟนพี่สวยมากกูเล่นกันนะ",
+      "text_vn": "Bạn gái anh đẹp quá, tao chơi chung nha.",
+      "text_en": "Your girlfriend is so pretty, let’s play together.",
+      "summary_vn": "Khen nhân vật \"bạn gái\" đẹp và rủ chơi cùng.",
+      "summary_en": "Compliments the \"girlfriend\" character and asks to play together.",
+      "published_label": "18:23 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "social",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-dd096d7a38531a3d",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "engagement": {
+        "reactions": [
+          "Like: 1"
+        ],
+        "comment_count": null
+      },
+      "link": "https://www.tiktok.com/@playtogetherth.official/video/7712022376824818945?comment_id=7713032975235613461",
+      "author_masked": "F***",
+      "text_th": "พี่แป้งกะบะซิ่งของจริง",
+      "text_vn": "Chị Paeng đúng là dân chạy xe bán tải chính hiệu.",
+      "text_en": "P’Paeng is a real pickup-truck speed racer.",
+      "summary_vn": "Bình luận đùa về creator khách mời trong video quảng bá xe tuk tuk / đảo Kaia của kênh chính thức.",
+      "summary_en": "Joking comment about a guest creator in the official tuk-tuk / Kaia island promo video.",
+      "published_label": "08:47 28/11 (theo ID bình luận)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "xe tuk tuk"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "id": "tiktok-1735d69b0a743869",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-28T23:47:01.969Z"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-11-28.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 18,
+    "noise": 0,
+    "by_source": {
+      "YouTube": 1,
+      "TikTok": 17
+    },
+    "by_sentiment": {
+      "Positive": 12,
+      "Neutral": 6,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Other": 17,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+    },
+    "by_segment": {
+      "unknown": 18
+    },
+    "nss": 66.7,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

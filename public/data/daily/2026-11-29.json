@@ -1,0 +1,455 @@
+{
+  "date": "2026-11-29",
+  "alerts": [],
+  "items": [
+    {
+      "date_basis": "published_at",
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=O1n9P9IHWI4",
+      "author_masked": "T***",
+      "text_th": "ไอเท็มกิจกรรมล่าสมบัติ(ชุดน้ำแข็งแข็งโป๊ก) #playtogethervng #playtogetherth #playtogether",
+      "text_vn": "Vật phẩm sự kiện săn kho báu (bộ đồ băng đông cứng ngắc) #playtogethervng #playtogetherth #playtogether",
+      "text_en": "Treasure hunt event items (the frozen-solid ice outfit) #playtogethervng #playtogetherth #playtogether",
+      "summary_vn": "Creator Teddy Chanelplay giới thiệu vật phẩm sự kiện săn kho báu mùa đông, gồm bộ đồ băng đông cứng.",
+      "summary_en": "Creator Teddy Chanelplay shows the winter treasure hunt event items, including the frozen ice outfit.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "12:32 29/11 (publishDate 2026-11-28T21:32:43-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "đào kho báu",
+        "trang phục",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 97"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-761392f23622c41d",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=vnTMfnaxMvw",
+      "author_masked": "T***",
+      "text_th": "Play Together : กิจกรรมล่าสมบัติ(ชุดน้ำแข็งแข็งโป๊ก)✓แช่แข็งตัวเอง✓น่ารัก#playtogether#playtogether",
+      "text_vn": "Play Together: Sự kiện săn kho báu (bộ đồ băng đông cứng ngắc) ✓ tự đóng băng bản thân ✓ dễ thương #playtogether",
+      "text_en": "Play Together: Treasure hunt event (frozen-solid ice outfit) ✓ freeze yourself ✓ cute #playtogether",
+      "summary_vn": "Video dài của Teddy Chanelplay chơi sự kiện săn kho báu, khoe bộ đồ băng có hiệu ứng tự đóng băng, khen dễ thương.",
+      "summary_en": "Teddy Chanelplay's full video playing the treasure hunt event and showing the cute ice outfit that freezes your character.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "12:20 29/11 (publishDate 2026-11-28T21:20:46-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "đào kho báu",
+        "trang phục",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 13"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-28370df7c39baea9",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=XdzZuqOyKVY",
+      "author_masked": "R***",
+      "text_th": "Play Together ขุดตามหาสมบัติกล่องทองคําต้อนรับฤดูหนาว #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "text_vn": "Play Together: Đào tìm rương kho báu vàng chào đón mùa đông #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "text_en": "Play Together: Digging for the golden treasure chest to welcome winter #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "summary_vn": "Creator Rubycia đào tìm rương kho báu vàng trong sự kiện mùa đông.",
+      "summary_en": "Creator Rubycia digs for the golden treasure chest in the winter event.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "10:39 29/11 (publishDate 2026-11-28T19:39:04-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "đào kho báu",
+        "sự kiện",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 46"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-a99da4c6f8691fe2",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@teddychanel/video/7713461918392012053",
+      "author_masked": "T***",
+      "text_th": "ไอเท็มกิจกรรมล่าสมบัติ(ชุดน้ำแข็งแข็งโป๊ก)#PTGCreator #PlayTogether #PlayTogetherVNG #playtogethetTH",
+      "text_vn": "Vật phẩm sự kiện săn kho báu (bộ đồ băng đông cứng ngắc) #PTGCreator #PlayTogether #PlayTogetherVNG #playtogetherTH",
+      "text_en": "Treasure hunt event items (the frozen-solid ice outfit) #PTGCreator #PlayTogether #PlayTogetherVNG #playtogetherTH",
+      "summary_vn": "Teddy Chanelplay đăng bản TikTok giới thiệu vật phẩm sự kiện săn kho báu mùa đông.",
+      "summary_en": "Teddy Chanelplay posts a TikTok version showing the winter treasure hunt event items.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "12:31 29/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "đào kho báu",
+        "trang phục",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 84"
+        ],
+        "comment_count": 2
+      },
+      "id": "tiktok-30f9824836387b13",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@teddychanel/video/7713461918392012053?comment_id=7713466193222353685",
+      "author_masked": "O***",
+      "text_th": "คุณช่วยรับฉันเป็นเพื่อนหน่อยได้ไหม ฉันอยากลองมีประสบการณ์การเป็นพาร์ทเนอร์ดู ขอร้องนะ 🥺 [redacted]",
+      "text_vn": "Bạn nhận mình làm bạn được không? Mình muốn thử cảm giác có partner (cặp đôi) trong game, xin đó 🥺 [redacted]",
+      "text_en": "Could you add me as a friend? I want to try having a partner in the game, please 🥺 [redacted]",
+      "summary_vn": "Người chơi xin creator kết bạn để thử làm cặp đôi (partner) trong game.",
+      "summary_en": "A player asks the creator to add them as a friend so they can try being in-game partners.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "12:48 29/11 (create_time)",
+      "sentiment": "Neutral",
+      "intent": "social",
+      "keywords": [
+        "tìm bạn",
+        "cặp đôi"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "engagement": {
+        "reactions": [
+          "Like: 1"
+        ],
+        "comment_count": 1
+      },
+      "id": "tiktok-e3b7aa4c73084414",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@playtogetherth.official/video/7712022376824818945?comment_id=7713600677617271572",
+      "author_masked": "H***",
+      "text_th": "พี่แป้งแต่งงานหน่อย",
+      "text_vn": "Chị Paeng cưới (trong game) đi mà.",
+      "text_en": "Paeng, please get married (in the game)!",
+      "summary_vn": "Người xem đùa giục creator Paeng trong video collab của kênh chính thức cưới trong game.",
+      "summary_en": "A viewer jokingly urges creator Paeng in the official collab video to get married in the game.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "21:33 29/11 (create_time)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "creator"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-f357ba887c3963a9",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713499976878588680",
+      "author_masked": "S***",
+      "text_th": "อันที่เป็นหนุ่มมากค่ะ",
+      "text_vn": "Cái (nhân vật) trông như con trai ấy, đẹp trai lắm ạ.",
+      "text_en": "The one that looks like a guy is really handsome.",
+      "summary_vn": "Người xem khen nhân vật có ngoại hình kiểu con trai trong video creator.",
+      "summary_en": "A viewer praises the boyish-looking character in the creator's video.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "14:59 29/11 (create_time)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-c8f03f94b40978ad",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713516072293417729",
+      "author_masked": "G***",
+      "text_th": "แฟนพี่เป็นลิงแน่วันนี้ข้างบนอ่ะ",
+      "text_vn": "Hôm nay bạn gái anh chắc chắn là con khỉ, cái ở trên ấy.",
+      "text_en": "Today your girlfriend is definitely the monkey, the one up there.",
+      "summary_vn": "Bình luận đùa rằng \"bạn gái\" của creator là con khỉ.",
+      "summary_en": "A joking comment saying the creator's \"girlfriend\" is the monkey.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "16:02 29/11 (create_time)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-d52649d6e8b976c1",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711935039482694932?comment_id=7713437112923046674",
+      "author_masked": "U***",
+      "text_th": "แฟนพี่ปากแดงมากแถมขาวอีกคะ",
+      "text_vn": "Bạn gái anh môi đỏ lắm, lại còn trắng nữa ạ.",
+      "text_en": "Your girlfriend has really red lips and fair skin too.",
+      "summary_vn": "Người xem khen ngoại hình nhân vật \"bạn gái\" của creator.",
+      "summary_en": "A viewer praises the look of the creator's in-game \"girlfriend\".",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "10:55 29/11 (create_time)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-c0b13170d0a7e637",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    },
+    {
+      "date_basis": "published_at",
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7713052821523942677?comment_id=7713507921912939265",
+      "author_masked": "G***",
+      "text_th": "แบบเลิศสุดสวยที่สุดเลย ผิวยังขาวสวยมากขอจีบได้ไหมคะพี่",
+      "text_vn": "Đỉnh quá, đẹp nhất luôn, da còn trắng đẹp nữa, cho em tán được không anh?",
+      "text_en": "Amazing, the prettiest ever, such fair skin too. Can I flirt with you?",
+      "summary_vn": "Người xem khen nhân vật trong video creator rất đẹp và đùa xin tán.",
+      "summary_en": "A viewer says the character in the creator's video is gorgeous and jokingly asks to flirt.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "published_label": "15:30 29/11 (create_time)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "ngoại hình nhân vật",
+        "đùa"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-4f7f49f5d45c562a",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-29T23:50:00.000Z"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-11-29.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 10,
+    "noise": 0,
+    "by_source": {
+      "YouTube": 3,
+      "TikTok": 7
+    },
+    "by_sentiment": {
+      "Positive": 7,
+      "Neutral": 3,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Event & Update content": 4,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1,
+      "Other": 5
+    },
+    "by_segment": {
+      "unknown": 10
+    },
+    "nss": 70,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

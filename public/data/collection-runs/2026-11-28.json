@@ -1,0 +1,170 @@
+{
+  "target_date": "2026-11-28",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-11-28T23:59:34.000Z",
+  "status": "partial",
+  "added_feedback": 18,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 28/11/2026: thêm 18 phản hồi — YouTube 1 (livestream Mellowlop), TikTok 17 (3 video + 13 bình luận @phoenix.s56, 1 bình luận kênh chính thức); Positive 12, Neutral 6. Toàn bộ Facebook (group + fanpage) vẫn bị chặn vì phiên Facebook trong trình duyệt tích hợp đã đăng xuất (chưa chạy bù được Facebook 25–28/11). Kích hoạt lại kênh YouTube Mellowlop, loại 5 tài khoản TikTok không phù hợp. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 29/11 (Facebook đã đăng xuất; lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; lượt 28–29/11 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; lượt 28–29/11 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; lượt 28–29/11 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 29/11: phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\"; chế độ khách chỉ thấy bài ghim). Không đăng nhập theo quy tắc → chưa thu thập 25–28/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "YouTube",
+      "status": "partial",
+      "added_feedback": 1,
+      "detail": "RSS 17 kênh active + 11 kênh inactive: ngày 28/11 có 1 livestream Play Together của Mellowlop「Paralist」 (bắt đầu 20:02, kênh được kích hoạt lại); kênh chính thức và Rubycia/Teddy/Wine không có video mới ngày 28/11, bình luận ngày 28/11 dưới 12 video PT gần đây: không có bình luận tiếng Thái mới. Tìm kiếm YouTube (tuần) 8 từ khoá: không có kênh Thái mới."
+    },
+    {
+      "key": "TikTok",
+      "status": "partial",
+      "added_feedback": 17,
+      "detail": "Ngày 28/11: quét 71 creator (51 bắt buộc + 20 last_checked cũ nhất), chỉ @phoenix.s56 có 3 video Play Together (#PTGCREATORTH) + 5 bình luận; 8 bình luận ngày 28/11 dưới video @phoenix.s56 ngày 25/11; 1 bình luận tiếng Thái dưới video collab tuk tuk của kênh chính thức (bỏ 3 bình luận tiếng Việt). @pongsakorn11999 không còn tồn tại → inactive. Không CAPTCHA/403."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook group: không tìm được — Facebook vẫn đăng xuất trong trình duyệt tích hợp",
+      "youtube (tuần): \"play together\", \"playtogether vng\", \"เพลย์ทูเก็ตเตอร์\", \"play together ไทย\", \"#playtogethervng\", \"#playtogetherth\", \"play together มังกรน้ำแข็ง\", \"play together ทุ่งหิมะ\" — chỉ thấy Mellowlop「Paralist」 (đã có, đang inactive → kích hoạt lại); còn lại kênh không liên quan",
+      "youtube RSS 11 kênh inactive: chỉ Mellowlop có video PT mới (BEDY TOGETHER là kênh Việt Nam)",
+      "tiktok (video): \"play together ไทย\", \"#ptgcreatorth\", \"เพลย์ทูเก็ตเตอร์\", \"play together มังกรน้ำแข็ง\", \"#playtogetherth #freefire\" — chủ yếu creator Việt Nam và kênh chính thức; tài khoản farm hashtag #PTGCREATORTH",
+      "look-alike: rà video gần đây của creator mẫu @phoenix.s56, @rukkung2000, @teddychanel và tìm hashtag game chính (#freefire) + Play Together — không thấy creator Thái mới làm Play Together trong 30 ngày"
+    ],
+    "added": [],
+    "reactivated": [
+      {
+        "type": "youtube",
+        "id": "UCJ6kqLPI4aALUa0p3kJJUKQ",
+        "name": "Mellowlop「Paralist」",
+        "status": "active",
+        "evidence": "Livestream Play Together tiếng Thái 28/11/2026 https://www.youtube.com/watch?v=RTbwIiqkmEk"
+      }
+    ],
+    "inactivated": [
+      {
+        "type": "tiktok",
+        "id": "pongsakorn11999",
+        "reason": "Tài khoản không còn tồn tại (29/11/2026)"
+      }
+    ],
+    "rejected": [
+      {
+        "type": "tiktok",
+        "id": "skbeats01",
+        "reason": "Farm hashtag #PTGCREATORTH, không phải nội dung Play Together tiếng Thái"
+      },
+      {
+        "type": "tiktok",
+        "id": "zorianazuli",
+        "reason": "Farm hashtag #PTGCREATORTH, caption tiếng Anh không liên quan"
+      },
+      {
+        "type": "tiktok",
+        "id": "mehrma.malik874",
+        "reason": "Farm hashtag #PTGCREATORTH, caption tiếng Nhật không liên quan"
+      },
+      {
+        "type": "tiktok",
+        "id": "aka.lalah",
+        "reason": "Caption tiếng Anh, không có dấu hiệu creator Thái"
+      },
+      {
+        "type": "tiktok",
+        "id": "kaiaplaytogether",
+        "reason": "Tài khoản nhân vật Kaia (Global/tiếng Anh)"
+      }
+    ],
+    "needs_user_action": [
+      "Đăng nhập lại Facebook trong trình duyệt tích hợp của Claude (phiên đã hết hạn từ lượt 28/11) để lượt sau chạy bù Facebook 25–28/11",
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; người dùng tự cập nhật tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "YouTube": 1,
+      "TikTok": 17
+    },
+    "by_community": {
+      "YouTube": 1,
+      "TikTok": 17
+    },
+    "by_kind": {
+      "video": 4,
+      "comment": 14
+    },
+    "by_sentiment": {
+      "Positive": 12,
+      "Neutral": 6
+    }
+  }
+}

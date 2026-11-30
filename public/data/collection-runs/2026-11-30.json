@@ -1,0 +1,172 @@
+{
+  "target_date": "2026-11-30",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-11-30T23:30:27.187Z",
+  "status": "partial",
+  "added_feedback": 8,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 30/11/2026: thêm 8 phản hồi — YouTube 2 (2 video sự kiện Bệ thờ rồng băng của Teddy Chanelplay), TikTok 6 (video của @teddychanel và @rukkung2000 + 4 bình luận); Positive 6, Neutral 2. Toàn bộ Facebook (group + fanpage) vẫn bị chặn vì phiên Facebook trong trình duyệt tích hợp đã đăng xuất (lượt thứ 4 liên tiếp; Facebook 25–30/11 chưa chạy bù được). Bình luận YouTube và tìm kiếm YouTube không làm được do không có quyền mở youtube.com. Không có nguồn mới đạt tiêu chí (6 tài khoản TikTok bị loại). Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 01/12 (Facebook đã đăng xuất; lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; lượt 28/11–01/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; lượt 28/11–01/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; lượt 28/11–01/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 01/12 (ngày 30/11): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 4 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25–30/11, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "YouTube",
+      "status": "partial",
+      "added_feedback": 2,
+      "detail": "RSS 28 kênh (18 active + 10 inactive) kiểm tra 01/12: ngày 30/11 có 2 video Play Together tiếng Thái của Teddy Chanelplay (sự kiện Bệ thờ rồng băng); kênh chính thức 2 video mới (chỉ lấy bình luận). Không lấy được bình luận YouTube và không tìm kiếm YouTube lượt này: trình duyệt tích hợp không được cấp quyền mở youtube.com (không có người duyệt) và lệnh gọi /youtubei từ Bash bị chặn quyền."
+    },
+    {
+      "key": "TikTok",
+      "status": "partial",
+      "added_feedback": 6,
+      "detail": "Ngày 30/11: quét 74 creator (54 bắt buộc + 20 last_checked cũ nhất) + kênh chính thức; 2 video Play Together: @teddychanel (rồng băng) và @rukkung2000 (trồng nhân sâm). 4 bình luận tiếng Thái ngày 30/11: 1 dưới video 29/11 của @teddychanel, 2 dưới video #PTGCREATORTH 23/11 của @phoenix.s56, 1 dưới video collab câu cá của kênh chính thức (bỏ bình luận tiếng Việt/emoji/tag dưới 2 video mới của kênh chính thức). @gnox1_taiyang, @homdanghuakomkom không còn tồn tại → inactive. Không CAPTCHA/403."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook group: không tìm được — Facebook vẫn đăng xuất trong trình duyệt tích hợp",
+      "youtube: không tìm kiếm được — trình duyệt tích hợp không được cấp quyền mở youtube.com trong lượt tự động; chỉ quét RSS 28 kênh đã biết",
+      "tiktok (video): \"play together ไทย\" (chỉ kênh chính thức), \"เพลย์ทูเก็ตเตอร์\", \"#playtogetherth\", \"play together มังกรน้ำแข็ง\" — chủ yếu creator Việt Nam (#ptgcreator VN) và kênh chính thức",
+      "look-alike: rà các creator mẫu @hoysang9, @sorawit999, @mildkoonchorn, @irondaisyyy (không có video Play Together mới) và tìm theo hashtag game + Play Together — không thấy creator Thái mới làm Play Together trong 30 ngày; mục \"Gợi ý\" của TikTok cá nhân hoá theo người xem Việt Nam nên không dùng được"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [
+      {
+        "type": "tiktok",
+        "id": "gnox1_taiyang",
+        "reason": "Tài khoản không còn tồn tại (30/11/2026)"
+      },
+      {
+        "type": "tiktok",
+        "id": "homdanghuakomkom",
+        "reason": "Tài khoản không còn tồn tại (30/11/2026)"
+      }
+    ],
+    "rejected": [
+      {
+        "type": "tiktok",
+        "id": "_miaa0o0",
+        "reason": "Creator Việt Nam"
+      },
+      {
+        "type": "tiktok",
+        "id": "_lthzan",
+        "reason": "Creator Việt Nam"
+      },
+      {
+        "type": "tiktok",
+        "id": "sunplay55",
+        "reason": "Creator Việt Nam #ptgcreator"
+      },
+      {
+        "type": "tiktok",
+        "id": "iskaaysday",
+        "reason": "Creator Việt Nam #ptgcreator"
+      },
+      {
+        "type": "tiktok",
+        "id": "ulia.pt",
+        "reason": "Creator tiếng Anh, không phải tiếng Thái"
+      },
+      {
+        "type": "tiktok",
+        "id": "jimirza166",
+        "reason": "Tài khoản hashtag-farm, không làm Play Together"
+      }
+    ],
+    "needs_user_action": [
+      "Đăng nhập lại Facebook trong trình duyệt tích hợp của Claude (phiên đã hết hạn từ lượt 28/11) để lượt sau chạy bù Facebook 25–30/11",
+      "Cho phép trình duyệt tích hợp mở youtube.com (lượt tự động không có người duyệt nên bị từ chối) để lấy bình luận YouTube và tìm kênh mới",
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; người dùng tự cập nhật tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "YouTube": 2,
+      "TikTok": 6
+    },
+    "by_community": {
+      "YouTube": 2,
+      "TikTok": 6
+    },
+    "by_kind": {
+      "video": 4,
+      "comment": 4
+    },
+    "by_sentiment": {
+      "Positive": 6,
+      "Neutral": 2
+    }
+  }
+}

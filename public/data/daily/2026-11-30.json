@@ -1,0 +1,378 @@
+{
+  "date": "2026-11-30",
+  "alerts": [],
+  "items": [
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=PkHGcouJLzE",
+      "author_masked": "T***",
+      "text_th": "ราชามังกรน้ำแข็ง(กิจกรรมแท่นบูชามังกรน้ำแข็ง) #playtogethervng #playtogetherth #playtogether",
+      "text_vn": "Vua rồng băng (sự kiện Bệ thờ rồng băng) #playtogethervng #playtogetherth #playtogether",
+      "text_en": "The Ice Dragon King (Ice Dragon Altar event) #playtogethervng #playtogetherth #playtogether",
+      "summary_vn": "Creator Teddy Chanelplay giới thiệu rồng băng trong sự kiện Bệ thờ rồng băng.",
+      "summary_en": "Creator Teddy Chanelplay shows the ice dragon from the Ice Dragon Altar event.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "09:37 30/11 (publishDate 2026-11-29T18:37:47-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "rồng băng",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 19"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-4dbdbbe2992016cd",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=_-zSUTckb1I",
+      "author_masked": "T***",
+      "text_th": "Play Together : กิจกรรมมินิเกมส์(แท่นบูชามังกรน้ำแข็ง)✓มังกรน้ำแข็ง✓เท่มาก#playtogether#playtogether",
+      "text_vn": "Play Together: Sự kiện minigame (Bệ thờ rồng băng) ✓ rồng băng ✓ ngầu lắm #playtogether",
+      "text_en": "Play Together: Minigame event (Ice Dragon Altar) ✓ ice dragon ✓ so cool #playtogether",
+      "summary_vn": "Video dài của Teddy Chanelplay chơi minigame Bệ thờ rồng băng và khoe rồng băng, khen rất ngầu.",
+      "summary_en": "Teddy Chanelplay's full video playing the Ice Dragon Altar minigame and showing off the ice dragon, calling it really cool.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "09:30 30/11 (publishDate 2026-11-29T18:30:31-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "minigame",
+        "rồng băng",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 9"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-1cf7efb329b39c08",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@teddychanel/video/7713787811559771393",
+      "author_masked": "T***",
+      "text_th": "ราชามังกรน้ำแข็ง(กิจกรรมแท่นบูชามังกรน้ำแข็ง) #playtogethervng #playtogetherth #playtogether #PTGCreator",
+      "text_vn": "Vua rồng băng (sự kiện Bệ thờ rồng băng) #playtogethervng #playtogetherth #playtogether #PTGCreator",
+      "text_en": "The Ice Dragon King (Ice Dragon Altar event) #playtogethervng #playtogetherth #playtogether #PTGCreator",
+      "summary_vn": "Teddy Chanelplay đăng bản TikTok giới thiệu rồng băng của sự kiện Bệ thờ rồng băng.",
+      "summary_en": "Teddy Chanelplay posts a TikTok version showing the ice dragon from the Ice Dragon Altar event.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "09:36 30/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "rồng băng",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 72"
+        ],
+        "comment_count": 1
+      },
+      "id": "tiktok-1ab959647b8d9d03",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@rukkung2000/video/7713842970906119432",
+      "author_masked": "R***",
+      "text_th": "ปลูกโสมกันงับ🫠#playtogether #playtogethervng #game #แคสเกม #gameplay",
+      "text_vn": "Cùng trồng nhân sâm nha 🫠 #playtogether #playtogethervng #game #gameplay",
+      "text_en": "Let's grow some ginseng 🫠 #playtogether #playtogethervng #game #gameplay",
+      "summary_vn": "Creator Rukkung đăng video trồng nhân sâm trong nông trại.",
+      "summary_en": "Creator Rukkung posts a video of growing ginseng on the farm.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "13:10 30/11 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "nhân sâm",
+        "trồng trọt",
+        "creator"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "engagement": {
+        "reactions": [
+          "Views: 84"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-dcf220c61df38fa8",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@teddychanel/video/7713461918392012053?comment_id=7713775464255816469",
+      "author_masked": "Đ***",
+      "text_th": "สวัสดี เราขอเป็นเพื่อนกับคุณในเกมได้ไหม?",
+      "text_vn": "Chào bạn, mình kết bạn với bạn trong game được không?",
+      "text_en": "Hi, can I be your friend in the game?",
+      "summary_vn": "Người xem xin creator kết bạn trong game.",
+      "summary_en": "A viewer asks the creator to be friends in the game.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "08:48 30/11 (create_time)",
+      "sentiment": "Neutral",
+      "intent": "social",
+      "keywords": [
+        "tìm bạn",
+        "creator"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-6fe586541bcae365",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711294841661033748?comment_id=7713889664713589522",
+      "author_masked": "P***",
+      "text_th": "1800 คุ้มมม",
+      "text_vn": "1800 mà đáng lắm luôn.",
+      "text_en": "1800 is totally worth it.",
+      "summary_vn": "Người xem cho rằng mức giá 1800 trong video là đáng tiền.",
+      "summary_en": "A viewer says the 1800 price shown in the video is worth it.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "16:11 30/11 (create_time)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "giá vật phẩm"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-a4442d5084819937",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@phoenix.s56/video/7711294841661033748?comment_id=7713973082373767957",
+      "author_masked": "ก***",
+      "text_th": "แฟนพี่สวยมากอะขอนะพี่ก็หาใหม่เอา",
+      "text_vn": "Bạn gái (trong game) của anh xinh quá, nhường em nhé, anh kiếm người mới đi.",
+      "text_en": "Your (in-game) girlfriend is so pretty, let me have her, you can find a new one.",
+      "summary_vn": "Người xem đùa xin creator nhường bạn gái trong game vì nhân vật quá xinh.",
+      "summary_en": "A viewer jokes about asking the creator to hand over his pretty in-game girlfriend.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "21:35 30/11 (create_time)",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "đùa",
+        "cặp đôi"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-8fa4f7d6b3025293",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@playtogetherth.official/video/7712022376824818945?comment_id=7713646659666100999",
+      "author_masked": "ฟ***",
+      "text_th": "ปลากะยูน",
+      "text_vn": "Cá… bò biển (?)",
+      "text_en": "A dugong fish (?)",
+      "summary_vn": "Người xem bình luận đùa về một loại cá dưới video câu cá hợp tác của kênh chính thức.",
+      "summary_en": "A viewer jokes about a kind of fish under the official channel's fishing collab video.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "00:28 30/11 (create_time)",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "câu cá",
+        "đùa"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-a6817784bde3826a",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-11-30T23:29:40.000Z"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-11-30.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 8,
+    "noise": 0,
+    "by_source": {
+      "YouTube": 2,
+      "TikTok": 6
+    },
+    "by_sentiment": {
+      "Positive": 6,
+      "Neutral": 2,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Event & Update content": 3,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 3,
+      "Other": 2
+    },
+    "by_segment": {
+      "unknown": 8
+    },
+    "nss": 75,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

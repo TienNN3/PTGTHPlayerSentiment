@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-01",
+  "alerts": [],
+  "items": [
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=DC2P82tKqic",
+      "author_masked": "T***",
+      "text_th": "เริ่มแล้วกิจกรรมต้อนรับคริสมาสต์ #playtogethervng #playtogetherth #playtogether",
+      "text_vn": "Sự kiện chào đón Giáng sinh bắt đầu rồi nè #playtogethervng #playtogetherth #playtogether",
+      "text_en": "The Christmas welcome event has started #playtogethervng #playtogetherth #playtogether",
+      "summary_vn": "Creator Teddy Chanelplay giới thiệu sự kiện chào đón Giáng sinh vừa mở.",
+      "summary_en": "Creator Teddy Chanelplay shows the Christmas welcome event that just opened.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "15:11 01/12 (publishDate 2026-12-01T00:11:40-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "giáng sinh",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 34"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-2290320162651f4c",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-01T23:55:00.000Z"
+    },
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=khCiFadLa28",
+      "author_masked": "W***",
+      "text_th": "《Play Together vng 》: กิจกรรมใหม่ ปฏิทินของขวัญคริสต์มาส & คริสต์มาสเรซ#playtogethervng#playtogether",
+      "text_vn": "《Play Together VNG》: Sự kiện mới – Lịch quà Giáng sinh & Đua Giáng sinh (Christmas Race) #playtogethervng #playtogether",
+      "text_en": "《Play Together VNG》: New events – Christmas Gift Calendar & Christmas Race #playtogethervng #playtogether",
+      "summary_vn": "Creator Wine Channel giới thiệu hai sự kiện mới: Lịch quà Giáng sinh và Đua Giáng sinh.",
+      "summary_en": "Creator Wine Channel introduces two new events: the Christmas Gift Calendar and the Christmas Race.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "16:08 01/12 (publishDate 2026-12-01T01:08:33-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "giáng sinh",
+        "phần thưởng sự kiện",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 2"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-27917a542e042e86",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-01T23:55:00.000Z"
+    },
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=wRk9aCrvkPA",
+      "author_masked": "R***",
+      "text_th": "Play Together กิจกรรมใหม่ล่าสุดเเจกของฟรีเพียบ #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "text_vn": "Play Together: sự kiện mới nhất phát quà miễn phí cả đống #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "text_en": "Play Together: the newest event gives out tons of free items #PTGCreator #PlayTogether #PlayTogetherVNG",
+      "summary_vn": "Creator Rubycia giới thiệu sự kiện mới nhất, khen phát nhiều quà miễn phí.",
+      "summary_en": "Creator Rubycia shows the newest event and says it gives out lots of free items.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "10:44 01/12 (publishDate 2026-11-30T19:44:52-08:00)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "phần thưởng sự kiện",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 142"
+        ],
+        "comment_count": 0
+      },
+      "id": "youtube-704cac26668ca622",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-01T23:55:00.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@teddychanel/video/7714245103983840533",
+      "author_masked": "T***",
+      "text_th": "เริ่มแล้วอีเว้นท์ต้อนรับคริสมาสต์#PTGCreator #playtogether #playtogetherth #playtogethervng",
+      "text_vn": "Sự kiện chào đón Giáng sinh bắt đầu rồi #PTGCreator #playtogether #playtogetherth #playtogethervng",
+      "text_en": "The Christmas welcome event has started #PTGCreator #playtogether #playtogetherth #playtogethervng",
+      "summary_vn": "Teddy Chanelplay đăng bản TikTok giới thiệu sự kiện chào đón Giáng sinh vừa mở.",
+      "summary_en": "Teddy Chanelplay posts a TikTok version showing the Christmas welcome event that just opened.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "15:10 01/12 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "sự kiện",
+        "giáng sinh",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "engagement": {
+        "reactions": [
+          "Views: 64",
+          "Likes: 1"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-05672b6f7eac71fd",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-01T23:55:00.000Z"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-12-01.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 4,
+    "noise": 0,
+    "by_source": {
+      "YouTube": 3,
+      "TikTok": 1
+    },
+    "by_sentiment": {
+      "Positive": 4,
+      "Neutral": 0,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Event & Update content": 4
+    },
+    "by_segment": {
+      "unknown": 4
+    },
+    "nss": 100,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

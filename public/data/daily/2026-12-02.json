@@ -38,6 +38,83 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@rukkung2000/video/7714404189329181960",
+      "author_masked": "R***",
+      "text_th": "น่ารักเกิน❤️#playtogether #playtogethervng #game #แคสเกม #christmas",
+      "text_vn": "Dễ thương quá trời ❤️ #playtogether #playtogethervng #game #christmas",
+      "text_en": "Way too cute ❤️ #playtogether #playtogethervng #game #christmas",
+      "summary_vn": "Creator Rukkung đăng video khoe khung cảnh Giáng sinh dễ thương trong game.",
+      "summary_en": "Creator Rukkung posts a video showing the cute Christmas scenery in the game.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "01:28 02/12 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "giáng sinh",
+        "creator"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Views: 114",
+          "Like: 5"
+        ],
+        "comment_count": 1
+      },
+      "id": "tiktok-f11469159d208e37",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T23:55:00.000Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@rukkung2000/video/7714404189329181960?comment_id=7714473463352378164",
+      "author_masked": "M***",
+      "text_th": "ชอบอ่า",
+      "text_vn": "Thích ghê á.",
+      "text_en": "I really like it.",
+      "summary_vn": "Người xem khen thích video khung cảnh Giáng sinh của creator.",
+      "summary_en": "A viewer says they like the creator's Christmas scenery video.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "05:57 02/12 (create_time)",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "keywords": [
+        "giáng sinh",
+        "creator"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Like: 0"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-e006a763b1941286",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T23:55:00.000Z"
     }
   ],
   "report": {
@@ -73,24 +150,26 @@
     ]
   },
   "metrics": {
-    "volume": 1,
+    "volume": 3,
     "noise": 0,
     "by_source": {
-      "LINE OpenChat": 1
+      "LINE OpenChat": 1,
+      "TikTok": 2
     },
     "by_sentiment": {
-      "Positive": 0,
+      "Positive": 2,
       "Neutral": 1,
       "Negative": 0,
       "Mixed": 0
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1,
+      "Other": 2
     },
     "by_segment": {
-      "unknown": 1
+      "unknown": 3
     },
-    "nss": 0,
+    "nss": 66.7,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

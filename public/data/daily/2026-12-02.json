@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-02",
+  "alerts": [],
+  "items": [
+    {
+      "id": "line-e4ec8e8518910380",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "02:00",
+      "author_masked": "1***",
+      "link": "line-openchat:play-together-thailand#2026-12-02T02:00",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "หา3ใบนี้ค้าบ ซื้อก็ได้",
+      "text_vn": "Tìm 3 thẻ này ạ, mua cũng được.",
+      "text_en": "Looking for these 3 cards, I can buy them too.",
+      "summary_vn": "Tìm 3 thẻ, sẵn sàng mua",
+      "summary_en": "Looking for 3 cards, willing to buy",
+      "sentiment": "Neutral",
+      "intent": "trade",
+      "keywords": [
+        "đổi thẻ",
+        "bộ sưu tập thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "02:00",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-12-02.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 1,
+    "noise": 0,
+    "by_source": {
+      "LINE OpenChat": 1
+    },
+    "by_sentiment": {
+      "Positive": 0,
+      "Neutral": 1,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+    },
+    "by_segment": {
+      "unknown": 1
+    },
+    "nss": 0,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

@@ -159,6 +159,42 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-01T23:55:00.000Z"
+    },
+    {
+      "id": "line-d3cab2f203175821",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "19:19",
+      "author_masked": "여***",
+      "link": "line-openchat:play-together-thailand#2026-12-01T19:19",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ใครมีเคล้ดลับน้องหมีบ้างมั้ยคะ",
+      "text_vn": "Ai có mẹo ra bé gấu không ạ?",
+      "text_en": "Does anyone have tips for getting the bear?",
+      "summary_vn": "Xin mẹo để ra thú cưng gấu",
+      "summary_en": "Asks tips for getting the bear pet",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "thú cưng"
+      ],
+      "theme": "Giá trị phần thưởng gacha",
+      "topic": "Gacha / Shop / Pricing",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "19:19",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
     }
   ],
   "report": {
@@ -194,25 +230,27 @@
     ]
   },
   "metrics": {
-    "volume": 4,
+    "volume": 5,
     "noise": 0,
     "by_source": {
       "YouTube": 3,
-      "TikTok": 1
+      "TikTok": 1,
+      "LINE OpenChat": 1
     },
     "by_sentiment": {
       "Positive": 4,
-      "Neutral": 0,
+      "Neutral": 1,
       "Negative": 0,
       "Mixed": 0
     },
     "by_topic": {
-      "Event & Update content": 4
+      "Event & Update content": 4,
+      "Gacha / Shop / Pricing": 1
     },
     "by_segment": {
-      "unknown": 4
+      "unknown": 5
     },
-    "nss": 100,
+    "nss": 80,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

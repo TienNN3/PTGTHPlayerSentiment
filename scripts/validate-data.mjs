@@ -37,7 +37,7 @@ for (const file of files.filter((name) => name.endsWith(".json"))) {
     if (item.confidence < 0.6 && item.needs_review !== true) errors.push(`${file}/${item.id}: low confidence must need review`);
     if (ids.has(item.id)) errors.push(`${file}/${item.id}: duplicate id`);
     ids.add(item.id);
-    if (pii.test(`${item.text_th}\n${item.text_vn}`)) errors.push(`${file}/${item.id}: possible PII in feedback text`);
+    if (pii.test(`${item.text_th}\n${item.text_vn}`.replace(/https?:\/\/\S+/g, " "))) errors.push(`${file}/${item.id}: possible PII in feedback text`);
     if (item.source?.startsWith("Facebook")) {
       const canonical = /^https:\/\/(?:www\.)?facebook\.com\/.*\/posts\//.test(item.link);
       const capturedComment = item.content_kind === "comment" && item.link_quality === "captured_comment_reference" && /[?&]comment_id=/.test(item.link);

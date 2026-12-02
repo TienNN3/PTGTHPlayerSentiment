@@ -651,6 +651,152 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-11-28T23:47:01.969Z"
+    },
+    {
+      "id": "line-12c377e81a71c63c",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "09:18",
+      "author_masked": "M***",
+      "link": "line-openchat:play-together-thailand#2026-11-28T09:18",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ใครมีบ้างง อ่านหนังสือ",
+      "text_vn": "Ai có thẻ \"Đọc sách\" không ạ?",
+      "text_en": "Does anyone have the \"Reading a book\" card?",
+      "summary_vn": "Tìm thẻ \"Đọc sách\"",
+      "summary_en": "Looking for the \"Reading a book\" card",
+      "sentiment": "Neutral",
+      "intent": "trade",
+      "keywords": [
+        "đổi thẻ",
+        "bộ sưu tập thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "09:18",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "line-9da962da0bc9bc84",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "13:46",
+      "author_masked": "1***",
+      "link": "line-openchat:play-together-thailand#2026-11-28T13:46",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "มีใครซื้อหรือยังครับ อยากเห็นกรอบตอนอยู่ในเกม",
+      "text_vn": "Có ai mua chưa ạ? Muốn xem khung trông thế nào trong game.",
+      "text_en": "Has anyone bought it yet? I want to see how the frame looks in game.",
+      "summary_vn": "Hỏi ai đã mua để xem khung trong game",
+      "summary_en": "Asks if anyone bought it to see the frame in game",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "cửa hàng",
+        "gói vật phẩm"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "13:46",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "line-e79d011aff00809b",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:51",
+      "author_masked": "L***",
+      "link": "line-openchat:play-together-thailand#2026-11-28T14:51",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ดูดีอยู่นะ",
+      "text_vn": "Trông cũng đẹp đó.",
+      "text_en": "It looks nice.",
+      "summary_vn": "Nhận xét khung trông đẹp",
+      "summary_en": "Comments that the frame looks nice",
+      "sentiment": "Positive",
+      "intent": "chat",
+      "keywords": [
+        "bình luận ngắn"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "topic": "Other",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:51",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "line-7ddc0094c3ec8670",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "17:04",
+      "author_masked": "n***",
+      "link": "line-openchat:play-together-thailand#2026-11-28T17:04",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ต้นไม้เกิดน้อยจังคับ ตีไม่ทันคนอื่นเรยยย🥹",
+      "text_vn": "Cây mọc ít quá, đánh không kịp người khác luôn 🥹",
+      "text_en": "Too few trees spawn, I can never hit them before others 🥹",
+      "summary_vn": "Than cây sự kiện mọc ít, không giành kịp",
+      "summary_en": "Complains few event trees spawn, can't compete",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "keywords": [
+        "sự kiện"
+      ],
+      "theme": "Góp ý trải nghiệm chung",
+      "topic": "Other",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "17:04",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-02T12:00:00+07:00"
     }
   ],
   "report": {
@@ -686,26 +832,27 @@
     ]
   },
   "metrics": {
-    "volume": 18,
+    "volume": 22,
     "noise": 0,
     "by_source": {
       "YouTube": 1,
-      "TikTok": 17
+      "TikTok": 17,
+      "LINE OpenChat": 4
     },
     "by_sentiment": {
-      "Positive": 12,
-      "Neutral": 6,
-      "Negative": 0,
+      "Positive": 13,
+      "Neutral": 8,
+      "Negative": 1,
       "Mixed": 0
     },
     "by_topic": {
-      "Other": 17,
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+      "Other": 19,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 3
     },
     "by_segment": {
-      "unknown": 18
+      "unknown": 22
     },
-    "nss": 66.7,
+    "nss": 54.5,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

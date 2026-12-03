@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T23:40:15.391Z",
+  "updated_at": "2026-12-03T23:29:45.183Z",
   "note": "Danh sách nguồn được theo dõi. Tên lấy từ tiêu đề trang Facebook; trạng thái mô tả phạm vi thu thập, không phải số phản hồi.",
   "statuses": {
     "full": "Đủ 30 ngày",
@@ -19,11 +19,11 @@
       "name": "Play Together VNG : THAILAND Community",
       "type": "group",
       "status": "full",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/playtogetherth/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -33,11 +33,11 @@
       "name": "Play Together : THAILAND ตลาดนัดซื้อขาย (chợ mua bán)",
       "type": "group",
       "status": "full",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/815754622673816/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -47,11 +47,11 @@
       "name": "Play Together VNG Thailand Official (group)",
       "type": "group",
       "status": "full",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/1772363333745643/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -61,11 +61,11 @@
       "name": "GOI : Let's Play Together 🇹🇭 (tìm phòng, tìm bạn chơi)",
       "type": "group",
       "status": "inactive",
-      "detail": "Không mở lại 02/12 (Facebook đã đăng xuất; lượt 19/11: bài mới nhất 14/03/2023); giữ inactive.",
+      "detail": "Không mở lại 03/12 (Facebook đã đăng xuất; lượt 19/11: bài mới nhất 14/03/2023); giữ inactive.",
       "url": "https://www.facebook.com/groups/562362538882428/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "checked",
         "added_feedback": 0
       }
@@ -75,11 +75,11 @@
       "name": "Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (thảo luận, mua bán)",
       "type": "group",
       "status": "not_collected",
-      "detail": "Group riêng tư 16.8K thành viên; lượt 28/11–03/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
+      "detail": "Group riêng tư 16.8K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
       "url": "https://www.facebook.com/groups/3252260471541104/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -89,11 +89,11 @@
       "name": "PLAY TOGETHER THAILAND : แลกเปลี่ยน ซื้อขาย (trao đổi, mua bán)",
       "type": "group",
       "status": "pending",
-      "detail": "Group riêng tư 7.4K thành viên; lượt 28/11–03/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
+      "detail": "Group riêng tư 7.4K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
       "url": "https://www.facebook.com/groups/356675609124267/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -103,11 +103,11 @@
       "name": "ซื้อ-ขาย Play Together TH (mua bán)",
       "type": "group",
       "status": "partial",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/473704433937505/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -117,11 +117,11 @@
       "name": "Play Together แลกเปลี่ยนข้อมูล - ซื้อขายต่างๆ (trao đổi, mua bán)",
       "type": "group",
       "status": "pending",
-      "detail": "Group riêng tư 3.8K thành viên; lượt 28/11–03/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
+      "detail": "Group riêng tư 3.8K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt).",
       "url": "https://www.facebook.com/groups/847315523442353/",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -131,12 +131,12 @@
       "name": "PLAYTOGETHER THAILAND [พูดคุย-ซื้อ-ขาย] (thảo luận, mua bán)",
       "type": "group",
       "status": "partial",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/253674809721451/",
       "discovered_at": "2026-10-30",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -146,12 +146,12 @@
       "name": "แลกเปลี่ยนการ์ด/ผัก Play Together Thailand (trao đổi thẻ/rau)",
       "type": "group",
       "status": "partial",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/groups/493177613552238/",
       "discovered_at": "2026-11-03",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -161,11 +161,11 @@
       "name": "Fanpage Play Together Thailand Official",
       "type": "fanpage",
       "status": "partial",
-      "detail": "Bị chặn lượt 03/12 (ngày 02/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 6 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–02/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù.",
       "url": "https://www.facebook.com/playtogetherthailandofficial",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -184,13 +184,13 @@
       "name": "YouTube (video và bình luận tiếng Thái)",
       "type": "youtube",
       "status": "youtube",
-      "detail": "RSS 28 kênh (18 active + 10 inactive) + kênh chính thức kiểm tra 03/12: ngày 02/12 không có video Play Together tiếng Thái của creator (Mellowlop live Coral Island; FANG8FANG/STAG FLATION/AL_STAR/AuAu/Bennyy/PP Dog/zbing z. đăng game khác). Bình luận (đọc trên trang video): video kênh chính thức 02/12 \"ศึกมินิเกมครั้งนี้…\" 0 bình luận; video kênh chính thức 30/11–01/12 và video creator 30/11–01/12 (Teddy Chanelplay, Wine Channel, Rubycia) không có bình luận tiếng Thái ngày 02/12 (1 bình luận không có chữ). Tìm kiếm YouTube 6 từ khoá (lọc tuần): không có kênh mới.",
+      "detail": "RSS 28 kênh (18 active + 10 inactive) + kênh chính thức kiểm tra 04/12: ngày 03/12 không có video Play Together tiếng Thái của creator (FANG8FANG/Sleepy PUBG, STAG FLATION Petit Planet/Heartopia, AuAu/PP Dog Roblox, Bennyy PUBG, zbing z. vlog tuyết ngoài đời và Roblox). Bình luận (youtubei): video kênh chính thức 03/12 \"ย้ายบัญชีไม่ทัน? ขยายเวลาถึง 27 ธ.ค.\" có 1 bình luận tiếng Thái ngày 03/12 (góp ý làm app/web chuyển tài khoản) → thêm 1; video chính thức \"หมู่บ้านกล่องดนตรี\" 03/12 chưa có bình luận; video chính thức 26/11–02/12 và video creator 26/11–01/12 (Teddy Chanelplay, Wine Channel, Rubycia, Mellowlop) không có bình luận ngày 03/12. Tìm kiếm YouTube 5 từ khoá (lọc tháng): không có kênh mới.",
       "url": "https://www.youtube.com/results?search_query=play+together+%E0%B9%84%E0%B8%97%E0%B8%A2",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "partial",
-        "added_feedback": 0
+        "added_feedback": 1
       },
       "official_channel_url": "https://www.youtube.com/@playtogetherth"
     },
@@ -199,11 +199,11 @@
       "name": "TikTok (video và bình luận tiếng Thái)",
       "type": "tiktok",
       "status": "tiktok",
-      "detail": "Ngày 02/12: quét 75 creator (55 bắt buộc + 20 last_checked cũ nhất) + kênh chính thức + creator mới @selectzperfectshot; 1 video Play Together tiếng Thái: @rukkung2000 (khung cảnh Giáng sinh) + 1 bình luận tiếng Thái khen dưới video đó. Video 02/12 của các creator khác là Free Fire/MLBB/Roblox/PUBG/Cookie Run hoặc vlog → bỏ. Bình luận video kênh chính thức 02/12 (43) và 01/12 (24): tiếng Việt/emoji và 1 bình luận tiếng Thái gõ bừa → bỏ. Không CAPTCHA.",
+      "detail": "Ngày 03/12: quét 76 creator (56 bắt buộc + 20 last_checked cũ nhất) + kênh chính thức; 2 video Play Together tiếng Thái của @rukkung2000 (clip câu cá giữa biển kèm câu đùa \"vương miện\", clip minigame) — 0 bình luận. Video 03/12 của creator khác là Free Fire/MLBB/Roblox/PUBG hoặc vlog → bỏ. Bình luận ngày 03/12 dưới 6 video kênh chính thức 30/11–03/12 (18 bình luận): tiếng Việt/emoji, không có bình luận tiếng Thái → bỏ. Không CAPTCHA.",
       "url": "https://www.tiktok.com/@playtogetherth.official",
       "last_check": {
-        "target_date": "2026-12-02",
-        "checked_at": "2026-12-02T23:40:15.391Z",
+        "target_date": "2026-12-03",
+        "checked_at": "2026-12-03T23:29:45.183Z",
         "status": "partial",
         "added_feedback": 2
       }

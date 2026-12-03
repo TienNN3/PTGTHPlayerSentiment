@@ -1,0 +1,151 @@
+{
+  "target_date": "2026-12-03",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-03T23:29:45.183Z",
+  "status": "partial",
+  "added_feedback": 3,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 03/12/2026: thêm 3 phản hồi — 2 video Play Together của creator TikTok @rukkung2000 (Positive) và 1 bình luận YouTube dưới video gia hạn chuyển tài khoản đến 27/12, góp ý làm app/web chuyển tài khoản trực tiếp (Mixed). Toàn bộ Facebook (group + fanpage) vẫn bị chặn vì phiên Facebook trong trình duyệt tích hợp đã đăng xuất (lượt thứ 7 liên tiếp; Facebook 25/11–03/12 chưa chạy bù được). Tìm nguồn mới: không có nguồn đạt tiêu chí, loại 4 tài khoản TikTok. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 03/12 (Facebook đã đăng xuất; lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; lượt 28/11–04/12 không kiểm tra được vì Facebook đã đăng xuất (lượt 25/11: chưa là thành viên / chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Bị chặn lượt 04/12 (ngày 03/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (màn đăng nhập + hộp thoại \"Tiếp tục dưới tên …\", lần thứ 7 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập Facebook 25/11–03/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+    },
+    {
+      "key": "YouTube",
+      "status": "partial",
+      "added_feedback": 1,
+      "detail": "RSS 28 kênh (18 active + 10 inactive) + kênh chính thức kiểm tra 04/12: ngày 03/12 không có video Play Together tiếng Thái của creator (FANG8FANG/Sleepy PUBG, STAG FLATION Petit Planet/Heartopia, AuAu/PP Dog Roblox, Bennyy PUBG, zbing z. vlog tuyết ngoài đời và Roblox). Bình luận (youtubei): video kênh chính thức 03/12 \"ย้ายบัญชีไม่ทัน? ขยายเวลาถึง 27 ธ.ค.\" có 1 bình luận tiếng Thái ngày 03/12 (góp ý làm app/web chuyển tài khoản) → thêm 1; video chính thức \"หมู่บ้านกล่องดนตรี\" 03/12 chưa có bình luận; video chính thức 26/11–02/12 và video creator 26/11–01/12 (Teddy Chanelplay, Wine Channel, Rubycia, Mellowlop) không có bình luận ngày 03/12. Tìm kiếm YouTube 5 từ khoá (lọc tháng): không có kênh mới."
+    },
+    {
+      "key": "TikTok",
+      "status": "partial",
+      "added_feedback": 2,
+      "detail": "Ngày 03/12: quét 76 creator (56 bắt buộc + 20 last_checked cũ nhất) + kênh chính thức; 2 video Play Together tiếng Thái của @rukkung2000 (clip câu cá giữa biển kèm câu đùa \"vương miện\", clip minigame) — 0 bình luận. Video 03/12 của creator khác là Free Fire/MLBB/Roblox/PUBG hoặc vlog → bỏ. Bình luận ngày 03/12 dưới 6 video kênh chính thức 30/11–03/12 (18 bình luận): tiếng Việt/emoji, không có bình luận tiếng Thái → bỏ. Không CAPTCHA."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook group: không tìm được — Facebook vẫn đăng xuất trong trình duyệt tích hợp",
+      "youtube (lọc tháng): \"play together vng\", \"เพลย์ทูเก็ตเตอร์\", \"play together ไทย\", \"#playtogetherth\", \"play together คริสต์มาส\" — chỉ ra kênh đã theo dõi, kênh Don't Starve Together hoặc nội dung không liên quan",
+      "tiktok (video): \"play together vng ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"#playtogetherth roblox\" — chủ yếu creator đã theo dõi, kênh VNG Việt Nam, creator Việt Nam và 1 tài khoản spam hashtag",
+      "look-alike: tìm theo hashtag game chính (Roblox) + #playtogetherth; gợi ý tài khoản trên TikTok web cá nhân hoá theo người xem Việt Nam nên không dùng được"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [
+      {
+        "type": "tiktok",
+        "id": "mughal.ge307",
+        "reason": "Tài khoản spam hashtag (#PTGCREATORTH cùng Pokemon/Infinity Nikki/Marvel Rivals)"
+      },
+      {
+        "type": "tiktok",
+        "id": "krin_kawaiyy",
+        "reason": "Creator Việt Nam"
+      },
+      {
+        "type": "tiktok",
+        "id": "kaitapcauca",
+        "reason": "Creator Việt Nam"
+      },
+      {
+        "type": "tiktok",
+        "id": "playtogethervng.official",
+        "reason": "Kênh chính thức Play Together VNG Việt Nam"
+      }
+    ],
+    "needs_user_action": [
+      "Đăng nhập lại Facebook trong trình duyệt tích hợp của Claude (phiên đã hết hạn từ lượt 28/11) để lượt sau chạy bù Facebook 25/11–03/12",
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/",
+      "Repo trong ~/Documents vẫn bị iCloud đẩy lên mây (file \"dataless\") làm git/script treo dù ổ đĩa đã trống ~46 GB; lượt này làm trên bản clone tạm. Nên bật \"Keep Downloaded\" cho thư mục repo"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; người dùng tự cập nhật tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "TikTok": 2,
+      "YouTube": 1
+    },
+    "by_community": {
+      "TikTok": 2,
+      "YouTube": 1
+    },
+    "by_kind": {
+      "video": 2,
+      "comment": 1
+    },
+    "by_sentiment": {
+      "Positive": 2,
+      "Mixed": 1
+    }
+  }
+}

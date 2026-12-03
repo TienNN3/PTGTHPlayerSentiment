@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-03",
+  "alerts": [],
+  "items": [
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@rukkung2000/video/7715016970915122450",
+      "author_masked": "R***",
+      "text_th": "มงก็คือมง ไม่มงก็คือไม่มง น้อยกว่าคำเดียวก็ต่ำกว่าหนึ่งขั้น ##playtogether##playtogethervng##game##แคสเกม##gameplay",
+      "text_vn": "Vương miện là vương miện, không phải thì là không phải, kém một chữ thôi cũng là thấp hơn một bậc #playtogether #playtogethervng #game #gameplay",
+      "text_en": "A crown is a crown, no crown is no crown – just one word less and you're a level lower #playtogether #playtogethervng #game #gameplay",
+      "summary_vn": "Creator Rukkung đăng clip hài cảnh nhân vật ngồi phao câu cá giữa biển cạnh tàu thuyền, kèm câu đùa về \"vương miện\".",
+      "summary_en": "Creator Rukkung posts a funny clip of a character floating on a ring while fishing at sea next to boats, with a joke about a \"crown\".",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "17:06 03/12 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "câu cá",
+        "creator"
+      ],
+      "theme": "Trải nghiệm game tích cực",
+      "engagement": {
+        "reactions": [
+          "Views: 69",
+          "Like: 4"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-40c34052522336d0",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-04T06:45:00+07:00"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@rukkung2000/video/7715000223579360530",
+      "author_masked": "R***",
+      "text_th": "อู้วววว#playtogether #playtogethervng #game #แคสเกม #gameplay",
+      "text_vn": "Ồ ồ ồ! #playtogether #playtogethervng #game #gameplay",
+      "text_en": "Ooooh! #playtogether #playtogethervng #game #gameplay",
+      "summary_vn": "Creator Rukkung đăng clip ngắn chơi minigame đông người trong game.",
+      "summary_en": "Creator Rukkung posts a short clip playing a crowded minigame in the game.",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "date_basis": "published_at",
+      "published_label": "16:01 03/12 (theo ID video)",
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "minigame",
+        "creator"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "engagement": {
+        "reactions": [
+          "Views: 19",
+          "Like: 1",
+          "Share: 1"
+        ],
+        "comment_count": 0
+      },
+      "id": "tiktok-ac477a40a4debf82",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-04T06:45:00+07:00"
+    },
+    {
+      "source": "YouTube",
+      "community": "YouTube",
+      "link": "https://www.youtube.com/watch?v=8yIMmFbd8Dw&lc=UgynNE15dSMDLrGG9MN4AaABAg",
+      "author_masked": "M***",
+      "text_th": "😢 ทำ app หรือ เว็บ สำหรับ ย้าย โดยตรงก็ดี",
+      "text_vn": "😢 Làm hẳn một app hoặc trang web để chuyển tài khoản trực tiếp thì tốt quá.",
+      "text_en": "😢 It would be great to have an app or website just for transferring accounts directly.",
+      "summary_vn": "Dưới video gia hạn chuyển tài khoản đến 27/12, người chơi đề nghị có app hoặc web riêng để chuyển tài khoản trực tiếp.",
+      "summary_en": "Under the video about extending account transfer to Dec 27, a player suggests a dedicated app or website for direct account transfer.",
+      "content_kind": "comment",
+      "activity_type": "Bình luận",
+      "date_basis": "published_at",
+      "published_label": "8 giờ trước (~22:15 03/12)",
+      "sentiment": "Mixed",
+      "intent": "suggestion",
+      "keywords": [
+        "chuyển tài khoản vng"
+      ],
+      "theme": "Góp ý trải nghiệm chung",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "id": "youtube-e322b2b566d29c8c",
+      "topic": "Other",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-04T06:45:00+07:00"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-12-03.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 3,
+    "noise": 0,
+    "by_source": {
+      "TikTok": 2,
+      "YouTube": 1
+    },
+    "by_sentiment": {
+      "Positive": 2,
+      "Neutral": 0,
+      "Negative": 0,
+      "Mixed": 1
+    },
+    "by_topic": {
+      "Other": 2,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+    },
+    "by_segment": {
+      "unknown": 3
+    },
+    "nss": 66.7,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

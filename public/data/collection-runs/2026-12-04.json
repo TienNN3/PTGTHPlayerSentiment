@@ -1,0 +1,139 @@
+{
+  "target_date": "2026-12-04",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-04T23:39:11.649Z",
+  "status": "partial",
+  "added_feedback": 80,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 04/12/2026: thêm 80 phản hồi — Facebook 74 (playtogetherth 34, group trao đổi thẻ 493177613552238 20, group chính thức 9, 2 group chợ 9, fanpage 2), YouTube 3 (2 video Rubycia + 1 bình luận báo lỗi thú cưng chính), TikTok 3 bình luận. Chủ đề nổi bật: sự kiện Làng hộp nhạc được khen dễ thương, hỏi cách chuyển tài khoản sang VNG (hạn 27/12), trao đổi thẻ sự kiện. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Tìm nguồn mới: không có nguồn đạt tiêu chí. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 34,
+      "detail": "Ngày 04/12: quét New posts + Recent activity (67 bài), mở 60 permalink, giờ đăng lấy từ creation_time/created_time trong trang: thêm 34 (8 bài, 26 bình luận). Bỏ bài/bình luận của admin, lời cảm ơn đơn thuần, link trơn. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 6,
+      "detail": "Ngày 04/12: mở 7 bài mới nhất; thêm 6 (5 bài, 1 bình luận) — tin rao bán thẻ/trái cây/cày thuê."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 9,
+      "detail": "Ngày 04/12: Recent activity, mở 12 bài; thêm 9 (3 bài, 6 bình luận). Bỏ bài của tài khoản chính thức."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 04/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 05/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; 05/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Ngày 04/12: thêm 3 (3 bài, 0 bình luận) — tin rao bán đăng chéo từ group chợ."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 05/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Ngày 04/12: bài mới nhất 29/11, không có bài/bình luận ngày 04/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 20,
+      "detail": "Ngày 04/12: mở 11 bài; thêm 20 (6 bài, 14 bình luận) — trao đổi thẻ sự kiện, baobab, dừa. Bỏ 2 bài chỉ ghi \"❌ปิด\"."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Ngày 04/12: mở 14 bài gần nhất (JSON trong trang); thêm 2 bình luận người dùng (hỏi cách chuyển tài khoản, mới biết có server Thái). 6 bài đăng ngày 03–04/12 chưa có bình luận."
+    },
+    {
+      "key": "YouTube",
+      "status": "partial",
+      "added_feedback": 3,
+      "detail": "RSS 28 kênh + kênh chính thức (05/12): 2 video Play Together tiếng Thái ngày 04/12 của Rubycia (cánh pha lê băng, gấu nhỏ ôm ấm) — 0 bình luận. Video 04/12 khác của creator là Roblox/Free Fire/FC Mobile/Petit Planet/vlog → bỏ. Bình luận (youtubei) dưới 7 video kênh chính thức 30/11–04/12: thêm 1 (báo lỗi không bỏ chọn được thú cưng chính, giờ gần đúng). Tìm kiếm 6 từ khoá: không có kênh mới."
+    },
+    {
+      "key": "TikTok",
+      "status": "partial",
+      "added_feedback": 3,
+      "detail": "Ngày 04/12: quét 76 creator (56 bắt buộc + 20 last_checked cũ nhất) + kênh chính thức; không creator nào có video Play Together tiếng Thái ngày 04/12. Bình luận tiếng Thái ngày 04/12: kênh chính thức 1 (hỏi ngày ra mắt), @rukkung2000 1 (xin mẹo câu cá to), @phoenix.s56 1 (khen đẹp); bỏ bình luận tiếng Việt/emoji/tag tên. Không CAPTCHA."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together ไทย\", \"แลกเปลี่ยน play together\" — chỉ ra group Việt Nam/Global hoặc group đã theo dõi",
+      "youtube (lọc tuần): \"play together ไทย\", \"playtogether vng\", \"เพลย์ทูเก็ตเตอร์\", \"#playtogethervng\", \"#playtogetherth\", \"play together หมู่บ้านกล่องดนตรี\" — chỉ kênh đã theo dõi, Don't Starve Together, nhạc Giáng sinh",
+      "tiktok (video): \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"#playtogetherth\", \"play together vng รีวิว\" — chủ yếu kênh chính thức và creator Việt Nam (#ptgcreator)",
+      "look-alike: hashtag game chính \"play together #roblox #freefire ไทย\" — không có kết quả tiếng Thái mới; gợi ý tài khoản TikTok web cá nhân hoá theo người xem Việt Nam nên không dùng"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; người dùng tự cập nhật tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 72,
+      "Facebook Fanpage": 2,
+      "YouTube": 3,
+      "TikTok": 3
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 34,
+      "Facebook Group · 1772363333745643": 9,
+      "Facebook Group · 815754622673816": 6,
+      "Facebook Group · 473704433937505": 3,
+      "Facebook Group · 493177613552238": 20,
+      "Facebook Fanpage · @playtogetherthailandofficial": 2,
+      "YouTube": 3,
+      "TikTok": 3
+    },
+    "by_kind": {
+      "post": 25,
+      "comment": 53,
+      "video": 2
+    },
+    "by_sentiment": {
+      "Neutral": 57,
+      "Positive": 15,
+      "Mixed": 5,
+      "Negative": 3
+    }
+  }
+}

@@ -1,30 +1,33 @@
 {
   "target_date": "2026-12-01",
   "time_zone": "Asia/Bangkok",
-  "checked_at": "2026-12-01T23:42:12.220Z",
+  "checked_at": "2026-12-04T14:50:15.586Z",
   "status": "partial",
-  "added_feedback": 4,
+  "added_feedback": 129,
   "added_ratings": 0,
   "collection_complete": false,
-  "summary_vn": "Ngày 01/12/2026: thêm 4 phản hồi — YouTube 3 (video sự kiện Giáng sinh của Teddy Chanelplay, Wine Channel và video sự kiện mới phát quà của Rubycia), TikTok 1 (video sự kiện chào Giáng sinh của @teddychanel); cả 4 đều Positive. Toàn bộ Facebook (group + fanpage) vẫn bị chặn vì phiên Facebook trong trình duyệt tích hợp đã đăng xuất (lượt thứ 5 liên tiếp; Facebook 25/11–01/12 chưa chạy bù được). Không có bình luận tiếng Thái hợp lệ ngày 01/12 trên YouTube/TikTok. Không có nguồn mới đạt tiêu chí (loại 1 tài khoản TikTok hashtag-farm). Sensor Tower bỏ qua theo runbook.",
+  "summary_vn": "Ngày 01/12/2026: thêm 4 phản hồi — YouTube 3 (video sự kiện Giáng sinh của Teddy Chanelplay, Wine Channel và video sự kiện mới phát quà của Rubycia), TikTok 1 (video sự kiện chào Giáng sinh của @teddychanel); cả 4 đều Positive. Toàn bộ Facebook (group + fanpage) vẫn bị chặn vì phiên Facebook trong trình duyệt tích hợp đã đăng xuất (lượt thứ 5 liên tiếp; Facebook 25/11–01/12 chưa chạy bù được). Không có bình luận tiếng Thái hợp lệ ngày 01/12 trên YouTube/TikTok. Không có nguồn mới đạt tiêu chí (loại 1 tài khoản TikTok hashtag-farm). Sensor Tower bỏ qua theo runbook. Chạy bù Facebook 04/12 (đã đăng nhập lại): thêm 125 phản hồi — 1772363333745643 3, 473704433937505 2, 493177613552238 2, 815754622673816 6, @playtogetherthailandofficial 1, playtogetherth 111.",
   "sources": [
     {
       "key": "Facebook Group · playtogetherth",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "partial",
+      "added_feedback": 111,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 111 (26 bài, 85 bình luận). Đã mở 184 permalink; bình luận chỉ gồm phần trang tải sẵn (thường ≤10/bài).",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Group · 815754622673816",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "collected",
+      "added_feedback": 6,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 6 (6 bài, 0 bình luận).",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Group · 1772363333745643",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 3 (0 bài, 3 bình luận). Bỏ bài của tài khoản chính thức/admin.",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Group · 562362538882428",
@@ -46,9 +49,10 @@
     },
     {
       "key": "Facebook Group · 473704433937505",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 2 (2 bài, 0 bình luận).",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Group · 847315523442353",
@@ -58,21 +62,24 @@
     },
     {
       "key": "Facebook Group · 253674809721451",
-      "status": "blocked",
+      "status": "no_new",
       "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: không có bài/bình luận mới của người chơi. Group rất ít bài.",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Group · 493177613552238",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 2 (2 bài, 0 bình luận). Một số bài duyệt muộn mang giờ duyệt.",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "Facebook Fanpage · @playtogetherthailandofficial",
-      "status": "blocked",
-      "added_feedback": 0,
-      "detail": "Bị chặn lượt 02/12 (ngày 01/12): phiên Facebook trong trình duyệt tích hợp vẫn đăng xuất (hộp thoại \"Tiếp tục dưới tên …\", lần thứ 5 liên tiếp từ lượt 28/11). Không đăng nhập theo quy tắc → chưa thu thập 25/11–01/12, cần người dùng đăng nhập lại Facebook trong trình duyệt tích hợp rồi chạy bù."
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Chạy bù 04/12 sau khi Facebook đăng nhập lại: thêm 1 (0 bài, 1 bình luận). Chỉ bình luận người dùng dưới 25 bài gần nhất.",
+      "backfilled_at": "2026-12-04T14:50:15.586Z"
     },
     {
       "key": "YouTube",
@@ -117,17 +124,34 @@
   "new_feedback": {
     "by_source": {
       "YouTube": 3,
-      "TikTok": 1
+      "TikTok": 1,
+      "Facebook Group": 124,
+      "Facebook Fanpage": 1
     },
     "by_community": {
       "YouTube": 3,
-      "TikTok": 1
+      "TikTok": 1,
+      "Facebook Group · 1772363333745643": 3,
+      "Facebook Group · 473704433937505": 2,
+      "Facebook Group · 493177613552238": 2,
+      "Facebook Group · 815754622673816": 6,
+      "Facebook Fanpage · @playtogetherthailandofficial": 1,
+      "Facebook Group · playtogetherth": 111
     },
     "by_kind": {
-      "video": 4
+      "video": 4,
+      "comment": 89,
+      "post": 36
     },
     "by_sentiment": {
-      "Positive": 4
+      "Positive": 27,
+      "Negative": 20,
+      "Neutral": 74,
+      "Mixed": 8
     }
+  },
+  "facebook_backfill": {
+    "at": "2026-12-04T14:50:15.586Z",
+    "added_feedback": 125
   }
 }

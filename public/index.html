@@ -203,6 +203,7 @@
     .net-tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; background:var(--negative-soft); color:var(--negative); white-space:nowrap; }
     [data-panel="network"] .section-title { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
     [data-panel="network"] .filters { margin-bottom:12px; }
+    #netChartTitle { margin:0; } [data-panel="network"] .card-head:has([data-net-group]) { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:8px; }
     .intent-tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; background:var(--brand-soft); color:var(--brand); white-space:nowrap; }
     .summary-line { font-size:12px; color:var(--muted); font-style:italic; }
     .chips.compact { gap:5px; } .chips.compact .chip { padding:3px 9px; font-size:12px; }
@@ -752,7 +753,7 @@
       <p id="netScope" class="caption"></p>
       <section id="netKpis" class="kpi-band kpi-4" aria-label="Chỉ số mạng"></section>
       <section class="grid">
-        <article class="card span-8"><div class="card-head"><h2>Số phàn nàn theo tháng</h2><p>Chia theo triệu chứng</p></div><div class="chart-wrap"><canvas id="netChart" aria-label="Biểu đồ phàn nàn mạng theo tháng"></canvas></div></article>
+        <article class="card span-8"><div class="card-head"><div><h2 id="netChartTitle">Số phàn nàn theo tháng</h2><p>Chia theo triệu chứng · chế độ Ngày: bấm cột để xem phản hồi của ngày đó</p></div><div class="segmented mini" role="group" aria-label="Gộp theo"><button data-net-group="day">Ngày</button><button data-net-group="week">Tuần</button><button data-net-group="month" class="active">Tháng</button></div></div><div class="chart-wrap"><canvas id="netChart" aria-label="Biểu đồ phàn nàn mạng theo tháng"></canvas></div></article>
         <article class="card span-4"><div class="card-head"><h2>Theo loại mạng</h2><p>Người chơi có nói rõ mạng đang dùng không</p></div><div id="netByNetwork" class="bar-list"></div></article>
         <article class="card span-4"><div class="card-head"><h2>Theo triệu chứng</h2></div><div id="netBySymptom" class="bar-list"></div></article>
         <article class="card span-4"><div class="card-head"><h2>Theo nguồn</h2></div><div id="netBySource" class="bar-list"></div></article>
@@ -1315,9 +1316,15 @@
       netBars('#netByNetwork',net,n,NET_LABELS);netBars('#netBySymptom',sym,n,SYMPTOM_LABELS);netBars('#netBySource',countBy(items,i=>sourceLabel(channelName(i))),n);
       const carriers=countBy(items.filter(i=>i.network_issue.carrier),i=>i.network_issue.carrier);
       if(carriers.length)netBars('#netByCarrier',carriers,n);else $('#netByCarrier').innerHTML='<p class="empty-note">Chưa có phản hồi nào nhắc tên nhà mạng.</p>';
-      const months=[...new Set(items.map(i=>i.date.slice(0,7)))].sort();
-      if(months.length){const first=months[0],lastM=months.at(-1),all=[];for(let m=first;m<=lastM;){all.push(m);const [y,mo]=m.split('-').map(Number);m=mo===12?`${y+1}-01`:`${y}-${String(mo+1).padStart(2,'0')}`}
-        chart('netChart','bar',{labels:all.map(m=>`${m.slice(5)}/${m.slice(0,4)}`),datasets:Object.keys(SYMPTOM_LABELS).map(k=>({label:SYMPTOM_LABELS[k],data:all.map(m=>items.filter(i=>i.date.startsWith(m)&&i.network_issue.symptom===k).length),backgroundColor:cssVar(SYMPTOM_COLORS[k]),borderRadius:4})).filter(d=>d.data.some(Boolean))},{scales:{x:{stacked:true,ticks:{color:cssVar('--muted'),maxRotation:0,autoSkipPadding:8},grid:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{color:cssVar('--muted'),precision:0},grid:{color:'rgba(129,144,168,.15)'}}}})}
+      // Gộp theo ngày / tuần (bắt đầu thứ Hai) / tháng; khoảng trống giữa các mốc vẫn hiện cột 0 để thấy nhịp theo thời gian.
+      const group=state.netGroup||'month',keyOf=d=>group==='day'?d:group==='week'?dateAdd(d,-((new Date(`${d}T00:00:00Z`).getUTCDay()+6)%7)):d.slice(0,7);
+      const next=k=>{if(group==='day')return dateAdd(k,1);if(group==='week')return dateAdd(k,7);const [y,mo]=k.split('-').map(Number);return mo===12?`${y+1}-01`:`${y}-${String(mo+1).padStart(2,'0')}`};
+      const label=k=>group==='day'?shortDate(k):group==='week'?`Tuần ${shortDate(k)}`:`${k.slice(5)}/${k.slice(0,4)}`;
+      document.querySelectorAll('[data-net-group]').forEach(b=>b.classList.toggle('active',b.dataset.netGroup===group));
+      $('#netChartTitle').textContent={day:'Số phàn nàn theo ngày',week:'Số phàn nàn theo tuần',month:'Số phàn nàn theo tháng'}[group];
+      const keys=[...new Set(items.map(i=>keyOf(i.date)))].sort();
+      if(keys.length){const all=[];for(let k=keys[0];k<=keys.at(-1);k=next(k))all.push(k);
+        chart('netChart','bar',{labels:all.map(label),datasets:Object.keys(SYMPTOM_LABELS).map(k=>({label:SYMPTOM_LABELS[k],data:all.map(b=>items.filter(i=>keyOf(i.date)===b&&i.network_issue.symptom===k).length),backgroundColor:cssVar(SYMPTOM_COLORS[k]),borderRadius:group==='day'?2:4})).filter(d=>d.data.some(Boolean))},{onClick:(e,els)=>{if(group!=='day'||!els.length)return;const d=all[els[0].index];if([...$('#netDayFilter').options].some(o=>o.value===d)){$('#netDayFilter').value=d;renderNetRows();$('#netRows').scrollIntoView({behavior:'smooth',block:'start'})}},scales:{x:{stacked:true,ticks:{color:cssVar('--muted'),maxRotation:0,autoSkipPadding:8},grid:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{color:cssVar('--muted'),precision:0},grid:{color:'rgba(129,144,168,.15)'}}}})}
       else if(state.charts.netChart){state.charts.netChart.destroy();delete state.charts.netChart}
       const uniq=(rows,f)=>[...new Set(rows.map(f))];
       $('#netDays').innerHTML=days.sort((a,b)=>b[0].localeCompare(a[0])).map(([date,c])=>{const rows=items.filter(i=>i.date===date);return`<tr><td data-label="Ngày"><button class="link-btn" data-net-day="${esc(date)}">${esc(dateLabel(date))}</button></td><td class="num" data-label="Số phản hồi">${c}</td><td data-label="Mạng" data-raw>${uniq(rows,i=>tr(NET_LABELS[i.network_issue.network])).map(esc).join(', ')}</td><td data-label="Triệu chứng" data-raw>${uniq(rows,i=>tr(SYMPTOM_LABELS[i.network_issue.symptom])).map(esc).join(', ')}</td><td data-label="Nguồn" data-raw>${uniq(rows,i=>tr(sourceLabel(channelName(i)))).map(esc).join(', ')}</td><td data-label="Nội dung chính" data-raw>${rows.slice(0,3).map(i=>esc(netNote(i))).join(' · ')}</td></tr>`}).join('')||'<tr><td colspan="6" class="empty">Không có phản hồi về mạng/độ trễ trong phạm vi này.</td></tr>';
@@ -1412,6 +1419,7 @@
     $('#includeUndated').onchange=()=>{state.page=1;setupFilters(explorerItems());renderFeedback()};
     $('#copyReport').onclick=copyReport;
     document.querySelectorAll('[data-net-scope]').forEach(b=>b.onclick=()=>{state.netScope=b.dataset.netScope;renderNetwork()});
+    document.querySelectorAll('[data-net-group]').forEach(b=>b.onclick=()=>{state.netGroup=b.dataset.netGroup;renderNetwork()});
     ['netNetFilter','netSymFilter','netSrcFilter','netDayFilter'].forEach(id=>$(`#${id}`).onchange=renderNetRows);
     document.querySelectorAll('[data-quick-sent]').forEach(b=>b.onclick=()=>{const sel=$('#sentimentFilter');sel.value=[...sel.options].some(o=>o.value===b.dataset.quickSent)?b.dataset.quickSent:'';state.page=1;renderFeedback()});
     const compactLayout=matchMedia('(max-width:760px)');

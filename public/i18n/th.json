@@ -647,7 +647,11 @@
     "Mỗi dòng là một ngày có phản hồi về mạng/độ trễ, mới nhất trước. Bấm ngày để lọc danh sách bên dưới.": "แต่ละแถวคือวันที่มีความคิดเห็นเรื่องเครือข่าย/ความหน่วง ล่าสุดก่อน คลิกวันที่เพื่อกรองรายการด้านล่าง",
     "Phản hồi người chơi nói về lag, độ trễ thao tác, rớt mạng / bị đá ra, vào game chậm hoặc tốn dữ liệu, kể cả khi dùng 4G, 5G hay wifi. Lọc bằng từ khoá Thái/Việt/Anh rồi đọc lại từng phản hồi; giật do máy yếu hoặc văng game không liên quan mạng không được tính.": "ความคิดเห็นของผู้เล่นเรื่องแลค ดีเลย์ เน็ตหลุด/ถูกเด้งออก โหลดช้า หรือเปลืองเน็ต รวมถึงตอนใช้ 4G, 5G หรือ wifi คัดด้วยคีย์เวิร์ดไทย/เวียดนาม/อังกฤษแล้วอ่านทีละรายการ ไม่นับอาการกระตุกจากเครื่องสเปกต่ำหรือเกมเด้งที่ไม่เกี่ยวกับเครือข่าย",
     "Nói rõ {0}G/{1}G/di động": "ระบุ {0}G/{1}G/เน็ตมือถือ",
-    "Dữ liệu di động (không rõ {0}G/{1}G)": "เน็ตมือถือ (ไม่ระบุ {0}G/{1}G)"
+    "Dữ liệu di động (không rõ {0}G/{1}G)": "เน็ตมือถือ (ไม่ระบุ {0}G/{1}G)",
+    "Tháng": "เดือน",
+    "Số phàn nàn theo ngày": "จำนวนคำร้องเรียนรายวัน",
+    "Số phàn nàn theo tuần": "จำนวนคำร้องเรียนรายสัปดาห์",
+    "Chia theo triệu chứng · chế độ Ngày: bấm cột để xem phản hồi của ngày đó": "แยกตามอาการ · มุมมองรายวัน: คลิกแท่งเพื่อดูความคิดเห็นของวันนั้น"
   },
   "terms": {
     "Activities (fishing, bugs, pets, housing, jobs, minigames)": "กิจกรรมในเกม (ตกปลา จับแมลง สัตว์เลี้ยง บ้าน อาชีพ มินิเกม)",

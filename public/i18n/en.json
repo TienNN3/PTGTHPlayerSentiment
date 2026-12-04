@@ -647,7 +647,11 @@
     "Mỗi dòng là một ngày có phản hồi về mạng/độ trễ, mới nhất trước. Bấm ngày để lọc danh sách bên dưới.": "Each row is a day with network/latency feedback, newest first. Click a date to filter the list below.",
     "Phản hồi người chơi nói về lag, độ trễ thao tác, rớt mạng / bị đá ra, vào game chậm hoặc tốn dữ liệu, kể cả khi dùng 4G, 5G hay wifi. Lọc bằng từ khoá Thái/Việt/Anh rồi đọc lại từng phản hồi; giật do máy yếu hoặc văng game không liên quan mạng không được tính.": "Player feedback about lag, input delay, disconnects / being kicked out, slow loading or high data use, including on 4G, 5G or wifi. Found with Thai/Vietnamese/English keywords, then each item was read; stutter from weak phones or crashes unrelated to the network are not counted.",
     "Nói rõ {0}G/{1}G/di động": "Mentions {0}G/{1}G/mobile data",
-    "Dữ liệu di động (không rõ {0}G/{1}G)": "Mobile data ({0}G/{1}G not stated)"
+    "Dữ liệu di động (không rõ {0}G/{1}G)": "Mobile data ({0}G/{1}G not stated)",
+    "Tháng": "Month",
+    "Số phàn nàn theo ngày": "Complaints by day",
+    "Số phàn nàn theo tuần": "Complaints by week",
+    "Chia theo triệu chứng · chế độ Ngày: bấm cột để xem phản hồi của ngày đó": "Split by symptom · Day view: click a bar to see that day's feedback"
   },
   "terms": {
     "biểu tượng cảm xúc": "emoji",

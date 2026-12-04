@@ -29,7 +29,16 @@
       "text_vn_machine": "Phản hồi trung tính về lỗi, lag, treo hoặc văng game. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "Can this even download? It's so slow",
-      "summary_en": "Complains the game downloads too slowly."
+      "summary_en": "Complains the game downloads too slowly.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải game",
+        "note_vn": "Tải game chậm, hỏi có tải được không",
+        "note_en": "Download is slow, asks if it will finish",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "android-4ea5356488115ed2",

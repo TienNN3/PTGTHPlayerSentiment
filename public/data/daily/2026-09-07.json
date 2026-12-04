@@ -154,7 +154,16 @@
       ],
       "app_version": null,
       "text_en": "Loading is a bit slow but it's so fun, totally amazing, girl.",
-      "summary_en": "Says the game is fun despite slow loading."
+      "summary_en": "Says the game is fun despite slow loading.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải hơi lâu nhưng game vui",
+        "note_en": "Loading a bit long but game is fun",
+        "label_method": "ai_review"
+      }
     }
   ],
   "metrics": {

@@ -1471,7 +1471,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-20T23:53:18.373Z"
+      "collected_at": "2026-11-20T23:53:18.373Z",
+      "network_issue": {
+        "network": "mobile",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Chuyển sang mạng di động của mình thì vào được",
+        "note_en": "Switching to own mobile data fixed it",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -4023,6 +4032,111 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-11-23T11:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-d9f3dd26d3239cb9",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "U***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมาก",
+      "text_vn": "Vui lắm.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen game rất vui.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "Very fun.",
+      "summary_en": "Says the game is very fun."
+    },
+    {
+      "id": "gplay-vng-55fec4e528e0e331",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "P***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เกมน่ามาก เกมเกรียนๆปั่นๆแบบนี้ชอบๆ น่ารักกๆๆๆ",
+      "text_vn": "Game cuốn lắm (?), thích mấy game lầy lội nhây nhây kiểu này, dễ thương quá trời.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "giải trí"
+      ],
+      "summary_vn": "Thích game lầy lội, dễ thương.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "Really appealing game (?), I love silly, chaotic games like this. So cute.",
+      "summary_en": "Loves the silly, cute style of the game."
+    },
+    {
+      "id": "gplay-vng-885fb0f846272c32",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ศ***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมากกกค่ะะะ",
+      "text_vn": "Vui lắmmm ạaa.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen game rất vui.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "Sooo fun.",
+      "summary_en": "Says the game is very fun."
     }
   ],
   "report": {
@@ -4058,17 +4172,18 @@
     ]
   },
   "metrics": {
-    "volume": 111,
+    "volume": 114,
     "noise": 0,
     "by_source": {
       "Facebook Group": 79,
       "YouTube": 2,
       "TikTok": 8,
       "App Store": 1,
-      "LINE OpenChat": 21
+      "LINE OpenChat": 21,
+      "Google Play": 3
     },
     "by_sentiment": {
-      "Positive": 44,
+      "Positive": 47,
       "Neutral": 50,
       "Negative": 14,
       "Mixed": 3
@@ -4078,19 +4193,19 @@
       "Login / Account / Data": 7,
       "Gacha / Shop / Pricing": 12,
       "Event & Update content": 30,
-      "Other": 13
+      "Other": 16
     },
     "by_segment": {
-      "unknown": 111
+      "unknown": 114
     },
-    "nss": 27,
+    "nss": 28.9,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 5,
       "ios_avg": 1,
       "star_1": 1,
-      "star_5": 0
+      "star_5": 3
     }
   },
   "data_mode": "production",
@@ -4102,8 +4217,8 @@
       "granularity": "day",
       "incremental_avg_rating": 3.7527,
       "total_avg_rating": 4.6527,
-      "incremental_rating_count": -0.46620000000000017,
-      "total_rating_count": 386.6066,
+      "incremental_rating_count": -0.6207000000000003,
+      "total_rating_count": 514.6545,
       "source": "Sensor Tower"
     },
     {

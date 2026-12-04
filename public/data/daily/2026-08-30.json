@@ -109,7 +109,16 @@
       ],
       "app_version": null,
       "text_en": "Download stuck at 0MB.",
-      "summary_en": "Game download stuck at 0MB."
+      "summary_en": "Game download stuck at 0MB.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải dữ liệu",
+        "note_vn": "Tải bị đứng ở 0MB",
+        "note_en": "Download stuck at 0MB",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-da6b0fde8861d5ce",

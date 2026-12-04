@@ -56,7 +56,16 @@
       "text_vn_machine": "Phản hồi trái chiều về hoạt động và tính năng trong game. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "Good game, lots to do. But when entering the game, the home address check takes forever, my home wifi isn't bad at all, but I wait so long. Please fix it, once it's fixed I'll come back and give 5 stars.",
-      "summary_en": "Likes the game but the home address check on login takes very long."
+      "summary_en": "Likes the game but the home address check on login takes very long.",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game, kiểm tra nhà",
+        "note_vn": "Bước kiểm tra địa chỉ nhà khi vào game rất lâu dù wifi tốt",
+        "note_en": "House address check on login takes very long despite good wifi",
+        "label_method": "ai_review"
+      }
     }
   ],
   "metrics": {

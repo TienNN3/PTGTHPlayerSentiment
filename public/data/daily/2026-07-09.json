@@ -76,7 +76,16 @@
       ],
       "app_version": "2.29.0",
       "text_en": "I left the game for a moment and got kicked out and had to log in again. I tried the account transfer code to VNG again but it doesn't work, so how am I supposed to log back in? I just bought items in the game. Everything in the game is more expensive and the system is so bad.",
-      "summary_en": "Logged out, and the account transfer code can't be reused."
+      "summary_en": "Logged out, and the account transfer code can't be reused.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "thoát app tạm",
+        "note_vn": "Rời game chút là mất kết nối, phải đăng nhập lại",
+        "note_en": "Leaving game briefly drops session, must log in again",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-44cd960ca831f68b",

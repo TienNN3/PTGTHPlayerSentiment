@@ -232,7 +232,16 @@
       "text_vn_machine": "Phản hồi trái chiều về trải nghiệm chung và quảng cáo. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "The game is totally great, chill and relaxing, no need to think much. There's some lag, but it's fun so I let it slide 🤣",
-      "summary_en": "Praises the relaxing game; some lag but still fun."
+      "summary_en": "Praises the relaxing game; some lag but still fun.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game vui nhưng có lag",
+        "note_en": "Game is fun but laggy",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "android-f21ce2384b498063",

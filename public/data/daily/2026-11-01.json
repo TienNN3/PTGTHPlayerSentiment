@@ -150,7 +150,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-02T02:37:39.057Z"
+      "collected_at": "2026-11-02T02:37:39.057Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải tài nguyên sau cài lại",
+        "note_vn": "Tải tài nguyên bị đứng ở 0%, không nhích",
+        "note_en": "Resource download stuck at 0%, not progressing",
+        "label_method": "ai_review"
+      }
     },
     {
       "date_basis": "published_at",

@@ -38,7 +38,16 @@
       ],
       "app_version": null,
       "text_en": "Why can't it download (resources)? It says network error, I've tried every fix and don't know what else to do. But the game looks so good, I really want to play.",
-      "summary_en": "Can't download resources due to a network error despite wanting to play."
+      "summary_en": "Can't download resources due to a network error despite wanting to play.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải tài nguyên",
+        "note_vn": "Không tải được tài nguyên, báo lỗi mạng",
+        "note_en": "Cannot download resources, network error shown",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

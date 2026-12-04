@@ -113,7 +113,16 @@
       ],
       "app_version": "2.30.0",
       "text_en": "Everything was fine until the move to VNG. Items feel harder to get and more expensive, and the stuff that matters got removed. No idea what part of the brain came up with this. The game will die from greed, only sucking money and not caring about players. People only keep playing because they've already topped up a lot. Reporting doesn't help: I topped up through the bank and didn't get my items, sent a refund request and got no reply. The game's backend system is as bad as it gets. On top of that it's been awful since the move: good internet but it still asks me to connect to the network, and if I leave the app for a moment it kicks me back to the start screen. Truly a trash game.",
-      "summary_en": "Since VNG: pricier items, missing top-ups, no support replies, frequent kicks."
+      "summary_en": "Since VNG: pricier items, missing top-ups, no support replies, frequent kicks.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "thoát app tạm",
+        "note_vn": "Mạng tốt vẫn bắt kết nối, rời app là văng về đầu",
+        "note_en": "Good network yet asks to reconnect; leaving app kicks to start",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

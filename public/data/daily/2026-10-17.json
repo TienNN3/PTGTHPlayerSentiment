@@ -786,7 +786,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-10-17T23:38:04.063Z"
+      "collected_at": "2026-10-17T23:38:04.063Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Hỏi ai bị giật, máy mình giật nhiều",
+        "note_en": "Asks if others stutter; theirs stutters a lot",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -2020,7 +2029,16 @@
       ],
       "app_version": "2.32.0",
       "text_en": "Why is it so buggy, and laggy too? It's so buggy that I ended up cursing at someone and got cursed back, all because of bugs.",
-      "summary_en": "Game is buggy and laggy, causing fights with players."
+      "summary_en": "Game is buggy and laggy, causing fights with players.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Nhiều lỗi và game còn bị giật",
+        "note_en": "Many bugs and the game also stutters",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-2745b66c01988785",

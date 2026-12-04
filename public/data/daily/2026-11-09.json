@@ -1061,7 +1061,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-09T23:23:10.855Z"
+      "collected_at": "2026-11-09T23:23:10.855Z",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Bật WiFi thì lỗi, tắt WiFi mới hiện lên",
+        "note_en": "Error when WiFi on; works after turning WiFi off",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -1864,7 +1873,16 @@
       ],
       "app_version": "2.33.0",
       "text_en": "Takes forever to load. Honestly the weirdest app to load in the whole universe.",
-      "summary_en": "Complains the game takes very long to load."
+      "summary_en": "Complains the game takes very long to load.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải game rất lâu",
+        "note_en": "Game takes very long to load",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {
@@ -1942,8 +1960,8 @@
       "granularity": "day",
       "incremental_avg_rating": 3.122,
       "total_avg_rating": 4.4099,
-      "incremental_rating_count": 0.059599999999999875,
-      "total_rating_count": 385.6081,
+      "incremental_rating_count": 0.07930000000000037,
+      "total_rating_count": 513.3255,
       "source": "Sensor Tower"
     },
     {

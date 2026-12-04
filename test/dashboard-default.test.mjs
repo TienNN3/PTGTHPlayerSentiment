@@ -270,3 +270,19 @@ test("offers Thai with the original Thai text from the collected source", async 
   assert.ok(missing.length < 10, `Thai UI strings missing: ${missing.slice(0, 5).join(" | ")}`);
   await readFile(new URL("../public/how-it-works.th.md", import.meta.url), "utf8");
 });
+
+test("network & latency tab reads an all-time index that matches tagged feedback", async () => {
+  const html = await readFile(new URL("../public/index.html", import.meta.url), "utf8");
+  assert.match(html, /data-tab="network"/);
+  assert.match(html, /data-panel="network"/);
+  assert.match(html, /fetchJson\('data\/network-issues\.json'\)/);
+  const index = JSON.parse(await readFile(new URL("../public/data/network-issues.json", import.meta.url), "utf8"));
+  assert.equal(index.count, index.items.length);
+  for (const item of index.items) {
+    assert.ok(["4G", "5G", "mobile", "wifi", "unspecified"].includes(item.network_issue.network), item.id);
+    assert.ok(["lag", "delay", "disconnect", "slow_load", "data_usage"].includes(item.network_issue.symptom), item.id);
+    assert.ok(item.network_issue.note_vn && item.network_issue.note_en, item.id);
+  }
+  const dates = index.items.map((item) => item.date);
+  assert.deepEqual(dates, [...dates].sort().reverse(), "newest first");
+});

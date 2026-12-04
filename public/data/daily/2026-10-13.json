@@ -2454,7 +2454,16 @@
       ],
       "app_version": "2.32.0",
       "text_en": "Ugh, loading is so slow. I waited forever and still couldn't get in — even listened to music while waiting and still nothing. So annoying. When will I ever get to play?",
-      "summary_en": "Complains loading is extremely slow and they still can't get in."
+      "summary_en": "Complains loading is extremely slow and they still can't get in.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải cực chậm, đợi mãi không vào được game",
+        "note_en": "Extremely slow loading, waited forever without getting in",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-d5410d5ae3189e1b",

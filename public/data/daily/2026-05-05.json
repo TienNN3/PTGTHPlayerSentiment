@@ -57,7 +57,16 @@
       "text_vn_machine": "Phản hồi tiêu cực về lỗi, lag, treo hoặc văng game. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "Really bad, graphics aren't nice. Please pass this on to the devs: the servers are so crowded they lag and you keep cramming more people in. The character dialogue is annoying and too wordy too. If you fix it I'll update my review, thanks.",
-      "summary_en": "Complains about graphics, laggy overcrowded servers and annoying NPC dialogue."
+      "summary_en": "Complains about graphics, laggy overcrowded servers and annoying NPC dialogue.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Server quá đông người gây lag",
+        "note_en": "Overcrowded server causes lag",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "android-9e42255b24209ad4",

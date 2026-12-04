@@ -95,7 +95,8 @@ Translations must be clear on first read and fit the game context. No word-by-wo
 - **By source**: KPI row (sources with feedback, biggest source, Facebook/YouTube/Store share, most negative source), share-of-discussion pie chart, sentiment by source, per-source cards, list of sources with no data (collapsed), table by source and by day.
 - **Store reviews**: KPI row for VNG app rating (Google Play, App Store, new ratings), weekly rating chart, table by app, review KPIs for the period, star distribution, praise / complaint / star-mismatch reviews.
 - **Feedback list**: cards, newest first; each card has sentiment, content type, source, summary, translation, original (click to open), keywords (click to filter), link; quick filter chips by sentiment; filters by date, source, sentiment, content type, keyword, text search; CSV download.
-- Every clickable chip/card/table filters into the Feedback list. Shareable links per tab: `#overview`, `#sources`, `#store`, `#feedback`.
+- **Network & latency**: feedback about lag, input delay, disconnects / being kicked out, slow loading or high data use (including 4G / 5G / wifi and carriers). Shows **all time** by default (switch to "Selected period"): KPIs, a monthly chart split by symptom, breakdowns by network type / symptom / source / carrier, a **daily log** (click a date to filter) and the feedback list with links. Data comes from `public/data/network-issues.json`, built by `scripts/build-network-index.mjs` from items with a `network_issue` field.
+- Every clickable chip/card/table filters into the Feedback list. Shareable links per tab: `#overview`, `#sources`, `#store`, `#network`, `#feedback`.
 
 ## 6. File structure
 

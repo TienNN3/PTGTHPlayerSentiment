@@ -92,8 +92,9 @@ Bản dịch phải đọc một lần là hiểu, đúng ngữ cảnh game. Kh�
 - **Từ khoá theo nguồn** (Tổng quan và Theo nguồn): mỗi loại nguồn (group Facebook, fanpage, YouTube, TikTok, LINE OpenChat, store) một cột với các từ khoá nhắc nhiều nhất trong kỳ; bấm để lọc danh sách theo đúng loại nguồn + từ khoá (bộ lọc Nguồn có nhóm "Theo loại nguồn").
 - **Theo nguồn**: hàng KPI (số nguồn có phản hồi, nguồn lớn nhất, tỷ lệ Facebook/YouTube/Store, nguồn tiêu cực cao nhất), biểu đồ tròn thị phần thảo luận, tỷ lệ cảm xúc theo nguồn, thẻ từng nguồn, danh sách nguồn chưa có dữ liệu (thu gọn), bảng theo nguồn và theo ngày.
 - **Đánh giá store**: hàng KPI điểm app VNG (Google Play, App Store, lượt đánh giá mới), biểu đồ điểm theo tuần, bảng theo app, KPI review trong kỳ, phân bố sao, review khen / chê / lệch số sao.
+- **Mạng & độ trễ**: phản hồi than lag, độ trễ thao tác, rớt mạng / bị đá ra, vào game chậm hoặc tốn dữ liệu (kể cả 4G / 5G / wifi, nhà mạng), mặc định xem **toàn thời gian** (đổi sang "Kỳ đang chọn" được): KPI, biểu đồ theo tháng chia theo triệu chứng, phân bố theo loại mạng / triệu chứng / nguồn / nhà mạng, **nhật ký theo ngày** (bấm ngày để lọc) và danh sách phản hồi kèm link. Dữ liệu từ `public/data/network-issues.json`, tạo bằng `scripts/build-network-index.mjs` từ các mục có trường `network_issue`.
 - **Danh sách phản hồi**: dạng thẻ, mới nhất trước; mỗi thẻ có cảm xúc, loại nội dung, nguồn, câu tóm tắt, bản dịch, nguyên văn (bấm để mở), từ khoá (bấm để lọc), link; chip lọc nhanh theo cảm xúc; lọc theo ngày, nguồn, cảm xúc, loại nội dung, từ khoá, tìm chữ; tải CSV.
-- Mọi chip/thẻ/bảng bấm được đều lọc sang Danh sách phản hồi. Link chia sẻ theo tab: `#overview`, `#sources`, `#store`, `#feedback`.
+- Mọi chip/thẻ/bảng bấm được đều lọc sang Danh sách phản hồi. Link chia sẻ theo tab: `#overview`, `#sources`, `#store`, `#network`, `#feedback`.
 
 ### Bố cục PC và mobile
 

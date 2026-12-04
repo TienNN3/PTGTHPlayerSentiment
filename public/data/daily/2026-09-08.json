@@ -36,7 +36,16 @@
       ],
       "app_version": null,
       "text_en": "Loading takes so long, or maybe my home internet is just bad.",
-      "summary_en": "Complains of slow loading, possibly due to weak internet."
+      "summary_en": "Complains of slow loading, possibly due to weak internet.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải lâu, nghi do mạng nhà tệ",
+        "note_en": "Loading slow, suspects poor home internet",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

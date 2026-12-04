@@ -3880,7 +3880,16 @@
       "label_method": "ai_review",
       "text_vn_machine": "Đắt quá",
       "text_en": "So laggy (?)",
-      "summary_en": "Complains it's too expensive."
+      "summary_en": "Complains it's too expensive.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Than game lag quá",
+        "note_en": "Complains game is very laggy",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "facebook-8c7b2d6ce65e9f04",

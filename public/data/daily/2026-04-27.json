@@ -158,7 +158,16 @@
       "text_vn_machine": "Game vui nhưng có vẻ cần kết nối mạng mạnh.",
       "translation_method": "ai_contextual",
       "text_en": "Fun, recommend. It's good but it suits people with a strong connection, not sure if that's related.",
-      "summary_en": "Fun game but needs a strong connection to play well."
+      "summary_en": "Fun game but needs a strong connection to play well.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game cần mạng mạnh mới chơi tốt",
+        "note_en": "Game needs a strong connection to play well",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "android-10ca1c06cb3b06a5",

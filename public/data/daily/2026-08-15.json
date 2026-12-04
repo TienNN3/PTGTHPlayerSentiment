@@ -189,7 +189,16 @@
       ],
       "app_version": "2.30.0",
       "text_en": "Worse than before. Forced onto the VNG server, it's much worse than the old version. Entering coupon codes is really hard, you have to copy your in-game ID first before you can enter a coupon.\n\nAccounts that log in with Gmail have to tap log in again every time you play, a big waste of time.\n\nFor my other account that logs in with Facebook, if the app crashes while getting into the game, whether from weak internet or any other reason, I have to log in again when I come back. If the Facebook account is different from the one used for the game, I have to go switch Facebook accounts, super annoying and time-consuming.\n\nBack in the Haegin days I never had to do any of this.",
-      "summary_en": "After the VNG move, code entry is hard and constant re-logins are required."
+      "summary_en": "After the VNG move, code entry is hard and constant re-logins are required.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Văng lúc vào game do mạng yếu, phải đăng nhập lại",
+        "note_en": "Crashes on entering due to weak internet, forces re-login",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "appstore-vng-e5e0f7439a4adda1",

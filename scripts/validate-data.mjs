@@ -13,7 +13,7 @@ const themes = await parse(join(dataDir, "themes.json"));
 if (!Array.isArray(index?.dates)) errors.push("index.json: dates must be an array");
 if (!Array.isArray(themes?.themes)) errors.push("themes.json: themes must be an array");
 const themeLabels = new Set((themes?.themes || []).map((theme) => theme.label));
-const ids = new Set();
+const ids = new Set(), networkIds = new Set();
 const pii = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}|(?:\+?66|0)[ -]?\d(?:[ -]?\d){7,}|\b(?:uid|user id|order id|transaction id)\s*[:#]?\s*[A-Z0-9-]{4,}/iu;
 const files = await readdir(join(dataDir, "daily"));
 for (const file of files.filter((name) => name.endsWith(".json"))) {
@@ -35,6 +35,11 @@ for (const file of files.filter((name) => name.endsWith(".json"))) {
     if (!/^.$|^.{1}\*\*\*$/u.test(item.author_masked)) errors.push(`${file}/${item.id}: author is not masked`);
     if (!themeLabels.has(item.theme)) errors.push(`${file}/${item.id}: unknown theme ${item.theme}`);
     if (item.confidence < 0.6 && item.needs_review !== true) errors.push(`${file}/${item.id}: low confidence must need review`);
+    if (item.network_issue) {
+      const n = item.network_issue;
+      if (!["4G", "5G", "mobile", "wifi", "unspecified"].includes(n.network) || !["lag", "delay", "disconnect", "slow_load", "data_usage"].includes(n.symptom) || (n.carrier != null && !["AIS", "True", "dtac", "NT"].includes(n.carrier)) || !n.note_vn || !n.note_en) errors.push(`${file}/${item.id}: invalid network_issue`);
+      networkIds.add(item.id);
+    }
     if (ids.has(item.id)) errors.push(`${file}/${item.id}: duplicate id`);
     ids.add(item.id);
     if (pii.test(`${item.text_th}\n${item.text_vn}`.replace(/https?:\/\/\S+/g, " "))) errors.push(`${file}/${item.id}: possible PII in feedback text`);
@@ -51,6 +56,12 @@ for (const file of files.filter((name) => name.endsWith(".json"))) {
       if (!item.engagement || !Array.isArray(item.engagement.reactions)) errors.push(`${file}/${item.id}: missing Facebook engagement metadata`);
     }
   }
+}
+// Tab "Mạng & độ trễ" đọc network-issues.json: phải khớp các mục có network_issue (chạy scripts/build-network-index.mjs).
+const network = await parse(join(dataDir, "network-issues.json"));
+if (network) {
+  const listed = new Set((network.items || []).map((item) => item.id));
+  if (listed.size !== networkIds.size || [...networkIds].some((id) => !listed.has(id))) errors.push("network-issues.json is out of date: run node scripts/build-network-index.mjs");
 }
 for (const date of index?.dates || []) if (!files.includes(`${date}.json`)) errors.push(`index.json: missing daily/${date}.json`);
 if (errors.length) {

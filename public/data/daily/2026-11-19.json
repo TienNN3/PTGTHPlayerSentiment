@@ -2346,7 +2346,16 @@
       ],
       "app_version": "2.33.2",
       "text_en": "Overall it's good, with lots of different activities so it never gets boring, and you can play and chat with your friends. I hope the game keeps improving, with no stuttering or lag, so it runs on any phone generation.",
-      "summary_en": "Praises varied activities and playing with friends; hopes for less stutter and lag."
+      "summary_en": "Praises varied activities and playing with friends; hopes for less stutter and lag.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Mong game không giật lag, máy nào cũng chơi được",
+        "note_en": "Hopes game won't stutter or lag on any device",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-80717e12fffb7c00",
@@ -3017,8 +3026,8 @@
       "granularity": "day",
       "incremental_avg_rating": 4.6778,
       "total_avg_rating": 4.6479,
-      "incremental_rating_count": 0.5145000000000004,
-      "total_rating_count": 387.0727,
+      "incremental_rating_count": 0.684800000000001,
+      "total_rating_count": 515.2752,
       "source": "Sensor Tower"
     },
     {

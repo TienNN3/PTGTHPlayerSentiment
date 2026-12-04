@@ -200,6 +200,9 @@
     .review .thai { display:block; margin-top:2px; overflow-wrap:anywhere; }
     .section-title { margin:6px 4px 12px; } .section-title h2 { margin-bottom:2px; } .section-title p { margin:0; }
     .plain-list { margin:0; padding-left:18px; display:grid; gap:8px; font-size:13px; color:var(--muted); } .plain-list strong { color:var(--text); }
+    .net-tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; background:var(--negative-soft); color:var(--negative); white-space:nowrap; }
+    [data-panel="network"] .section-title { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
+    [data-panel="network"] .filters { margin-bottom:12px; }
     .intent-tag { display:inline-block; font-size:11px; font-weight:600; padding:2px 8px; border-radius:999px; background:var(--brand-soft); color:var(--brand); white-space:nowrap; }
     .summary-line { font-size:12px; color:var(--muted); font-style:italic; }
     .chips.compact { gap:5px; } .chips.compact .chip { padding:3px 9px; font-size:12px; }
@@ -400,7 +403,7 @@
       .mobile-label { display:inline; }
       .period-title { font-size:13px; }
       .scope-note { font-size:11px; }
-      .tabs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:2px; overflow:visible; margin-bottom:12px; }
+      .tabs { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:2px; overflow:visible; margin-bottom:12px; }
       .tabs button { padding:8px 3px; font-size:12px; min-height:44px; min-width:0; white-space:normal; }
       .tabs .tab-count { display:none; }
       .overview-lead { gap:10px; margin-bottom:10px; }
@@ -602,7 +605,7 @@
       .app,.app.collapsed { display:block; }
       .sidebar { position:fixed; inset:auto 0 0 0; height:auto; flex-direction:row; padding:6px 8px calc(6px + env(safe-area-inset-bottom)); border-right:0; border-top:1px solid var(--line); box-shadow:0 -6px 24px rgba(30,41,59,.08); }
       .side-brand,.side-label,.side-foot { display:none; }
-      .sidebar .tabs { flex:1; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; }
+      .sidebar .tabs { flex:1; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:4px; }
       .sidebar .tabs button { flex-direction:column; justify-content:center; gap:3px; min-height:54px; padding:6px 2px; font-size:11px; white-space:normal; text-align:center; }
       .sidebar .tabs button.active { box-shadow:0 4px 12px rgba(115,103,240,.3); }
       .sidebar .tabs .desktop-label,.sidebar .tab-count { display:none !important; }
@@ -641,6 +644,7 @@
         <button role="tab" data-tab="overview" class="active" aria-label="Tổng quan"><span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg></span><span class="desktop-label">Tổng quan</span><span class="mobile-label" aria-hidden="true">Tổng quan</span></button>
         <button role="tab" data-tab="sources" aria-label="Theo nguồn"><span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span><span class="desktop-label">Theo nguồn</span><span class="mobile-label" aria-hidden="true">Nguồn</span></button>
         <button role="tab" data-tab="store" aria-label="Đánh giá store"><span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span><span class="desktop-label">Đánh giá store</span><span class="mobile-label" aria-hidden="true">Store</span></button>
+        <button role="tab" data-tab="network" aria-label="Mạng & độ trễ"><span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h.01"/><path d="M2 8.82a15 15 0 0 1 20 0"/><path d="M5 12.86a10 10 0 0 1 14 0"/><path d="M8.5 16.43a5 5 0 0 1 7 0"/></svg></span><span class="desktop-label">Mạng & độ trễ</span><span class="mobile-label" aria-hidden="true">Mạng</span> <span id="networkTabCount" class="tab-count"></span></button>
         <button role="tab" data-tab="feedback" aria-label="Danh sách phản hồi"><span class="nav-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></span><span class="desktop-label">Danh sách phản hồi</span><span class="mobile-label" aria-hidden="true">Phản hồi</span> <span id="feedbackTabCount" class="tab-count"></span></button>
       </nav>
     <div class="side-foot"><button id="sidebarCollapse" class="side-collapse" type="button" aria-label="Thu gọn menu" title="Thu gọn menu" aria-expanded="true"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/><path d="m16 15-3-3 3-3"/></svg><span class="side-text">Thu gọn</span></button></div>
@@ -739,6 +743,26 @@
         <article class="card span-4 voice-card like"><div class="card-head"><h2>Review 4–5★ gần đây</h2><p>Mới nhất trước</p></div><div id="storePraise"></div></article>
         <article class="card span-4 voice-card dislike"><div class="card-head"><h2>Review 1–2★ gần đây</h2><p>Mới nhất trước</p></div><div id="storeCriticism"></div></article>
         <article class="card span-12 voice-card action"><div class="card-head"><h2>Số sao và nội dung không khớp</h2><p>Ví dụ 5★ nhưng nội dung phàn nàn, hoặc 1★ nhưng nội dung khen · nên đọc lại để xác nhận phân loại</p></div><div id="storeMismatch"></div></article>
+      </section>
+    </div>
+
+    <!-- TAB: Mạng & độ trễ — phàn nàn lag / delay / rớt mạng (4G, 5G, wifi), xem toàn thời gian -->
+    <div class="tab-panel" data-panel="network" hidden>
+      <div class="section-title"><h2>Phàn nàn về mạng & độ trễ <button type="button" class="info" aria-label="Giải thích" title="Phản hồi người chơi nói về lag, độ trễ thao tác, rớt mạng / bị đá ra, vào game chậm hoặc tốn dữ liệu, kể cả khi dùng 4G, 5G hay wifi. Lọc bằng từ khoá Thái/Việt/Anh rồi đọc lại từng phản hồi; giật do máy yếu hoặc văng game không liên quan mạng không được tính.">ⓘ</button></h2><div class="segmented mini" role="group" aria-label="Phạm vi"><button data-net-scope="all" class="active">Toàn thời gian</button><button data-net-scope="period">Kỳ đang chọn</button></div></div>
+      <p id="netScope" class="caption"></p>
+      <section id="netKpis" class="kpi-band kpi-4" aria-label="Chỉ số mạng"></section>
+      <section class="grid">
+        <article class="card span-8"><div class="card-head"><h2>Số phàn nàn theo tháng</h2><p>Chia theo triệu chứng</p></div><div class="chart-wrap"><canvas id="netChart" aria-label="Biểu đồ phàn nàn mạng theo tháng"></canvas></div></article>
+        <article class="card span-4"><div class="card-head"><h2>Theo loại mạng</h2><p>Người chơi có nói rõ mạng đang dùng không</p></div><div id="netByNetwork" class="bar-list"></div></article>
+        <article class="card span-4"><div class="card-head"><h2>Theo triệu chứng</h2></div><div id="netBySymptom" class="bar-list"></div></article>
+        <article class="card span-4"><div class="card-head"><h2>Theo nguồn</h2></div><div id="netBySource" class="bar-list"></div></article>
+        <article class="card span-4"><div class="card-head"><h2>Theo nhà mạng</h2><p>AIS, True, dtac, NT</p></div><div id="netByCarrier" class="bar-list"></div></article>
+        <article class="card span-12"><div class="card-head"><h2>Nhật ký theo ngày <button type="button" class="info" aria-label="Giải thích" title="Mỗi dòng là một ngày có phản hồi về mạng/độ trễ, mới nhất trước. Bấm ngày để lọc danh sách bên dưới.">ⓘ</button></h2></div><div class="scroll"><table class="responsive-table"><thead><tr><th>Ngày</th><th class="num">Số phản hồi</th><th>Mạng</th><th>Triệu chứng</th><th>Nguồn</th><th>Nội dung chính</th></tr></thead><tbody id="netDays"></tbody></table></div></article>
+      </section>
+      <section class="card">
+        <div class="explorer-tools"><div><h2>Phản hồi về mạng</h2><span id="netCount" class="muted small"></span></div></div>
+        <div class="filters"><label>Mạng<select id="netNetFilter"></select></label><label>Triệu chứng<select id="netSymFilter"></select></label><label>Nguồn<select id="netSrcFilter"></select></label><label>Ngày<select id="netDayFilter"></select></label></div>
+        <div id="netRows" class="feed-list"></div>
       </section>
     </div>
 
@@ -999,7 +1023,7 @@
       $('#summaryTitle').textContent='Nhận định cho kỳ';
       $('#undatedCount').textContent=fmt.format(undated);
       $('#includeUndated').disabled=!undated;
-      renderPriority(items,alerts);renderSummary(items,previous,alerts,undated);renderKpis(items,previous);renderVoice(items,previous,alerts);renderCharts();renderDonut(items);renderIntents(items);renderKeywords(items,previous);renderSourceKeywords(items);renderSourceKpis(items,previous);renderSourceCards(items,previous);renderSourceSummary(items);renderSources();renderStore(items,previous);renderNotes(items,undated);setupFilters(items);renderFeedback();
+      renderPriority(items,alerts);renderSummary(items,previous,alerts,undated);renderKpis(items,previous);renderVoice(items,previous,alerts);renderCharts();renderDonut(items);renderIntents(items);renderKeywords(items,previous);renderSourceKeywords(items);renderSourceKpis(items,previous);renderSourceCards(items,previous);renderSourceSummary(items);renderSources();renderStore(items,previous);renderNotes(items,undated);setupFilters(items);renderFeedback();renderNetwork();
       $('#alertBadge').hidden=!alerts.length;$('#alertBadge').textContent=`${alerts.length} cảnh báo cần xem`;
     }
     function renderPriority(items,alerts){
@@ -1266,6 +1290,53 @@
       return lines.join('\n');
     }
     async function copyReport(){const text=isTr()?reportText().split('\n').map(tr).join('\n'):reportText(),button=$('#copyReport');try{await navigator.clipboard.writeText(text);button.textContent='Đã chép ✓'}catch{const area=document.createElement('textarea');area.value=text;document.body.append(area);area.select();document.execCommand('copy');area.remove();button.textContent='Đã chép ✓'}setTimeout(()=>{button.textContent='Sao chép báo cáo'},2000)}
+    // Tab Mạng & độ trễ: đọc data/network-issues.json (mọi thời điểm), không phụ thuộc kỳ trừ khi chọn "Kỳ đang chọn".
+    const NET_LABELS={'4G':'4G','5G':'5G',mobile:'Dữ liệu di động (không rõ 4G/5G)',wifi:'Wi-Fi',unspecified:'Không nói rõ loại mạng'};
+    const SYMPTOM_LABELS={lag:'Giật / lag',delay:'Độ trễ thao tác',disconnect:'Rớt mạng / bị đá ra',slow_load:'Vào game / tải chậm',data_usage:'Tốn dữ liệu'};
+    const SYMPTOM_COLORS={lag:'--negative',delay:'--mixed',disconnect:'--brand',slow_load:'--neutral',data_usage:'--positive'};
+    const netNote=i=>isTr()&&i.network_issue.note_en?i.network_issue.note_en:i.network_issue.note_vn;
+    async function loadNetwork(){if(!state.network)state.network=await fetchJson('data/network-issues.json').catch(()=>({items:[],coverage:{}}));return state.network}
+    function netItems(){const all=state.network?.items||[];if(state.netScope!=='period')return all;const d=selectedDates();return all.filter(i=>i.date>=d[0]&&i.date<=d.at(-1))}
+    function netBars(el,rows,total,labels){$(el).innerHTML=rows.length?rows.map(([k,c])=>`<div class="bar-row static"><span class="name">${esc(labels?labels[k]||k:k)}</span><span class="bar-track" style="width:${Math.max(6,c/rows[0][1]*100)}%"><span class="negative-bg" style="width:100%"></span></span><span class="num">${c} <small>${pct(c,total)}</small></span></div>`).join(''):'<p class="empty-note">Không có dữ liệu.</p>'}
+    async function renderNetwork(){
+      const data=await loadNetwork(),items=netItems(),n=items.length,cov=data.coverage||{};
+      $('#networkTabCount').textContent=fmt.format((data.items||[]).length);
+      document.querySelectorAll('[data-net-scope]').forEach(b=>b.classList.toggle('active',b.dataset.netScope===(state.netScope||'all')));
+      $('#netScope').textContent=state.netScope==='period'?`Kỳ đang chọn: ${periodLabel()}`:`Toàn thời gian: đã rà ${fmt.format(cov.scanned_items||0)} phản hồi từ ${cov.first_date?dateLabel(cov.first_date):'–'} đến ${cov.last_date?dateLabel(cov.last_date):'–'}`;
+      const last=cov.last_date||selectedDates().at(-1),recent=items.filter(i=>i.date>dateAdd(last,-30)).length,mobile=items.filter(i=>['4G','5G','mobile'].includes(i.network_issue.network)).length,wifi=items.filter(i=>i.network_issue.network==='wifi').length;
+      const sym=countBy(items,i=>i.network_issue.symptom),net=countBy(items,i=>i.network_issue.network),days=countBy(items,i=>i.date);
+      const card=(label,value,sub)=>`<div class="card source-card static"><span class="label">${label}</span><span class="value">${value}</span><span class="sub">${sub}</span></div>`;
+      $('#netKpis').innerHTML=[
+        card('Phản hồi về mạng/độ trễ',fmt.format(n),`${fmt.format(days.length)} ngày có phản hồi`),
+        card('30 ngày gần nhất',fmt.format(recent),`Tính đến ${last?dateLabel(last):'–'}`),
+        card('Nói rõ 4G/5G/di động',fmt.format(mobile),`Wi-Fi ${fmt.format(wifi)} · không nói rõ ${fmt.format(n-mobile-wifi)}`),
+        card('Triệu chứng nhiều nhất',sym[0]?esc(SYMPTOM_LABELS[sym[0][0]]):'–',sym[0]?`${sym[0][1]} phản hồi · ${pct(sym[0][1],n)}`:'Không có dữ liệu')
+      ].join('');
+      netBars('#netByNetwork',net,n,NET_LABELS);netBars('#netBySymptom',sym,n,SYMPTOM_LABELS);netBars('#netBySource',countBy(items,i=>sourceLabel(channelName(i))),n);
+      const carriers=countBy(items.filter(i=>i.network_issue.carrier),i=>i.network_issue.carrier);
+      if(carriers.length)netBars('#netByCarrier',carriers,n);else $('#netByCarrier').innerHTML='<p class="empty-note">Chưa có phản hồi nào nhắc tên nhà mạng.</p>';
+      const months=[...new Set(items.map(i=>i.date.slice(0,7)))].sort();
+      if(months.length){const first=months[0],lastM=months.at(-1),all=[];for(let m=first;m<=lastM;){all.push(m);const [y,mo]=m.split('-').map(Number);m=mo===12?`${y+1}-01`:`${y}-${String(mo+1).padStart(2,'0')}`}
+        chart('netChart','bar',{labels:all.map(m=>`${m.slice(5)}/${m.slice(0,4)}`),datasets:Object.keys(SYMPTOM_LABELS).map(k=>({label:SYMPTOM_LABELS[k],data:all.map(m=>items.filter(i=>i.date.startsWith(m)&&i.network_issue.symptom===k).length),backgroundColor:cssVar(SYMPTOM_COLORS[k]),borderRadius:4})).filter(d=>d.data.some(Boolean))},{scales:{x:{stacked:true,ticks:{color:cssVar('--muted'),maxRotation:0,autoSkipPadding:8},grid:{display:false}},y:{stacked:true,beginAtZero:true,ticks:{color:cssVar('--muted'),precision:0},grid:{color:'rgba(129,144,168,.15)'}}}})}
+      else if(state.charts.netChart){state.charts.netChart.destroy();delete state.charts.netChart}
+      const uniq=(rows,f)=>[...new Set(rows.map(f))];
+      $('#netDays').innerHTML=days.sort((a,b)=>b[0].localeCompare(a[0])).map(([date,c])=>{const rows=items.filter(i=>i.date===date);return`<tr><td data-label="Ngày"><button class="link-btn" data-net-day="${esc(date)}">${esc(dateLabel(date))}</button></td><td class="num" data-label="Số phản hồi">${c}</td><td data-label="Mạng" data-raw>${uniq(rows,i=>tr(NET_LABELS[i.network_issue.network])).map(esc).join(', ')}</td><td data-label="Triệu chứng" data-raw>${uniq(rows,i=>tr(SYMPTOM_LABELS[i.network_issue.symptom])).map(esc).join(', ')}</td><td data-label="Nguồn" data-raw>${uniq(rows,i=>tr(sourceLabel(channelName(i)))).map(esc).join(', ')}</td><td data-label="Nội dung chính" data-raw>${rows.slice(0,3).map(i=>esc(netNote(i))).join(' · ')}</td></tr>`}).join('')||'<tr><td colspan="6" class="empty">Không có phản hồi về mạng/độ trễ trong phạm vi này.</td></tr>';
+      document.querySelectorAll('[data-net-day]').forEach(b=>b.onclick=()=>{$('#netDayFilter').value=b.dataset.netDay;renderNetRows();$('#netRows').scrollIntoView({behavior:'smooth',block:'start'})});
+      const fill=(id,first,opts)=>{const el=$(`#${id}`),v=el.value;el.innerHTML=`<option value="">${first}</option>`+opts.map(([value,label])=>`<option value="${esc(value)}">${esc(label)}</option>`).join('');el.value=opts.some(([value])=>value===v)?v:''};
+      fill('netNetFilter','Tất cả mạng',net.map(([k])=>[k,NET_LABELS[k]]));fill('netSymFilter','Tất cả triệu chứng',sym.map(([k])=>[k,SYMPTOM_LABELS[k]]));fill('netSrcFilter','Tất cả nguồn',uniq(items,i=>i.source).map(k=>[k,k]));fill('netDayFilter','Tất cả ngày',days.map(([d])=>[d,dateLabel(d)]));
+      renderNetRows();
+    }
+    function renderNetRows(){
+      const f={net:$('#netNetFilter').value,sym:$('#netSymFilter').value,src:$('#netSrcFilter').value,day:$('#netDayFilter').value};
+      const rows=netItems().filter(i=>(!f.net||i.network_issue.network===f.net)&&(!f.sym||i.network_issue.symptom===f.sym)&&(!f.src||i.source===f.src)&&(!f.day||i.date===f.day));
+      $('#netCount').textContent=`${fmt.format(rows.length)} phản hồi · mới nhất trước`;
+      $('#netRows').innerHTML=rows.map(i=>`<article class="feed-item ${esc(i.sentiment)}">
+        <div class="feed-meta"><span class="net-tag">${esc(NET_LABELS[i.network_issue.network])}</span><span class="intent-tag">${esc(SYMPTOM_LABELS[i.network_issue.symptom])}</span>${i.network_issue.carrier?`<span class="intent-tag" data-raw>${esc(i.network_issue.carrier)}</span>`:''}<span class="muted small"><span>${esc(dateLabel(i.date))}</span> · <span>${esc(sourceLabel(channelName(i)))}</span> · <span>${esc(kindLabel(i))}</span>${Number.isFinite(i.rating)?` · ${'★'.repeat(i.rating)}`:''}</span>${openLink(i)?`<a class="feed-link small" href="${esc(i.link)}" target="_blank" rel="noopener">Mở nguồn ↗</a>`:''}</div>
+        <div class="feed-summary" data-raw>${esc(netNote(i))}${i.network_issue.context_vn&&!isTr()?` <span class="muted">· lúc ${esc(i.network_issue.context_vn)}</span>`:''}</div>
+        <div class="feed-text" data-raw>${esc(tv(i))}</div>
+        ${isTh()&&i.text_th?`<div class="orig-note small muted" data-raw>ข้อความต้นฉบับจาก ${esc(ORIGIN_TH[platformOf(i)]||i.source)} · ไม่ได้แปล</div>`:`<details class="feed-orig"><summary>Nguyên văn</summary><div class="thai">${esc(i.text_th)}</div></details>`}
+      </article>`).join('')||'<div class="empty">Không có phản hồi phù hợp.</div>';
+    }
     function setTab(name){
       if(!document.querySelector(`[data-panel="${name}"]`))name='overview';
       document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===name);b.setAttribute('aria-selected',b.dataset.tab===name)});
@@ -1340,6 +1411,8 @@
     document.querySelectorAll('.filters select,#keywordFilter,#issuesOnly').forEach(el=>el.addEventListener(el.type==='search'?'input':'change',()=>{state.page=1;renderFeedback()}));
     $('#includeUndated').onchange=()=>{state.page=1;setupFilters(explorerItems());renderFeedback()};
     $('#copyReport').onclick=copyReport;
+    document.querySelectorAll('[data-net-scope]').forEach(b=>b.onclick=()=>{state.netScope=b.dataset.netScope;renderNetwork()});
+    ['netNetFilter','netSymFilter','netSrcFilter','netDayFilter'].forEach(id=>$(`#${id}`).onchange=renderNetRows);
     document.querySelectorAll('[data-quick-sent]').forEach(b=>b.onclick=()=>{const sel=$('#sentimentFilter');sel.value=[...sel.options].some(o=>o.value===b.dataset.quickSent)?b.dataset.quickSent:'';state.page=1;renderFeedback()});
     const compactLayout=matchMedia('(max-width:760px)');
     const adaptFilters=()=>{$('#advancedFilters').open=!compactLayout.matches};

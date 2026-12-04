@@ -255,7 +255,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-24T23:53:57.981Z"
+      "collected_at": "2026-11-24T23:53:57.981Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "chuyển từ Global",
+        "note_vn": "Tải bản Global bị đứng ở màn hình tải",
+        "note_en": "Downloading Global version stuck on loading screen",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -2368,6 +2377,152 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-2623a81e337639c5",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "m***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมาดเลยครับชวนเพื่อนอีกเวอร์ชั่นมาได้",
+      "text_vn": "Vui lắm ạ, rủ được cả bạn bên phiên bản khác qua chơi.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "chơi cùng bạn bè"
+      ],
+      "summary_vn": "Game vui, rủ được bạn từ phiên bản khác qua chơi.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [
+        "Social And Community"
+      ],
+      "app_version": "2.33.2",
+      "text_en": "So much fun, I could invite friends from the other version to come play.",
+      "summary_en": "Fun game, could invite friends from the other version."
+    },
+    {
+      "id": "gplay-vng-7cd2233ddfcd02b9",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "น***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เข้าช้ามากเหมือนไม่อยากให้เล่น",
+      "text_vn": "Vào game chậm kinh khủng, như kiểu không muốn cho người ta chơi vậy.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Bug / Crash / Lag / Performance",
+      "topic_secondary": [],
+      "theme": "Game bị văng và treo",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 1,
+      "intent": "performance",
+      "keywords": [
+        "tải game",
+        "lag"
+      ],
+      "summary_vn": "Vào game rất chậm.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": null,
+      "text_en": "Getting into the game is super slow, like they don't want you to play.",
+      "summary_en": "Loading into the game is very slow."
+    },
+    {
+      "id": "gplay-vng-a3aabd09b243df66",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "L***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "น้องเทรดซึ่งในเรื่องของความรักความรักเรื่องของความรักความรักความรักเรื่องของความรักความรักความรักเรื่องดังกล่าวดังกล่าวด้วยเช่นกันครับเพราะผมเชื่อว่าการเลือกตั้งเลือกตั้งการโรงแรมโรงแรมและกรุงเทพอย่างละเอียดและและทุกครั้งไปยังรักเธของมึงเป็นคนชอบเที่ยวไหนเป็นใครและการไม่เข้าใจโรงเรียนการท่องเที่ยวของไทยและอังกฤษและฝรั่งเศสมาเป็นเวลานานซึ่งเป็นสิ่งหนึ่งในนั้นคือการเป็นส่วนหนึ่งในชีวิตชีวิตการโรงแรมเรียนนอกออสเตรเลียเล่ามาทั้งหมดข้างต้นจะช่วยในการโรงแรมโรงแรมในกรุงเทพกรุงเทพรอบคอบและการจัดการศึกษา",
+      "text_vn": "Em trade (?) về chuyện tình yêu, tình yêu, chuyện tình yêu, tình yêu, tình yêu... chuyện nói trên cũng vậy ạ, vì tôi tin rằng bầu cử bầu cử, khách sạn khách sạn và Bangkok một cách chi tiết, và mỗi lần đều yêu em của mày, là người thích đi đâu, là ai, và việc không hiểu trường du lịch của Thái, Anh và Pháp trong thời gian dài, đó là một trong những điều là một phần của cuộc sống, cuộc sống ngành khách sạn, du học Úc. Tất cả những gì kể trên sẽ giúp ngành khách sạn khách sạn ở Bangkok Bangkok cẩn thận và quản lý giáo dục. (Văn bản lộn xộn, không liên quan đến game)",
+      "translation_method": "ai_contextual",
+      "sentiment": "Neutral",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Góp ý trải nghiệm chung",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "chat",
+      "keywords": [
+        "nội dung vô nghĩa"
+      ],
+      "summary_vn": "Văn bản lộn xộn, vô nghĩa, không liên quan game.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Neutral",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "Little trade (?) about love, love, matters of love, love, love... the aforementioned as well, because I believe that elections elections, hotels hotels and Bangkok in detail, and every time still love your girl, who likes to travel where, who is who, and not understanding the tourism schools of Thailand, England and France for a long time, which is one of the things that is part of life, life in hospitality, studying abroad in Australia. Everything above will help hospitality hospitality in Bangkok Bangkok carefully and education management. (Jumbled text, unrelated to the game)",
+      "summary_en": "Jumbled, meaningless text unrelated to the game."
+    },
+    {
+      "id": "appstore-vng-0060feb09a515c0e",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "F***",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "text_th": "เสียดายไอดีเก่า. อุส่าจะกลับมาเล่น แต่ว่าเข้าไอดีเก่าไม่ได้เพราะไม่ได้ย้ายเซิร์ฟ แก้ยังไงบอกหน่อยครับ เสียดายมาก",
+      "text_vn": "Tiếc ID cũ. Cất công định quay lại chơi nhưng không vào được ID cũ vì chưa chuyển máy chủ, chỉ giúp mình cách khắc phục với, tiếc lắm.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Login / Account / Data",
+      "topic_secondary": [],
+      "theme": "Đăng nhập tài khoản",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "account",
+      "keywords": [
+        "người chơi quay lại",
+        "chuyển tài khoản vng"
+      ],
+      "summary_vn": "Không vào được ID cũ vì chưa chuyển máy chủ, hỏi cách khắc phục.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Login",
+        "Game Progression"
+      ],
+      "app_version": "2.33.2",
+      "text_en": "Miss my old ID. I was going to come back and play, but I can't get into my old ID because I didn't transfer servers. Please tell me how to fix it, I really miss it.",
+      "summary_en": "Can't access old ID due to no server transfer, asks for fix."
     }
   ],
   "report": {
@@ -2403,40 +2558,67 @@
     ]
   },
   "metrics": {
-    "volume": 65,
+    "volume": 69,
     "noise": 0,
     "by_source": {
       "Facebook Group": 27,
       "YouTube": 2,
       "TikTok": 1,
-      "LINE OpenChat": 35
+      "LINE OpenChat": 35,
+      "Google Play": 3,
+      "App Store": 1
     },
     "by_sentiment": {
-      "Positive": 10,
-      "Neutral": 36,
-      "Negative": 16,
+      "Positive": 11,
+      "Neutral": 37,
+      "Negative": 18,
       "Mixed": 3
     },
     "by_topic": {
-      "Login / Account / Data": 9,
+      "Login / Account / Data": 10,
       "Gacha / Shop / Pricing": 3,
-      "Other": 16,
+      "Other": 18,
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 24,
       "Social / Scam / Harassment / Toxic": 10,
-      "Event & Update content": 3
+      "Event & Update content": 3,
+      "Bug / Crash / Lag / Performance": 1
     },
     "by_segment": {
-      "unknown": 65
+      "unknown": 69
     },
-    "nss": -9.2,
+    "nss": -10.1,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
-      "ios_avg": null,
-      "star_1": 0,
-      "star_5": 0
+      "gp_avg": 3.67,
+      "ios_avg": 3,
+      "star_1": 1,
+      "star_5": 2
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 2.5495,
+      "total_avg_rating": 4.4746,
+      "incremental_rating_count": 0.16529999999999845,
+      "total_rating_count": 514.732,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4,
+      "total_avg_rating": 4.1221,
+      "incremental_rating_count": 4,
+      "total_rating_count": 565,
+      "source": "Sensor Tower"
+    }
+  ]
 }

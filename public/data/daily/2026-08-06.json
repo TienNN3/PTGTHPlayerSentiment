@@ -253,7 +253,16 @@
       ],
       "app_version": "2.29.1",
       "text_en": "Boring game, don't play if you don't have money. Items are really expensive, everything costs money. Giant fish are hard to catch and rarely show up. Lots of hackers (?) too, teleporting around. The connection isn't stable either, getting into the game is a whole process every time. Entering codes is a pain too. Go find another game to play.",
-      "summary_en": "Items too expensive, giant fish hard to catch, many hackers, poor connection."
+      "summary_en": "Items too expensive, giant fish hard to catch, many hackers, poor connection.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Mạng không ổn định, rất khó vào được game",
+        "note_en": "Unstable network, very hard to get into the game",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "appstore-vng-7ee1ee32549ec5b6",

@@ -100,7 +100,16 @@
       ],
       "app_version": "2.30.0",
       "text_en": "Haven't even been able to get in. The game looks so appealing, I really want to play but can't because the loading screen takes forever. I waited almost an hour so I gave up. I was bored and wanted to play to de-stress, and a loading screen this long just makes me more bored and stressed. Sigh, what is this, I'm Thai here (?).",
-      "summary_en": "Loading screen took almost an hour; gave up without getting in."
+      "summary_en": "Loading screen took almost an hour; gave up without getting in.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "màn hình tải",
+        "note_vn": "Màn hình tải gần một tiếng, chưa vào được",
+        "note_en": "Loading screen nearly an hour, never got in",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-da96c17a0ab0848b",

@@ -654,7 +654,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T03:15:40.556Z"
+      "collected_at": "2026-11-16T03:15:40.556Z",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "sự kiện xe tuk tuk",
+        "note_vn": "Đổi wifi vẫn không hiện sự kiện, không đăng ký được",
+        "note_en": "Switched wifi, event still not showing or registering",
+        "label_method": "ai_review"
+      }
     },
     {
       "date_basis": "published_at",
@@ -3097,7 +3106,16 @@
       ],
       "app_version": null,
       "text_en": "The downside is that it uses a lot of mobile data. The upside is that it's fun, you have lots of friends and there are many players, so you never feel lonely.",
-      "summary_en": "Fun with many players, but uses a lot of mobile data."
+      "summary_en": "Fun with many players, but uses a lot of mobile data.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "data_usage",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Điểm trừ là tốn nhiều dữ liệu mạng",
+        "note_en": "Downside is heavy data usage",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-a78a189ccc038438",
@@ -3134,7 +3152,16 @@
       ],
       "app_version": "2.33.1",
       "text_en": "Slow loading.",
-      "summary_en": "Complains the game loads slowly."
+      "summary_en": "Complains the game loads slowly.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải chậm",
+        "note_en": "Slow loading",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-5b6cfada3f454c99",
@@ -3206,7 +3233,16 @@
       ],
       "app_version": null,
       "text_en": "It uses a bit too much mobile data.",
-      "summary_en": "Complains the game uses too much mobile data."
+      "summary_en": "Complains the game uses too much mobile data.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "data_usage",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game hơi tốn dữ liệu mạng",
+        "note_en": "Game uses a bit too much data",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {
@@ -3286,8 +3322,8 @@
       "granularity": "day",
       "incremental_avg_rating": 3.3073,
       "total_avg_rating": 4.5133,
-      "incremental_rating_count": 0.19870000000000054,
-      "total_rating_count": 386.2908,
+      "incremental_rating_count": 0.26480000000000103,
+      "total_rating_count": 514.2342,
       "source": "Sensor Tower"
     },
     {

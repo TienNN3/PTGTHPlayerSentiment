@@ -3875,8 +3875,8 @@
       "granularity": "day",
       "incremental_avg_rating": 4,
       "total_avg_rating": 4.6139,
-      "incremental_rating_count": 0.047800000000000065,
-      "total_rating_count": 386.55830000000003,
+      "incremental_rating_count": 0.06359999999999966,
+      "total_rating_count": 514.5902,
       "source": "Sensor Tower"
     },
     {

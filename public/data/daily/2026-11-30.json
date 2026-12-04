@@ -675,6 +675,41 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-870901ff8d19eba4",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "9***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "fun dee chob mak mak",
+      "text_vn": "Vui, hay, thích lắm lắm.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen game vui và rất thích.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.0",
+      "text_en": "Fun, great, I like it a lot.",
+      "summary_en": "Says the game is fun and likes it a lot."
     }
   ],
   "report": {
@@ -710,15 +745,16 @@
     ]
   },
   "metrics": {
-    "volume": 18,
+    "volume": 19,
     "noise": 0,
     "by_source": {
       "YouTube": 2,
       "TikTok": 6,
-      "LINE OpenChat": 10
+      "LINE OpenChat": 10,
+      "Google Play": 1
     },
     "by_sentiment": {
-      "Positive": 8,
+      "Positive": 9,
       "Neutral": 9,
       "Negative": 1,
       "Mixed": 0
@@ -726,20 +762,44 @@
     "by_topic": {
       "Event & Update content": 3,
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 13,
-      "Other": 2
+      "Other": 3
     },
     "by_segment": {
-      "unknown": 18
+      "unknown": 19
     },
-    "nss": 38.9,
+    "nss": 42.1,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 5,
       "ios_avg": null,
       "star_1": 0,
-      "star_5": 0
+      "star_5": 1
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 5,
+      "total_avg_rating": 4.1849,
+      "incremental_rating_count": 0.7593999999999994,
+      "total_rating_count": 516.6890000000001,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4.2727,
+      "total_avg_rating": 4.0908,
+      "incremental_rating_count": 11,
+      "total_rating_count": 606,
+      "source": "Sensor Tower"
+    }
+  ]
 }

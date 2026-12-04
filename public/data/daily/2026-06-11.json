@@ -193,7 +193,16 @@
       "text_vn_machine": "Sau khi cập nhật, game vẫn thường xuyên mất kết nối dù mạng gia đình tốt. Mong đội ngũ kiểm tra.",
       "translation_method": "ai_contextual",
       "text_en": "The game keeps crashing. I updated the app and it still happens. My home internet is an expensive plan and I still get kicked out of the game, so frustrating. Please look into it.",
-      "summary_en": "Frequent crashes despite updating and a good connection."
+      "summary_en": "Frequent crashes despite updating and a good connection.",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Mạng nhà gói đắt tiền vẫn bị văng khỏi game liên tục",
+        "note_en": "Keeps getting dropped from game despite premium home internet",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "ios-62b57b3e6f7b2db0",
@@ -286,7 +295,16 @@
       ],
       "app_version": "2.27.1",
       "text_en": "My wifi is totally fine though???",
-      "summary_en": "Game shows a network error even though wifi is fine."
+      "summary_en": "Game shows a network error even though wifi is fine.",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Wifi bình thường mà game vẫn lỗi kết nối",
+        "note_en": "Wifi is fine yet game has connection issues",
+        "label_method": "ai_review"
+      }
     }
   ],
   "ratings": [

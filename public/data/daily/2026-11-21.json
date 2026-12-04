@@ -2464,6 +2464,86 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-11-23T11:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-fecdeec2f1ee100f",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "น***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "น่าเบื่อมากจะให้เติมเงินอยู่อย่างนั้น รับของฟรีก็กดออกจากโฆษณาไม่ได้จนเกมเด้ง ต้องเข้าใหม่หลายๆ รอบโฆษณามีเป็นล้านเลือกเอามาแต่ละอย่างนานๆทั้งนั้น กดรายงานไปกี่รอบก็ขึ้นมาให้ดูเหมือนเดิม ละไม่ได้เป็นคนคนเดียวที่มีปัญหาเพื่อนที่เล่นด้วยกันก็เจอแบบเดียวกัน ตอนอยู่โกลบอลยังไม่ขนาดนี้เลยตั้งแต่ย้ายมาเจอแบบนี้บ่อยมาก ราคาของก็แพงขึ้นเยอะ",
+      "text_vn": "Chán lắm, cứ bắt nạp tiền hoài. Nhận đồ miễn phí thì không tắt được quảng cáo đến mức văng game, phải vào lại nhiều lần. Quảng cáo nhiều vô kể, cái nào cũng dài. Báo cáo bao nhiêu lần thì vẫn hiện y như cũ. Mà không phải chỉ mình mình bị, bạn chơi cùng cũng gặp y vậy. Hồi ở bản Global đâu đến mức này, từ khi chuyển sang thì gặp thường xuyên lắm. Giá đồ cũng đắt lên nhiều.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Quảng cáo gây gián đoạn",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 2,
+      "intent": "complaint",
+      "keywords": [
+        "quảng cáo",
+        "văng game",
+        "giá vật phẩm",
+        "nạp tiền"
+      ],
+      "summary_vn": "Quảng cáo dài không tắt được gây văng game, giá đồ tăng.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Advertisements",
+        "Monetization",
+        "Pricing",
+        "Performance And Bugs"
+      ],
+      "app_version": "2.33.2",
+      "text_en": "So boring, it keeps pushing you to top up. When claiming free items, I can't close the ads until the game crashes and I have to log back in many times. There are tons of ads and each one is long. No matter how many times I report it, the same thing shows up. And I'm not the only one, my friends who play with me have the same issue. It wasn't this bad on Global; since moving over it happens a lot. Item prices have gone up a lot too.",
+      "summary_en": "Long unclosable ads crash the game; item prices went up."
+    },
+    {
+      "id": "gplay-vng-dcc7de203b8b599d",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "พ***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "อัปเดตบ่อย แถมช้าอีก",
+      "text_vn": "Cập nhật liên tục, lại còn chậm nữa.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Góp ý trải nghiệm chung",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 2,
+      "intent": "complaint",
+      "keywords": [
+        "cập nhật mới",
+        "lag"
+      ],
+      "summary_vn": "Cập nhật quá thường xuyên và chậm.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Updates And Maintenance",
+        "Performance And Bugs"
+      ],
+      "app_version": "2.33.0",
+      "text_en": "Updates too often, and slow on top of that.",
+      "summary_en": "Updates too frequent and slow."
     }
   ],
   "report": {
@@ -2499,35 +2579,36 @@
     ]
   },
   "metrics": {
-    "volume": 68,
+    "volume": 70,
     "noise": 0,
     "by_source": {
       "Facebook Group": 50,
       "TikTok": 2,
-      "LINE OpenChat": 16
+      "LINE OpenChat": 16,
+      "Google Play": 2
     },
     "by_sentiment": {
       "Positive": 17,
       "Neutral": 37,
-      "Negative": 13,
+      "Negative": 15,
       "Mixed": 1
     },
     "by_topic": {
       "Social / Scam / Harassment / Toxic": 8,
       "Event & Update content": 21,
       "Login / Account / Data": 1,
-      "Other": 4,
+      "Other": 6,
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 33,
       "Gacha / Shop / Pricing": 1
     },
     "by_segment": {
-      "unknown": 68
+      "unknown": 70
     },
-    "nss": 5.9,
+    "nss": 2.9,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 2,
       "ios_avg": null,
       "star_1": 0,
       "star_5": 0
@@ -2542,8 +2623,8 @@
       "granularity": "day",
       "incremental_avg_rating": 2.9241,
       "total_avg_rating": 4.6503,
-      "incremental_rating_count": 0.11220000000000052,
-      "total_rating_count": 386.7187,
+      "incremental_rating_count": 0.14949999999999886,
+      "total_rating_count": 514.8039,
       "source": "Sensor Tower"
     },
     {

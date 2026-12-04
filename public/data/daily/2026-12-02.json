@@ -115,6 +115,117 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-02T23:55:00.000Z"
+    },
+    {
+      "id": "gplay-vng-347b775d9fe520c1",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ส***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เข้าเกมไม่ได้หมุนอยู่แต่หน้าใส่ชื่ออยู่นั้นและ",
+      "text_vn": "Không vào được game, cứ xoay vòng mãi ở màn hình nhập tên.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Bug / Crash / Lag / Performance",
+      "topic_secondary": [],
+      "theme": "Game bị văng và treo",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 1,
+      "intent": "performance",
+      "keywords": [
+        "đăng nhập",
+        "tải game"
+      ],
+      "summary_vn": "Không vào được game, kẹt xoay vòng ở màn hình nhập tên.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": null,
+      "text_en": "Can't get into the game, it just keeps spinning on the name entry screen.",
+      "summary_en": "Can't enter the game, stuck spinning on the name entry screen."
+    },
+    {
+      "id": "gplay-vng-a4a360a8ba5e7c74",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "K***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมากเลยค่ะ มาเล่นด่วยกันนะ",
+      "text_vn": "Vui lắm luôn ạ, vào chơi cùng nhau nhé!",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 4,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "chơi cùng bạn bè"
+      ],
+      "summary_vn": "Khen game vui và rủ mọi người cùng chơi.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.0",
+      "text_en": "It's so much fun, come play together!",
+      "summary_en": "Says the game is fun and invites others to play."
+    },
+    {
+      "id": "appstore-vng-c43f0e2ee95e1c13",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "d***",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "text_th": "บัญชีเก่าหาย. เสียดายไอดีมากเติมไปเยอะอยู่เหมือนกันฮื่ออ ว่าจะกลับมาเล่นแต่คือ??? TT",
+      "text_vn": "Tài khoản cũ mất rồi. Tiếc ID lắm, nạp cũng nhiều đấy huhu, định quay lại chơi mà??? TT",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Login / Account / Data",
+      "topic_secondary": [],
+      "theme": "Đăng nhập tài khoản",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 1,
+      "intent": "account",
+      "keywords": [
+        "mất dữ liệu",
+        "người chơi quay lại",
+        "nạp tiền"
+      ],
+      "summary_vn": "Định quay lại chơi thì mất tài khoản cũ đã nạp nhiều.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "User Data And Privacy",
+        "Game Progression"
+      ],
+      "app_version": "2.34.0",
+      "text_en": "My old account is gone. I really miss my ID, I topped up quite a lot, huhu. I was planning to come back and play, but??? TT",
+      "summary_en": "Wanted to return but lost old account with many top-ups."
     }
   ],
   "report": {
@@ -150,34 +261,62 @@
     ]
   },
   "metrics": {
-    "volume": 3,
+    "volume": 6,
     "noise": 0,
     "by_source": {
       "LINE OpenChat": 1,
-      "TikTok": 2
+      "TikTok": 2,
+      "Google Play": 2,
+      "App Store": 1
     },
     "by_sentiment": {
-      "Positive": 2,
+      "Positive": 3,
       "Neutral": 1,
-      "Negative": 0,
+      "Negative": 2,
       "Mixed": 0
     },
     "by_topic": {
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1,
-      "Other": 2
+      "Other": 3,
+      "Bug / Crash / Lag / Performance": 1,
+      "Login / Account / Data": 1
     },
     "by_segment": {
-      "unknown": 3
+      "unknown": 6
     },
-    "nss": 66.7,
+    "nss": 16.7,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
-      "ios_avg": null,
-      "star_1": 0,
+      "gp_avg": 2.5,
+      "ios_avg": 1,
+      "star_1": 2,
       "star_5": 0
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 2.0402,
+      "total_avg_rating": 4.2146,
+      "incremental_rating_count": 0.13349999999999973,
+      "total_rating_count": 517.4392,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 5,
+      "total_avg_rating": 4.1011,
+      "incremental_rating_count": 3,
+      "total_rating_count": 613,
+      "source": "Sensor Tower"
+    }
+  ]
 }

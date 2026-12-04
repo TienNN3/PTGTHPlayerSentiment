@@ -156,7 +156,16 @@
       ],
       "app_version": null,
       "text_en": "Super slow to download, and it takes forever to get into the game too. In short, don't bother downloading.",
-      "summary_en": "Downloading and entering the game is too slow; advises not to download."
+      "summary_en": "Downloading and entering the game is too slow; advises not to download.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải và vào game rất chậm",
+        "note_en": "Downloading and entering game very slow",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-989dc0b32ddddc2d",

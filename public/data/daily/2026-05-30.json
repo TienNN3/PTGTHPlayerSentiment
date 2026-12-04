@@ -29,7 +29,16 @@
       "text_vn_machine": "Phản hồi trái chiều về trải nghiệm chung và quảng cáo. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "Cute, fun, easy game, but I don't know what's wrong. I have signal, I just got a new data plan, I can get in, but it keeps asking me to reconnect.",
-      "summary_en": "Likes the game but keeps getting reconnect prompts despite having internet."
+      "summary_en": "Likes the game but keeps getting reconnect prompts despite having internet.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "đang chơi",
+        "note_vn": "Có sóng, mạng mới đăng ký nhưng game cứ bắt kết nối lại",
+        "note_en": "Has signal on new plan but game keeps asking to reconnect",
+        "label_method": "ai_review"
+      }
     }
   ],
   "metrics": {

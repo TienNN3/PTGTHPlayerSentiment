@@ -37,7 +37,16 @@
       ],
       "app_version": "2.30.0",
       "text_en": "This game is great, but my internet is a bit slow.",
-      "summary_en": "Likes the game but their own internet is slow."
+      "summary_en": "Likes the game but their own internet is slow.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "delay",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game hay nhưng mạng mình hơi chậm",
+        "note_en": "Great game but my connection is a bit slow",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

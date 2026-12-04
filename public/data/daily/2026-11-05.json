@@ -908,7 +908,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-05T23:28:15.474Z"
+      "collected_at": "2026-11-05T23:28:15.474Z",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Wifi nhà không dùng được, phải chuyển sang mạng di động",
+        "note_en": "Home wifi doesn't work, must switch to mobile data",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -945,7 +954,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-05T23:28:15.474Z"
+      "collected_at": "2026-11-05T23:28:15.474Z",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "nhận thư sự kiện",
+        "note_vn": "Chơi wifi không hiện, báo nhà mạng đổi tín hiệu mới ổn",
+        "note_en": "Content didn't show on wifi; fixed after ISP changed signal",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -1525,7 +1543,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-05T23:28:15.474Z"
+      "collected_at": "2026-11-05T23:28:15.474Z",
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "sự kiện hội nhóm, thư cam",
+        "note_vn": "Mạng nhà không bấm được sự kiện, phải dùng mạng di động",
+        "note_en": "Event didn't work on home internet, needed mobile data",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -2117,10 +2144,10 @@
       "app_name": "Play Together VNG",
       "app_id": "com.vng.playtogether",
       "granularity": "day",
-      "incremental_avg_rating": 4.4504,
+      "incremental_avg_rating": 4.4499,
       "total_avg_rating": 4.4526,
-      "incremental_rating_count": 0.0524,
-      "total_rating_count": 384.72929999999997,
+      "incremental_rating_count": 0.0698,
+      "total_rating_count": 512.1554,
       "source": "Sensor Tower"
     },
     {

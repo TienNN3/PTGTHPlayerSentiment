@@ -1153,7 +1153,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-14T15:49:36.158Z"
+      "collected_at": "2026-11-14T15:49:36.158Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Trên PC bình thường, điện thoại thì văng liên tục",
+        "note_en": "Fine on PC, constantly disconnecting on phone",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -2715,8 +2724,8 @@
       "granularity": "day",
       "incremental_avg_rating": 5,
       "total_avg_rating": 4.6236,
-      "incremental_rating_count": -0.24669999999999703,
-      "total_rating_count": 384.9562,
+      "incremental_rating_count": -0.3285000000000018,
+      "total_rating_count": 512.4575,
       "source": "Sensor Tower"
     },
     {

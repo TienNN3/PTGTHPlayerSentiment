@@ -467,7 +467,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-12T23:39:33.775Z"
+      "collected_at": "2026-11-12T23:39:33.775Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "chỗ đông người",
+        "note_vn": "Đông người nên giật lag nặng",
+        "note_en": "Heavy lag when crowded",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -4020,8 +4029,8 @@
       "granularity": "day",
       "incremental_avg_rating": 5,
       "total_avg_rating": 4.531,
-      "incremental_rating_count": -0.4964000000000004,
-      "total_rating_count": 385.2029,
+      "incremental_rating_count": -0.6606999999999994,
+      "total_rating_count": 512.7860000000001,
       "source": "Sensor Tower"
     },
     {

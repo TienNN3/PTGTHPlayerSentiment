@@ -37,7 +37,16 @@
       ],
       "app_version": "2.30.0",
       "text_en": "Unstable game. The game isn't stable at all, it crashes often, freezes often, and the system gets worse every day. There are fewer players, so the game should be faster.",
-      "summary_en": "The game is unstable, crashing and freezing often."
+      "summary_en": "The game is unstable, crashing and freezing often.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game không ổn định, hay rớt và đơ, đáng lẽ phải nhanh hơn",
+        "note_en": "Unstable game, frequent drops and freezes, should be faster",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

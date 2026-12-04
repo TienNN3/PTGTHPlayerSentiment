@@ -37,7 +37,16 @@
       ],
       "app_version": null,
       "text_en": "Loading takes so long, sooo long.",
-      "summary_en": "The game takes too long to load."
+      "summary_en": "The game takes too long to load.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải game rất lâu",
+        "note_en": "Loading takes very long",
+        "label_method": "ai_review"
+      }
     }
   ],
   "report": {

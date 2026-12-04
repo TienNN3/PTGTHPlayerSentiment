@@ -66,7 +66,7 @@ Lượt chạy có thể bị lỡ (app đóng lúc 6h, máy tắt, lượt trư
 ## 2c. Rating và review store (nhập tay khi người dùng gửi file Sensor Tower)
 
 - Rating theo ngày: `node scripts/import-sensortower-vng.mjs --ratings "<Google Play Rating Count…csv>" --ratings "<App Store Rating Count…csv>"`.
-- Review: `node scripts/build-store-staging.mjs .staging/store-<ngày> --google-play "<Google Play Reviews…csv>" --app-store "<App Store Reviews…csv>"` lọc review TH của app VNG chưa có (theo id hoặc nguồn + ngày + nội dung) → dịch + gắn nhãn `in.json` → `node scripts/import-sensortower-vng.mjs --reviews <reviews-labeled.json>`. File review Google Play phải là app **Play Together VNG** (com.vng.playtogether), không phải app Global.
+- Review: `node scripts/build-store-staging.mjs .staging/store-<ngày> --google-play "<Google Play Reviews…csv>" --app-store "<App Store Reviews…csv>"` lọc review TH của app VNG chưa có (theo id hoặc nguồn + ngày + nội dung) → dịch + gắn nhãn `in.json` → `node scripts/import-sensortower-vng.mjs --reviews <reviews-labeled.json>` (review về mạng/độ trễ mang theo `network_issue`, xem mục 3) → `node scripts/build-network-index.mjs`. File review Google Play phải là app **Play Together VNG** (com.vng.playtogether), không phải app Global.
 
 ## 2b. Tìm nguồn mới (mỗi lượt, tối đa ~15 phút)
 
@@ -112,6 +112,7 @@ Ghi staging `.staging/daily-D/items.json` theo dạng:
 - Nội dung không xác định được ngày đăng: `date_basis: "observed_at"` (được tách riêng, không tính thống kê).
 - `text_vn`: dịch Thái → Việt theo ngữ cảnh game (`docs/translation-guide.md`); **`ค้างคาว` = con dơi**. `text_en` / `summary_en`: tiếng Anh dễ hiểu, không hàn lâm.
 - Phạm vi hỗ trợ: áp dụng `docs/game-context.md`. Ví dụ lỗi cài **APK** hoặc bản tải từ trang không chính thống: vẫn lưu nhưng gắn `out_of_scope: "unofficial_apk"` + `scope_note`, không coi là lỗi game.
+- **Mạng / độ trễ** (tab "Mạng & độ trễ"): nếu người chơi than lag, delay, giật, ping cao, rớt mạng / bị đá ra, vào game chậm hoặc tốn data (kể cả khi so 4G / 5G / wifi, nhà mạng AIS / True / dtac / NT), thêm `"network_issue": { "network": "4G|5G|mobile|wifi|unspecified", "symptom": "lag|delay|disconnect|slow_load|data_usage", "carrier": "AIS|True|dtac|NT"|null, "context_vn": "<lúc đang làm gì>"|null, "note_vn": "<≤15 từ>", "note_en": "…" }`. Không gắn cho giật do máy yếu/nóng máy, văng game do lỗi khác, chặn vùng/VPN. Gắn bù cho mục cũ: `node scripts/tag-network.mjs <labels.json>`. Từ khoá Thái hay gặp: แลค/แลก, ดีเลย์, หน่วง, กระตุก, ค้าง (≠ ค้างคาว), ปิง, เน็ตหลุด, เด้งออก, โหลดช้า, เน็ตมือถือ, ซิม.
 - `intent` (1 loại): question, answer, share, event_entry, bug, performance, account, complaint, suggestion, praise, trade, social, chat. `keywords`: 1–4 từ khoá tiếng Việt chữ thường, dùng lại từ vựng có sẵn (xem `terms` trong `public/i18n/en.json`); từ khoá mới thì thêm bản tiếng Anh vào `terms` của `public/i18n/en.json` **và** bản tiếng Thái vào `terms` của `public/i18n/th.json` (giao diện có chế độ TH). `summary_vn`: 1 câu ngắn. `theme`: đúng một nhãn trong `public/data/themes.json`.
 
 ## 4. Nhập và kiểm tra
@@ -121,7 +122,7 @@ Ghi staging `.staging/daily-D/items.json` theo dạng:
 3. Đối chiếu: số mục sau = số mục trước + số mục thêm; không id cũ nào mất; bản dịch cũ không đổi.
 4. Cập nhật `public/data/sources.json`: với từng nguồn, ghi `last_check = { target_date: "D", checked_at, status, added_feedback }` và cập nhật `detail` (giữ khoảng ngày đã thu thập, vd "Bài đăng và bình luận hiển thị, 14/09 – D").
 5. Ghi `public/data/collection-runs/D.json`: `target_date`, `time_zone`, `checked_at`, `status` (complete/partial/blocked), `added_feedback`, `added_ratings: 0`, `summary_vn` (1–3 câu: thêm bao nhiêu phản hồi từ đâu, nguồn nào bị chặn, Sensor Tower bỏ qua), `sources[]` (key, status, added_feedback, detail), `new_feedback` (theo nguồn, loại, cảm xúc).
-6. `npm run check` (= `node scripts/validate-data.mjs && node --test`) phải pass.
+6. `node scripts/build-network-index.mjs` (cập nhật `public/data/network-issues.json` cho tab Mạng & độ trễ; validator báo lỗi nếu file lệch), rồi `npm run check` (= `node scripts/validate-data.mjs && node --test`) phải pass.
 7. Mở `http://127.0.0.1:4173/` (`node scripts/serve.mjs`) hoặc kiểm tra bằng trình duyệt: chọn "Hôm qua" → số phản hồi ngày `D` khớp, không lỗi console, cả VI và EN.
 
 ## 5. Commit và push

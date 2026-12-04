@@ -77,7 +77,16 @@
       ],
       "app_version": null,
       "text_en": "Giving 1 star because it downloads way too slowly.",
-      "summary_en": "Gives 1 star because the game downloads too slowly."
+      "summary_en": "Gives 1 star because the game downloads too slowly.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Cho 1 sao vì tải quá chậm",
+        "note_en": "1 star because loading is too slow",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "gplay-vng-bef005a963dc16b0",

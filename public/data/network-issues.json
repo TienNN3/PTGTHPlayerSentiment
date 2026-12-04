@@ -1,0 +1,1697 @@
+{
+  "generated_at": "2026-12-04T11:24:41.799Z",
+  "coverage": {
+    "first_date": "2023-01-19",
+    "last_date": "2026-12-03",
+    "scanned_items": 4754
+  },
+  "count": 56,
+  "items": [
+    {
+      "date": "2026-11-28",
+      "id": "gplay-vng-eac36fdc57b636fc",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ร***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "เน็ตเราดีแต่โหลดเข้าเกมไม่ได้ลองมาหลายครั้งแล้ว",
+      "text_vn": "Mạng của mình ổn mà vẫn không tải vào game được, thử nhiều lần rồi.",
+      "text_en": "My internet is fine but the game won't load, I've tried many times.",
+      "summary_vn": "Mạng ổn nhưng thử nhiều lần vẫn không tải vào được game.",
+      "summary_en": "Internet is fine but the game still won't load after many tries.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Mạng ổn nhưng không tải vào được game",
+        "note_en": "Internet is fine but the game still won't load after many tries.",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "id": "gplay-vng-868c212494e3b8f9",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ว***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ไม่ดีเชื่องต่อไม่ได้เล่นใหม่งง",
+      "text_vn": "Không ổn, không kết nối được, phải chơi lại từ đầu (?), khó hiểu.",
+      "text_en": "Not good, can't connect, had to start over (?), confusing.",
+      "summary_vn": "Không kết nối được vào game, phải chơi lại.",
+      "summary_en": "Can't connect to the game and had to start over.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "đăng nhập",
+        "mất dữ liệu"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Không kết nối được vào game",
+        "note_en": "Can't connect to the game and had to start over.",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "id": "facebook-f1a7180cfc584a71",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29177852978492505/",
+      "author_masked": "T***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "สอบถามครับผมจะย้ายจากglobal มาเล่น ผมกดรับโค้ดบัญชี แล้วให้ดาวโหลดตัวglobalมาแล้วมันขึ้นโหลดค้างต้องทำไงครับ ผมไม่ได้เล่นมานานมากแล้ว",
+      "text_vn": "Cho mình hỏi, mình muốn chuyển từ Global sang chơi. Mình bấm nhận mã tài khoản, nó bảo tải bản Global về, tải xong thì bị đứng ở màn hình tải. Phải làm sao ạ? Lâu lắm rồi mình không chơi.",
+      "text_en": "Question: I want to move from Global. I pressed \"get account code\", it told me to download the Global version, and now it is stuck on loading. What should I do? I have not played in a long time.",
+      "summary_vn": "Người chơi quay lại muốn chuyển từ Global sang VNG nhưng bản Global bị đứng ở màn hình tải.",
+      "summary_en": "A returning player trying to move from Global to VNG is stuck on the Global loading screen.",
+      "sentiment": "Negative",
+      "intent": "account",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "tải game",
+        "người chơi quay lại"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "chuyển từ Global",
+        "note_vn": "Tải bản Global bị đứng ở màn hình tải",
+        "note_en": "Downloading Global version stuck on loading screen",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "id": "facebook-17030ca6bd4fe8cf",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29132126723065131/?comment_id=29132436819700788",
+      "author_masked": "A***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "[redacted] จริงด้วยค่ะ สลับมาใช้เน็ตตัวเองดูได้แล้วค่ะ ขอบคุณค่ะ",
+      "text_vn": "[redacted] Đúng thật, chuyển sang dùng mạng di động của mình là vào được rồi. Cảm ơn ạ.",
+      "text_en": "[redacted] You were right, switching to my mobile data fixed it. Thanks.",
+      "summary_vn": "Đổi sang mạng khác thì vào được game.",
+      "summary_en": "Switching networks fixed the login problem.",
+      "sentiment": "Positive",
+      "intent": "answer",
+      "keywords": [
+        "kết nối mạng",
+        "đăng nhập"
+      ],
+      "network_issue": {
+        "network": "mobile",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Chuyển sang mạng di động của mình thì vào được",
+        "note_en": "Switching to own mobile data fixed it",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "id": "gplay-vng-151d6bca06142e20",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "น***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ภาพรวมดีมีหลากหลายกิจกรรมให้เล่นแบบไม่ซ้ำจำเจและยังสามารถมาเล่นกับเพื่อนๆพูดคุยกับเพื่อนๆได้อยากให้พัฒนาต่อไปไม่กะตุกไม่เเรคเล่นได้ทุกเจน",
+      "text_vn": "Nhìn chung game tốt, có nhiều hoạt động để chơi không bị nhàm chán, lại còn có thể vào chơi và trò chuyện cùng bạn bè. Mong game tiếp tục phát triển, không bị giật, không bị lag, để máy đời nào cũng chơi được.",
+      "text_en": "Overall it's good, with lots of different activities so it never gets boring, and you can play and chat with your friends. I hope the game keeps improving, with no stuttering or lag, so it runs on any phone generation.",
+      "summary_vn": "Khen game nhiều hoạt động, chơi cùng bạn bè; mong bớt giật lag.",
+      "summary_en": "Praises varied activities and playing with friends; hopes for less stutter and lag.",
+      "sentiment": "Mixed",
+      "intent": "praise",
+      "rating": 5,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "khen game",
+        "chơi cùng bạn bè",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Mong game không giật lag, máy nào cũng chơi được",
+        "note_en": "Hopes game won't stutter or lag on any device",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "id": "facebook-2ca94b96f71a26c5",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29070797855864685/",
+      "author_masked": "P***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "ไม่รู้มันบัคว่าอะไร กดซื้อแล้วแต่ไม่ขึ้น \nไม่ได้ทำวันแรกๆด้วยว่าจะไม่เอาแล้วต้องสมัครเน็ต",
+      "text_vn": "Không biết bị lỗi gì, bấm mua rồi mà không lên. Mấy ngày đầu cũng không làm được, tính bỏ luôn, chắc phải đăng ký gói mạng.",
+      "text_en": "No idea what's bugged, I press buy but nothing shows up. I couldn't do it in the first days either, thinking of giving up, I'd need to buy a data plan.",
+      "summary_vn": "Bấm mua trong nhiệm vụ sự kiện nhưng không ghi nhận, nghĩ là lỗi.",
+      "summary_en": "Pressed buy in an event task but it didn't count; thinks it's a bug.",
+      "sentiment": "Negative",
+      "intent": "question",
+      "keywords": [
+        "nhiệm vụ",
+        "sự kiện",
+        "lỗi sự kiện"
+      ],
+      "network_issue": {
+        "network": "mobile",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "mua trong sự kiện",
+        "note_vn": "Bấm mua không lên, nghĩ phải đăng ký gói mạng",
+        "note_en": "Purchase didn't register, thinks they need a data plan",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "id": "facebook-f50930176c30e370",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29061286373482500/",
+      "author_masked": "A***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "สอบถามค่ะ กิจกรรมตุ๊กๆหมดเขตหรือยังคะ ทั้งรี ล้างแคช สลับไวฟาย ก็ไม่ขึ้น ขึ้นก็ลงทะเบียนไม่ได้เลยค่ะ",
+      "text_vn": "Cho hỏi sự kiện xe tuk tuk hết hạn chưa ạ? Thử vào lại, xoá cache, đổi wifi rồi mà vẫn không hiện, hiện ra thì lại không đăng ký được.",
+      "text_en": "Is the tuk tuk event over? I restarted, cleared cache and switched wifi but it won't show up, and when it does I can't register.",
+      "summary_vn": "Báo lỗi sự kiện xe tuk tuk không hiện / không đăng ký được dù đã xoá cache, đổi wifi.",
+      "summary_en": "Reports the tuk tuk event not showing or not letting them register despite clearing cache and switching wifi.",
+      "sentiment": "Negative",
+      "intent": "bug",
+      "keywords": [
+        "xe tuk tuk",
+        "lỗi sự kiện",
+        "kết nối mạng"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "sự kiện xe tuk tuk",
+        "note_vn": "Đổi wifi vẫn không hiện sự kiện, không đăng ký được",
+        "note_en": "Switched wifi, event still not showing or registering",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "id": "gplay-vng-069ca62878496c6f",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ช***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "เพราะว่าใช้เน็ตเยอะนี่คือข้อเสียส่วนข้อดีก็คือสนุกมีเพื่อนเยอะและผู้เล่นเยอะไม่เหงา",
+      "text_vn": "Điểm trừ là tốn nhiều dữ liệu mạng, còn điểm cộng là vui, có nhiều bạn bè và đông người chơi nên không thấy cô đơn.",
+      "text_en": "The downside is that it uses a lot of mobile data. The upside is that it's fun, you have lots of friends and there are many players, so you never feel lonely.",
+      "summary_vn": "Khen game vui, đông người chơi nhưng tốn nhiều dữ liệu mạng.",
+      "summary_en": "Fun with many players, but uses a lot of mobile data.",
+      "sentiment": "Mixed",
+      "intent": "praise",
+      "rating": 5,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "khen game",
+        "tìm bạn",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "data_usage",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Điểm trừ là tốn nhiều dữ liệu mạng",
+        "note_en": "Downside is heavy data usage",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "id": "gplay-vng-65f75809b774d81f",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "O***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ใช้เน็ตเยอะไปหน่อย",
+      "text_vn": "Hơi tốn dữ liệu mạng quá.",
+      "text_en": "It uses a bit too much mobile data.",
+      "summary_vn": "Phàn nàn game hơi tốn dữ liệu mạng.",
+      "summary_en": "Complains the game uses too much mobile data.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 4,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "data_usage",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game hơi tốn dữ liệu mạng",
+        "note_en": "Game uses a bit too much data",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "id": "gplay-vng-a78a189ccc038438",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "A***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดช้า",
+      "text_vn": "Tải chậm.",
+      "text_en": "Slow loading.",
+      "summary_vn": "Phàn nàn game tải chậm.",
+      "summary_en": "Complains the game loads slowly.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải chậm",
+        "note_en": "Slow loading",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "id": "line-15800a3d5457baa0",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-11-14T21:17",
+      "author_masked": "U***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "เรายังค้างอยู่เลยค่ะ 😭",
+      "text_vn": "Mình vẫn còn treo nè 😭",
+      "text_en": "Mine is still stuck 😭",
+      "summary_vn": "Web nạp vẫn còn treo với mình",
+      "summary_en": "Top-up site still stuck for them",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "web nạp tiền"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Vẫn còn bị treo, chưa vào được",
+        "note_en": "Still stuck, not in yet",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "id": "line-42f2ceb72054d72c",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-11-14T20:17",
+      "author_masked": "U***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "อะค้างไปอีกแล้วครับ T^T",
+      "text_vn": "Á lại treo nữa rồi T^T",
+      "text_en": "Ugh, it froze again T^T",
+      "summary_vn": "Web nạp lại bị treo tiếp",
+      "summary_en": "Top-up site froze again",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "web nạp tiền"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game lại bị treo/đứng hình nữa",
+        "note_en": "Game froze again",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "id": "line-5d302c4b921c13c2",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-11-14T19:36",
+      "author_masked": "U***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "ค้างเข้าไม่ได้เลย หมุนติ้วๆ",
+      "text_vn": "Treo không vào được luôn, cứ xoay vòng vòng.",
+      "text_en": "It's stuck and won't load at all, just keeps spinning.",
+      "summary_vn": "Web nạp treo, quay vòng mãi không vào được",
+      "summary_en": "Top-up site hangs with endless loading spinner",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "web nạp tiền"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Treo xoay vòng, không vào được game",
+        "note_en": "Stuck spinning, cannot enter the game",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "id": "line-ae6e78e920bd2538",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-11-14T19:36",
+      "author_masked": "U***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "เป็นเหมือนกันค่ะ ตอนแรกนึกว่าตัวเองเน็ตไม่ดี55555",
+      "text_vn": "Mình cũng bị y vậy, lúc đầu còn tưởng mạng nhà mình yếu hahaha.",
+      "text_en": "Same here, at first I thought my internet was bad hahaha.",
+      "summary_vn": "Cũng bị treo web nạp, ban đầu tưởng do mạng",
+      "summary_en": "Also hit the top-up site hang, first blamed own internet",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "web nạp tiền"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Cũng bị treo, ban đầu tưởng do mạng yếu",
+        "note_en": "Also stuck, initially thought own internet was weak",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "id": "facebook-0f7ada97ac9e4377",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29032294509715020/?comment_id=29033939596217178",
+      "author_masked": "C***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "บนคอมปกตินะครับ มือถือหลุดกระจาย",
+      "text_vn": "Trên máy tính thì bình thường, còn điện thoại thì văng liên tục.",
+      "text_en": "PC is fine, but on mobile it crashes all over the place.",
+      "summary_vn": "PC bình thường nhưng điện thoại văng game liên tục.",
+      "summary_en": "PC works but the game keeps crashing on mobile.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "văng game",
+        "phiên bản pc"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Trên PC bình thường, điện thoại thì văng liên tục",
+        "note_en": "Fine on PC, constantly disconnecting on phone",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "id": "facebook-28ec9f1509cf0122",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29017733944504410/",
+      "author_masked": "T***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "พักก่อน😴\nคนเยอะกระตุกมาก",
+      "text_vn": "Nghỉ đã 😴\nĐông người giật lag quá.",
+      "text_en": "Taking a break 😴\nSo many people, it's super laggy.",
+      "summary_vn": "Than game giật lag khi đông người trong sự kiện.",
+      "summary_en": "Complains the game lags badly when crowded during the event.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lag",
+        "sự kiện"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "chỗ đông người",
+        "note_vn": "Đông người nên giật lag nặng",
+        "note_en": "Heavy lag when crowded",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "id": "appstore-vng-11ca47dc14321319",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "ช***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดนานมาก. เป็นแอปที่โหลดเเล้วแปลกที่สุดในสามโลก",
+      "text_vn": "Tải lâu quá. Đúng là cái app tải vào kỳ cục nhất quả đất.",
+      "text_en": "Takes forever to load. Honestly the weirdest app to load in the whole universe.",
+      "summary_vn": "Than game tải rất lâu, khó vào.",
+      "summary_en": "Complains the game takes very long to load.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải game rất lâu",
+        "note_en": "Game takes very long to load",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "id": "facebook-da3db60d352a4ad0",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28972816232329515/?comment_id=28972936058984199",
+      "author_masked": "K***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "ของผม สต.คือเป็นตอนเปิดWiFI พอปิดก็ขึ้นแล้ว",
+      "text_vn": "Của tôi thì lỗi khi bật WiFi, tắt WiFi đi là hiện lên rồi.",
+      "text_en": "In my case it only failed while WiFi was on; after turning it off, the quest showed up.",
+      "summary_vn": "Báo nhiệm vụ tuk tuk hiện lại sau khi tắt WiFi.",
+      "summary_en": "Reports the tuk tuk quest appeared after turning WiFi off.",
+      "sentiment": "Neutral",
+      "intent": "bug",
+      "keywords": [
+        "xe tuk tuk",
+        "nhiệm vụ",
+        "lỗi hiển thị"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Bật WiFi thì lỗi, tắt WiFi mới hiện lên",
+        "note_en": "Error when WiFi on; works after turning WiFi off",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "id": "facebook-01f64754e3da604a",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28917102551234217/?comment_id=28919573684320437",
+      "author_masked": "F***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "ถ้าใครเล่น wifi แล้วมันไม่ขึ้น เราแนะนำให้แจ้ง เนต wifi ที่ตัวเองใช้นะคะ ให้เค้าเช็คสัญญาณ ของเราเคยเป็นแบบนี้ พอแจ้งเรื่องไป เค้าเปลี่ยนสัญญาณให้ เราก็ใช้ wifi เล่นได้ปกติเลยค่ะ",
+      "text_vn": "Ai chơi bằng wifi mà không hiện thì nên báo nhà mạng kiểm tra tín hiệu. Mình từng bị vậy, báo xong họ đổi tín hiệu là chơi wifi bình thường",
+      "text_en": "If it doesn't show on Wi-Fi, report it to your ISP to check the signal. It happened to me; after I reported it they changed the signal and Wi-Fi works normally.",
+      "summary_vn": "Mách báo nhà mạng kiểm tra wifi để hiện được nhiệm vụ.",
+      "summary_en": "Suggests asking the ISP to check Wi-Fi so the quest appears.",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "wifi",
+        "thư cam",
+        "hướng dẫn"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "nhận thư sự kiện",
+        "note_vn": "Chơi wifi không hiện, báo nhà mạng đổi tín hiệu mới ổn",
+        "note_en": "Content didn't show on wifi; fixed after ISP changed signal",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "id": "facebook-3eb0ea26a7639a80",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28917102551234217/?comment_id=28919287281015744",
+      "author_masked": "A***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "ต้องเปลี่ยนเนตที่ใช้เล่นครับของผมก็ใช้ wifi บ้านไม่ได้ ถ้าใช้เนตมือถือถึงจะได้",
+      "text_vn": "Phải đổi mạng đang dùng để chơi; mình dùng wifi nhà cũng không được, dùng mạng điện thoại mới được",
+      "text_en": "You need to change the connection: home Wi-Fi didn't work for me, only mobile data did.",
+      "summary_vn": "Khuyên đổi sang mạng di động vì wifi nhà không hiện nhiệm vụ.",
+      "summary_en": "Advises switching to mobile data because home Wi-Fi didn't work.",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "wifi",
+        "thư cam",
+        "hướng dẫn"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Wifi nhà không dùng được, phải chuyển sang mạng di động",
+        "note_en": "Home wifi doesn't work, must switch to mobile data",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "id": "facebook-8a00da606ec8ebd6",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28915451684732637/?comment_id=28919096974368108",
+      "author_masked": "A***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "ใครที่จดหมดส้มไม่มีลองเปลี่ยนเนตที่ใช้เล่นครับ เช่นถ้าwifi ไม่ขึ้น ลองใช้ เนตมือถือ หรือลองใช้wifi จากที่อื่น ตอนกิจกรรมก่อนที่เป็นกิลด์ของผมก็กดด้วยเนตบ้านไม่ได้ ต้องใช้เนตมือถือ แต่ wifi บางทีก็กดได้",
+      "text_vn": "Ai không có thư cam thì thử đổi mạng đang chơi, ví dụ wifi không hiện thì dùng mạng điện thoại hoặc wifi chỗ khác. Sự kiện trước (hội nhóm) mình cũng không bấm được bằng mạng nhà, phải dùng mạng di động, nhưng đôi khi wifi vẫn bấm được.",
+      "text_en": "If you don't have the orange letter, try switching networks — e.g. use mobile data or Wi-Fi from elsewhere. In the previous guild event I couldn't tap it on home internet either and had to use mobile data, though Wi-Fi sometimes works.",
+      "summary_vn": "Khuyên đổi mạng để thư cam hiện ra.",
+      "summary_en": "Suggests switching networks so the orange letter shows.",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "wifi",
+        "thư cam",
+        "hướng dẫn"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "sự kiện hội nhóm, thư cam",
+        "note_vn": "Mạng nhà không bấm được sự kiện, phải dùng mạng di động",
+        "note_en": "Event didn't work on home internet, needed mobile data",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "id": "facebook-d6cc1147ddbf02c9",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28859790350298771/",
+      "author_masked": "A***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "กลับมาเล่นใหม่พึ่งโหลดกลับมาโหลดเสร็จเช้าเกมโหลดทรัพยากรก็ค้างหน้านี้ดาวโหลดเป็น0ไม่ขึ้นเลยทำไงดีคะ",
+      "text_vn": "Quay lại chơi, vừa tải lại xong sáng nay, game tải tài nguyên thì đứng ở màn này, thanh tải hiện 0 không nhích, phải làm sao ạ?",
+      "text_en": "Came back to the game and re-downloaded it. The game freezes while loading resources at this screen and the download stays at 0. What should I do?",
+      "summary_vn": "Người chơi quay lại bị kẹt ở màn tải tài nguyên, thanh tải đứng ở 0.",
+      "summary_en": "A returning player is stuck on the resource download screen at 0%.",
+      "sentiment": "Negative",
+      "intent": "bug",
+      "keywords": [
+        "tải game",
+        "người chơi quay lại",
+        "lỗi game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải tài nguyên sau cài lại",
+        "note_vn": "Tải tài nguyên bị đứng ở 0%, không nhích",
+        "note_en": "Resource download stuck at 0%, not progressing",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "id": "facebook-5d5c5a332cb41a71",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28803117379299402/",
+      "author_masked": "P***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "ช่วงนี้หลุดบ่อยมากกก ต้องอัพเกรดอะไรเพิ่มบ้างครับ??",
+      "text_vn": "Dạo này bị văng game rất nhiều, cần nâng cấp thêm gì vậy ạ??",
+      "text_en": "I've been getting kicked out of the game a lot lately. What else should I upgrade?",
+      "summary_vn": "Người chơi bị văng game thường xuyên, hỏi cần nâng cấp gì thêm.",
+      "summary_en": "A player keeps getting disconnected and asks what to upgrade.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "văng game",
+        "câu cá"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Dạo này bị văng/rớt kết nối rất thường xuyên",
+        "note_en": "Getting disconnected very frequently lately",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "id": "facebook-d7e134a95311939f",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28649657787978696/",
+      "author_masked": "A***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "มีใครเล่นเกมแล้วกระตุกบ้างมั้ยคับ ของผมกระตุกมากคับ",
+      "text_vn": "Có ai chơi game bị giật không ạ? Máy mình giật dữ lắm.",
+      "text_en": "Is anyone else's game stuttering? Mine stutters a lot.",
+      "summary_vn": "Báo game bị giật lag nhiều.",
+      "summary_en": "Reports heavy stuttering in the game.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Hỏi ai bị giật, máy mình giật nhiều",
+        "note_en": "Asks if others stutter; theirs stutters a lot",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-17",
+      "id": "gplay-vng-a2f409053c56de9a",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "P***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "จะบัคไรเบอร์นั้นแถมกระตุกด้วยบัคจนด่าคนแล้วก็โดนคนด่ากลับเพราะบัค",
+      "text_vn": "Lỗi gì mà nhiều dữ vậy, lại còn giật nữa. Lỗi tới mức tôi chửi người ta rồi bị người ta chửi lại cũng vì lỗi.",
+      "text_en": "Why is it so buggy, and laggy too? It's so buggy that I ended up cursing at someone and got cursed back, all because of bugs.",
+      "summary_vn": "Game nhiều lỗi, giật lag gây cãi nhau với người khác.",
+      "summary_en": "Game is buggy and laggy, causing fights with players.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "lag",
+        "lỗi hiển thị"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Nhiều lỗi và game còn bị giật",
+        "note_en": "Many bugs and the game also stutters",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "id": "facebook-a34f3b2b271049b0",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28640662575544884/",
+      "author_masked": "A***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "มีใครเข้าเกมไม่ได้บ้างคะ เข้าเกมละขึ้นแบบนี้ ทั้งๆ ที่มีอินเตอร์เน็ต",
+      "text_vn": "Có ai không vào được game không ạ? Vào game thì hiện lên thế này, dù vẫn có internet.",
+      "text_en": "Is anyone else unable to get into the game? It shows this when I log in, even though I have internet.",
+      "summary_vn": "Không vào được game, hiện thông báo lỗi dù có mạng.",
+      "summary_en": "Can't get into the game; an error shows despite having internet.",
+      "sentiment": "Negative",
+      "intent": "account",
+      "keywords": [
+        "đăng nhập",
+        "lỗi game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Có internet nhưng không vào được game, hiện lỗi",
+        "note_en": "Has internet but can't enter game, error shown",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "id": "facebook-f07857796960716f",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28640485818895893/?comment_id=28642259295385212",
+      "author_masked": "S***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "17เปิดแอร์ทั้งวัน พัดลมจ่อ ยังหน่วงตอนเข้าสวน แปบๆหาย รีเกมหาย แต่ก็ไม่ชอบใจยุดี เกมหนักๆยังไม่หน่วง มาเป็นไรในเกมนี้555",
+      "text_vn": "Máy 17 mà bật điều hoà cả ngày, quạt chĩa vào, vào nông trại vẫn giật; một lúc thì hết, vào lại game là hết, nhưng vẫn thấy khó chịu. Game nặng còn không giật, sao game này lại bị vậy haha.",
+      "text_en": "My 17 has the AC on all day and a fan pointed at it, and it still lags when entering the farm; it goes away after a bit or after restarting, but it's annoying. Heavy games don't lag, so why this one haha.",
+      "summary_vn": "Máy đời mới vẫn giật khi vào nông trại, phải vào lại game.",
+      "summary_en": "Even a new phone lags when entering the farm; restarting fixes it.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lag",
+        "nóng máy",
+        "trồng trọt"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "vào nông trại",
+        "note_vn": "iPhone 17 vẫn giật khi vào nông trại, vào lại mới hết",
+        "note_en": "iPhone 17 still lags entering farm until restarting game",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "id": "facebook-b7a46371a0aa83bc",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28624668697144272/",
+      "author_masked": "N***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "มีใครเกมหมุนเกมค้างบ้างมั้ยครับมันเป็นที่เซิฟหรือที่โทรศัพท์ออกเข้าใหม่3-4ก็ค้างก็หมุนเหมือนเดิม",
+      "text_vn": "Có ai bị game cứ quay vòng rồi đơ không ạ? Do server hay do điện thoại vậy, thoát ra vào lại 3–4 lần vẫn đơ, vẫn quay hoài.",
+      "text_en": "Is anyone else's game stuck on the loading spinner? Is it the server or my phone? I re-entered 3–4 times and it's still frozen and spinning.",
+      "summary_vn": "Báo game quay vòng và đơ dù vào lại nhiều lần.",
+      "summary_en": "Reports the game spinning and freezing even after re-entering several times.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lỗi game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Game quay vòng tải rồi đơ, hỏi do server hay máy",
+        "note_en": "Game stuck on loading spinner, asks if server or phone",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-10-13",
+      "id": "gplay-vng-be74d5ef8bc117fe",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ธ***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหหหโหลดช้ามากรอตั้งนานก็ยังไม่เข้าให้สักทีฟังเพลงรอก็แล้วก็ยังไม่เข้าให้สักทีรอโคตรนานน่าโมโหมากชาติไหนจะได้เล่นถามจริง",
+      "text_vn": "Trời ơi tải chậm kinh khủng, đợi mãi vẫn không vào được, nghe nhạc chờ mà vẫn chưa vào được, đợi lâu điên luôn, bực quá, kiếp nào mới được chơi đây hả.",
+      "text_en": "Ugh, loading is so slow. I waited forever and still couldn't get in — even listened to music while waiting and still nothing. So annoying. When will I ever get to play?",
+      "summary_vn": "Than tải game cực chậm, chờ lâu vẫn không vào được.",
+      "summary_en": "Complains loading is extremely slow and they still can't get in.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "lag",
+        "kết nối mạng",
+        "đăng nhập"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải cực chậm, đợi mãi không vào được game",
+        "note_en": "Extremely slow loading, waited forever without getting in",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-09-22",
+      "id": "facebook-18184d8887f4ec83",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/28251544024456743/?comment_id=28266656566278822",
+      "author_masked": "G***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "แลงมาก",
+      "text_vn": "Lag quá (?)",
+      "text_en": "So laggy (?)",
+      "summary_vn": "Than giá đắt quá",
+      "summary_en": "Complains it's too expensive.",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "keywords": [
+        "giá vật phẩm"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Than game lag quá",
+        "note_en": "Complains game is very laggy",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "id": "gplay-vng-59abff0a83ebeb6d",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ส***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ที่ให้1ดาวเพราะโหลดช้ามากค่ะ",
+      "text_vn": "Cho 1 sao vì tải chậm quá ạ.",
+      "text_en": "Giving 1 star because it downloads way too slowly.",
+      "summary_vn": "Cho 1 sao vì tải game quá chậm.",
+      "summary_en": "Gives 1 star because the game downloads too slowly.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Cho 1 sao vì tải quá chậm",
+        "note_en": "1 star because loading is too slow",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-09-08",
+      "id": "gplay-vng-99ca7240b8af8cac",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "พ***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดนานไปรีเน้ตกาก",
+      "text_vn": "Tải lâu quá, hay là do mạng nhà mình tệ.",
+      "text_en": "Loading takes so long, or maybe my home internet is just bad.",
+      "summary_vn": "Phàn nàn tải game lâu, nghi do mạng yếu.",
+      "summary_en": "Complains of slow loading, possibly due to weak internet.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải lâu, nghi do mạng nhà tệ",
+        "note_en": "Loading slow, suspects poor home internet",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-09-07",
+      "id": "gplay-vng-bab179de40721f73",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "น***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "จะโหลดนานแต่สนุกมากเลิศมากแม่",
+      "text_vn": "Tải hơi lâu nhưng vui lắm, đỉnh lắm luôn bà ơi.",
+      "text_en": "Loading is a bit slow but it's so fun, totally amazing, girl.",
+      "summary_vn": "Khen game vui dù tải hơi lâu.",
+      "summary_en": "Says the game is fun despite slow loading.",
+      "sentiment": "Mixed",
+      "intent": "praise",
+      "rating": 5,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "khen game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải hơi lâu nhưng game vui",
+        "note_en": "Loading a bit long but game is fun",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-09-02",
+      "id": "gplay-vng-75a35545e2f4fc78",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "F***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ดีหมดทุกอย่างจนย้ายมาvng รู้สึกของก็ออกยากขึ้น แพงขึ้น อะไรที่จำเป็นก็เอาออก เอาสมองส่วนไหนคิด เกมจะพังเพราะความเห็นแก่ตัวจะเอาแค่เงินนี่แหละ ไม่สนใจผู้เล่น ที่เขายังเล่นเพราะเติมกันเยอะ แจ้งอะไรก็ไม่ได้ เติมเงินผ่านธ.ก็ของไม่เข้า แจ้งคืนส่งไปก็ไม่ได้รับตอบกลับ เกมหลังบ้านห่วยสุดๆ เพิ่มเติมห่วยแตกตั้งแต่ย้ายมา เน็ตดีแต่ขึ้นให้เชื่อมต่อเน็ต ออกแอปแปปเดียวหลุดเด้งกลับหน้าแรก เกมหนังหมาจริงๆ",
+      "text_vn": "Mọi thứ đều tốt cho đến khi chuyển sang VNG. Cảm giác đồ khó ra hơn, đắt hơn, cái gì cần thiết thì lại bỏ đi. Không biết lấy phần não nào ra nghĩ nữa. Game sẽ sập vì lòng ích kỷ chỉ biết hút tiền thôi, chẳng quan tâm người chơi. Người ta còn chơi là vì đã nạp nhiều rồi. Báo gì cũng không được, nạp tiền qua ngân hàng mà đồ không vào, gửi yêu cầu hoàn tiền cũng không được phản hồi. Hệ thống hậu trường của game tệ hết mức. Thêm nữa là tệ hại từ khi chuyển sang: mạng tốt mà vẫn hiện bắt kết nối mạng, thoát app ra một chút là bị văng về màn hình đầu. Game rác thật sự.",
+      "text_en": "Everything was fine until the move to VNG. Items feel harder to get and more expensive, and the stuff that matters got removed. No idea what part of the brain came up with this. The game will die from greed, only sucking money and not caring about players. People only keep playing because they've already topped up a lot. Reporting doesn't help: I topped up through the bank and didn't get my items, sent a refund request and got no reply. The game's backend system is as bad as it gets. On top of that it's been awful since the move: good internet but it still asks me to connect to the network, and if I leave the app for a moment it kicks me back to the start screen. Truly a trash game.",
+      "summary_vn": "Sau khi sang VNG: đồ đắt hơn, nạp không nhận, CSKH im lặng, hay văng.",
+      "summary_en": "Since VNG: pricier items, missing top-ups, no support replies, frequent kicks.",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "nạp tiền",
+        "giá vật phẩm",
+        "chăm sóc khách hàng",
+        "văng game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "thoát app tạm",
+        "note_vn": "Mạng tốt vẫn bắt kết nối, rời app là văng về đầu",
+        "note_en": "Good network yet asks to reconnect; leaving app kicks to start",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-30",
+      "id": "gplay-vng-609c4fe8513829eb",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ร***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดค้างอยู่ตรง 0MB",
+      "text_vn": "Tải bị đứng ở 0MB.",
+      "text_en": "Download stuck at 0MB.",
+      "summary_vn": "Tải game bị kẹt ở 0MB.",
+      "summary_en": "Game download stuck at 0MB.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải dữ liệu",
+        "note_vn": "Tải bị đứng ở 0MB",
+        "note_en": "Download stuck at 0MB",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-25",
+      "id": "gplay-vng-a5a1293a6528028a",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ธ***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ดีมากเลยเกมนี้ แต่ว่าช้าไปหน่อยเน็ตเราอ่ะ",
+      "text_vn": "Game này hay lắm, nhưng mạng của mình hơi chậm.",
+      "text_en": "This game is great, but my internet is a bit slow.",
+      "summary_vn": "Khen game hay nhưng mạng của người chơi hơi chậm.",
+      "summary_en": "Likes the game but their own internet is slow.",
+      "sentiment": "Mixed",
+      "intent": "praise",
+      "rating": 5,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "khen game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "delay",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game hay nhưng mạng mình hơi chậm",
+        "note_en": "Great game but my connection is a bit slow",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-20",
+      "id": "gplay-vng-b8213db7667914cc",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ว***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดช้ามาก เข้าก็นานกว่าจะเข้า เอาง่ายๆคือไม่ต้องโหลด",
+      "text_vn": "Tải chậm cực, vào game cũng lâu lắm mới vào được. Nói gọn là khỏi tải.",
+      "text_en": "Super slow to download, and it takes forever to get into the game too. In short, don't bother downloading.",
+      "summary_vn": "Tải và vào game quá chậm, khuyên không nên tải.",
+      "summary_en": "Downloading and entering the game is too slow; advises not to download.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Tải và vào game rất chậm",
+        "note_en": "Downloading and entering game very slow",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "id": "gplay-vng-9d45f61a66b3f294",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "T***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ยังไม่ได้เข้าไปเล่นเลยค่ะ เกมน่าสนใจมาก อยากเล่นสุดๆแต่ไม่ได้เล่นเพราะหน้าโหลดนานมากๆค่ะรอเกือบเป็นช่วงโมงแล้ว เลยไม่รอแล้วเพราะจากเบื่อๆจะเล่นเกมคลายเครียดพอมาเจอหน้าโหลดนานอย่างนี้ยิ่งเบื่อยิ่งเครียดไปหมด โห่ไรวะคนไทย",
+      "text_vn": "Chưa vào chơi được luôn ạ. Game hấp dẫn lắm, muốn chơi cực kỳ mà không chơi được vì màn hình tải lâu quá, đợi gần cả tiếng rồi nên thôi không đợi nữa. Đang chán định chơi game xả stress, gặp màn hình tải lâu thế này càng chán càng stress hơn. Haizz, gì vậy trời, người Thái mình đây (?).",
+      "text_en": "Haven't even been able to get in. The game looks so appealing, I really want to play but can't because the loading screen takes forever. I waited almost an hour so I gave up. I was bored and wanted to play to de-stress, and a loading screen this long just makes me more bored and stressed. Sigh, what is this, I'm Thai here (?).",
+      "summary_vn": "Màn hình tải gần một tiếng, chưa vào được game nên bỏ cuộc.",
+      "summary_en": "Loading screen took almost an hour; gave up without getting in.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "người chơi mới"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "màn hình tải",
+        "note_vn": "Màn hình tải gần một tiếng, chưa vào được",
+        "note_en": "Loading screen nearly an hour, never got in",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-15",
+      "id": "appstore-vng-37c86c2e7e9757a9",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "S***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "แย่กว่าเดิม. โดนบังคับให้ย้าย Server เป็นของ VNG เทียบกับของเดิมแย่ลงเยอะมาก ใส่ Coupon code ยากมาก ต้องไปก๊อป ID ในเกมก่อน ถึงจะใส่ Coupon ได้\n\nไอดีที่ login ผ่าน Gmail ต้องกด login ใหม่ทุกครั้งที่เข้าเล่น เสียเวลามาก\n\nไอดีอื่นที่ login ผ่าน Facebook ถ้าแอพมีการเด้งตอนจะเข้าเกม ไม่ว่าจะด้วยสาเหตุอินเตอร์เน็ตไม่ดี หรืออะไรก็แล้วแต่ พอจะเข้าใหม่ ต้อง log in ใหม่ ซึ่งกรณีที่ Facebook เป็นคนละ account ที่ใช้ login ในเกม ต้องไปสลับบัญชี Facebook โคตรยุ่งยาก และเสียเวลา\n\nสมัยของ Haegin เดิม ไม่เคยต้องทำอะไรแบบนี้",
+      "text_vn": "Tệ hơn trước. Bị bắt chuyển sang server VNG, so với bản cũ thì tệ đi nhiều. Nhập coupon code rất khó, phải đi copy ID trong game trước mới nhập coupon được.\n\nTài khoản đăng nhập qua Gmail phải bấm đăng nhập lại mỗi lần vào chơi, rất mất thời gian.\n\nTài khoản khác đăng nhập qua Facebook, nếu app bị văng lúc vào game, dù do mạng yếu hay lý do gì, thì khi vào lại phải đăng nhập lại. Trường hợp tài khoản Facebook khác với tài khoản dùng đăng nhập game thì phải đi đổi tài khoản Facebook, cực kỳ rắc rối và mất thời gian.\n\nThời Haegin trước đây chưa bao giờ phải làm mấy việc này.",
+      "text_en": "Worse than before. Forced onto the VNG server, it's much worse than the old version. Entering coupon codes is really hard, you have to copy your in-game ID first before you can enter a coupon.\n\nAccounts that log in with Gmail have to tap log in again every time you play, a big waste of time.\n\nFor my other account that logs in with Facebook, if the app crashes while getting into the game, whether from weak internet or any other reason, I have to log in again when I come back. If the Facebook account is different from the one used for the game, I have to go switch Facebook accounts, super annoying and time-consuming.\n\nBack in the Haegin days I never had to do any of this.",
+      "summary_vn": "Sau chuyển VNG, nhập code khó, phải đăng nhập lại liên tục.",
+      "summary_en": "After the VNG move, code entry is hard and constant re-logins are required.",
+      "sentiment": "Negative",
+      "intent": "account",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "đăng nhập",
+        "code quà tặng",
+        "chuyển tài khoản vng"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Văng lúc vào game do mạng yếu, phải đăng nhập lại",
+        "note_en": "Crashes on entering due to weak internet, forces re-login",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-08",
+      "id": "appstore-vng-736f871c1d4bbcc3",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "อ***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "เกมไม่เสถียร. เกมไม่เสถียรเลย หลุดบ่อย ค้างบ่อย นับวันระบบยิ่งห่วย คนเล่นน้อยลงเเท้ๆเกมน่าจะไวขึ้น",
+      "text_vn": "Game không ổn định. Game chẳng ổn định gì cả, văng thường xuyên, đơ thường xuyên, càng ngày hệ thống càng tệ. Người chơi ít đi mà lẽ ra game phải nhanh hơn chứ.",
+      "text_en": "Unstable game. The game isn't stable at all, it crashes often, freezes often, and the system gets worse every day. There are fewer players, so the game should be faster.",
+      "summary_vn": "Game không ổn định, hay văng và đơ.",
+      "summary_en": "The game is unstable, crashing and freezing often.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "văng game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game không ổn định, hay rớt và đơ, đáng lẽ phải nhanh hơn",
+        "note_en": "Unstable game, frequent drops and freezes, should be faster",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-08-06",
+      "id": "gplay-vng-fd35880745daa59b",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "S***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "เกมน่าเบื่อใครไม่มีเงินอย่าเล่นของแพงมากอะไรก็เป็นเงินไปหมดปลายักก็ตกยากไม่ค่อยออกโปรก็เยอะวาปไปมา เครือข่ายก็ไม่เสถียรกว่าจะเข้าเกมได้แต่ละที ใส่โค้ดก็ลำบากหนีไปหาเกมอื่นเล่นเถอะ",
+      "text_vn": "Game chán, ai không có tiền thì đừng chơi. Đồ đắt lắm, cái gì cũng phải tốn tiền hết. Cá khổng lồ thì khó câu, hiếm khi ra. Hack (?) cũng nhiều, dịch chuyển tới lui. Mạng cũng không ổn định, mỗi lần vào được game là cả một quá trình. Nhập code cũng khó khăn. Đi tìm game khác mà chơi đi.",
+      "text_en": "Boring game, don't play if you don't have money. Items are really expensive, everything costs money. Giant fish are hard to catch and rarely show up. Lots of hackers (?) too, teleporting around. The connection isn't stable either, getting into the game is a whole process every time. Entering codes is a pain too. Go find another game to play.",
+      "summary_vn": "Đồ quá đắt, cá khổng lồ khó câu, nhiều hack, mạng kém.",
+      "summary_en": "Items too expensive, giant fish hard to catch, many hackers, poor connection.",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "giá vật phẩm",
+        "câu cá",
+        "hack",
+        "code quà tặng"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Mạng không ổn định, rất khó vào được game",
+        "note_en": "Unstable network, very hard to get into the game",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-07-19",
+      "id": "gplay-vng-79d6adb30f432dad",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ว***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดนานจังเลยค่ะโหลดนานจังเลยวะ",
+      "text_vn": "Tải lâu quá đi ạ, tải lâu quá trời luôn.",
+      "text_en": "Loading takes so long, sooo long.",
+      "summary_vn": "Game tải quá lâu.",
+      "summary_en": "The game takes too long to load.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 5,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Tải game rất lâu",
+        "note_en": "Loading takes very long",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-07-12",
+      "id": "gplay-vng-180e6e7e5632c736",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ณ***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "ทำมั้ยดาวน์โหลด(ทรัพยากร)ไม่ได้อ่ะบอกเกิดขอผิดพลาดเกี่ยวกับเน็ตแก้ทุกอย่างแล้วไม่รุ้จะทำไงต่ออะแต่เกมน่าเล่นมากนะอยากเล่น",
+      "text_vn": "Sao không tải (tài nguyên) được vậy, báo lỗi mạng, sửa đủ cách rồi mà không biết làm gì tiếp. Nhưng game nhìn hay lắm, muốn chơi ghê.",
+      "text_en": "Why can't it download (resources)? It says network error, I've tried every fix and don't know what else to do. But the game looks so good, I really want to play.",
+      "summary_vn": "Không tải được tài nguyên do lỗi mạng dù rất muốn chơi.",
+      "summary_en": "Can't download resources due to a network error despite wanting to play.",
+      "sentiment": "Mixed",
+      "intent": "performance",
+      "rating": 3,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "người chơi mới"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải tài nguyên",
+        "note_vn": "Không tải được tài nguyên, báo lỗi mạng",
+        "note_en": "Cannot download resources, network error shown",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-07-09",
+      "id": "gplay-vng-3738b6a677b83497",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ว***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "พอออกจากเกมแปปเดียว เกมหลุดต้องล็อกอินใหม่ พอกลับไปใช้โค้ดบัญชีสำหรับย้ายมา vng กลับใช้โค้ดไม่ได้ แล้วจะล็อกอินอีกรอบยังไง พึ่งซื้อไอเทมในเกมไป แล้วของในเกมก็แพงขึ้นทุกอย่าง แต่ระบบกลับแย่มาก",
+      "text_vn": "Vừa thoát game một chút là bị văng, phải đăng nhập lại. Quay lại dùng code chuyển tài khoản sang VNG thì lại không dùng được, vậy giờ đăng nhập lại kiểu gì? Vừa mới mua vật phẩm trong game xong. Đồ trong game cái gì cũng đắt hơn mà hệ thống lại tệ quá.",
+      "text_en": "I left the game for a moment and got kicked out and had to log in again. I tried the account transfer code to VNG again but it doesn't work, so how am I supposed to log back in? I just bought items in the game. Everything in the game is more expensive and the system is so bad.",
+      "summary_vn": "Bị đăng xuất, code chuyển tài khoản không dùng lại được.",
+      "summary_en": "Logged out, and the account transfer code can't be reused.",
+      "sentiment": "Negative",
+      "intent": "account",
+      "rating": 1,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "đăng nhập",
+        "chuyển tài khoản vng",
+        "giá vật phẩm"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "thoát app tạm",
+        "note_vn": "Rời game chút là mất kết nối, phải đăng nhập lại",
+        "note_en": "Leaving game briefly drops session, must log in again",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "id": "gplay-vng-80702f23b38901b0",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "K***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "Wifi vẫn còn bth mà???",
+      "text_vn": "Wifi vẫn bình thường mà???",
+      "text_en": "My wifi is totally fine though???",
+      "summary_vn": "Game báo lỗi mạng dù wifi bình thường.",
+      "summary_en": "Game shows a network error even though wifi is fine.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 2,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "kết nối mạng",
+        "bình luận ngắn"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Wifi bình thường mà game vẫn lỗi kết nối",
+        "note_en": "Wifi is fine yet game has connection issues",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "id": "ios-a38774190ca9d12c",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1402384531",
+      "author_masked": "4***",
+      "text_th": "เกมส์หลุดบ่อยมาก. อัพเดทแอพแล้วก็ไม่หายเนตที่บ้านใช้แบบตัวราคาสูงก็ยังหลุดออกจากเกมส์จนโมโห ช่วยดูให้หน่อยค่ะ",
+      "text_vn": "Game văng liên tục. Cập nhật app rồi vẫn không hết, mạng nhà dùng gói đắt tiền mà vẫn bị văng khỏi game đến phát bực. Nhờ kiểm tra giúp với ạ.",
+      "text_en": "The game keeps crashing. I updated the app and it still happens. My home internet is an expensive plan and I still get kicked out of the game, so frustrating. Please look into it.",
+      "summary_vn": "Dù cập nhật và mạng tốt vẫn thường văng game",
+      "summary_en": "Frequent crashes despite updating and a good connection.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 5,
+      "keywords": [
+        "văng game",
+        "cập nhật mới"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Mạng nhà gói đắt tiền vẫn bị văng khỏi game liên tục",
+        "note_en": "Keeps getting dropped from game despite premium home internet",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-05-30",
+      "id": "android-da6f9f613b7a268e",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "W***",
+      "text_th": "ตัวเกมน่ารัก สนุก เล่นง่าย แต่อะไรไม่รู้สัญาณเน็ตมี เน็ตพึ่งสมัครพอเข้าเล่นแต่ให้เชื่อมต่ออีกครั้ง",
+      "text_vn": "Game dễ thương, vui, dễ chơi, nhưng không biết bị gì, có sóng mạng, mạng mới đăng ký, vào chơi được mà cứ bắt kết nối lại.",
+      "text_en": "Cute, fun, easy game, but I don't know what's wrong. I have signal, I just got a new data plan, I can get in, but it keeps asking me to reconnect.",
+      "summary_vn": "Khen game nhưng có mạng vẫn bị yêu cầu kết nối lại",
+      "summary_en": "Likes the game but keeps getting reconnect prompts despite having internet.",
+      "sentiment": "Mixed",
+      "intent": "performance",
+      "rating": 3,
+      "keywords": [
+        "lag",
+        "đăng nhập"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "đang chơi",
+        "note_vn": "Có sóng, mạng mới đăng ký nhưng game cứ bắt kết nối lại",
+        "note_en": "Has signal on new plan but game keeps asking to reconnect",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-05-05",
+      "id": "android-5d1bdc93d6d52fca",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "อ***",
+      "text_th": "แย่มากภาพไม่สวยฝากบอกถึงผู้พัฒนาเกมด้วยนะคะทั้งที่เซิร์ฟเวอร์คนมันเยอะจนมันแลคแล้วก็ยังจะเอาคนมาใส่อีกคำพูดตัวละครก็น่ารำคาญและพูดมากอีกถ้าทำให้ก็จะแก้รีวิวให้เหมือนกันค่ะขอบคุณค่ะ",
+      "text_vn": "Tệ lắm, hình không đẹp. Nhờ nhắn tới nhà phát triển game giúp: máy chủ đông người tới mức lag rồi mà còn nhét thêm người vào. Lời thoại nhân vật cũng phiền và nói nhiều nữa. Nếu sửa thì mình cũng sẽ sửa lại review ạ, cảm ơn.",
+      "text_en": "Really bad, graphics aren't nice. Please pass this on to the devs: the servers are so crowded they lag and you keep cramming more people in. The character dialogue is annoying and too wordy too. If you fix it I'll update my review, thanks.",
+      "summary_vn": "Chê đồ họa, server đông gây lag, lời thoại nhân vật phiền",
+      "summary_en": "Complains about graphics, laggy overcrowded servers and annoying NPC dialogue.",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "rating": 1,
+      "keywords": [
+        "lag",
+        "quảng cáo"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Server quá đông người gây lag",
+        "note_en": "Overcrowded server causes lag",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-04-27",
+      "id": "ios-75d9a7c420b7f59a",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1402384531",
+      "author_masked": "E***",
+      "text_th": "สนุกกแนะนำ. เล่นดีนะคะแต่ต้องเหมาะกะคนเน็ตแรงงๆหน่อยค่ะะ ไม่รู้ว่าเกี่ยวรึป่าวว",
+      "text_vn": "Vui, recommend. Chơi hay ạ nhưng phải hợp với người có mạng mạnh chút ạ, không biết có liên quan không nữa.",
+      "text_en": "Fun, recommend. It's good but it suits people with a strong connection, not sure if that's related.",
+      "summary_vn": "Khen game vui nhưng cần mạng mạnh mới chơi tốt",
+      "summary_en": "Fun game but needs a strong connection to play well.",
+      "sentiment": "Mixed",
+      "intent": "performance",
+      "rating": 5,
+      "keywords": [
+        "tải game",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game cần mạng mạnh mới chơi tốt",
+        "note_en": "Game needs a strong connection to play well",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-04-24",
+      "id": "android-d07ebe47cc6d9176",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "E***",
+      "text_th": "เกมดีค่ะมีอะไรให้ทำหลายอย่างเลย แต่เวลาเข้าเกม ตรวจสอบที่อยู่บ้านคือนานมาก wifi บ้านเราก็ไม่ได้แย่นะ แต่คือรอนานมาก ช่วยแก้ให้ที่ค่ะ ถ้าแก้แล้วเราจะกลับมาให้5ดาวเลย",
+      "text_vn": "Game hay ạ, có nhiều thứ để làm. Nhưng lúc vào game, phần kiểm tra địa chỉ nhà lâu cực, wifi nhà mình đâu có tệ, mà chờ lâu lắm. Sửa giúp với ạ, sửa rồi mình sẽ quay lại cho 5 sao luôn.",
+      "text_en": "Good game, lots to do. But when entering the game, the home address check takes forever, my home wifi isn't bad at all, but I wait so long. Please fix it, once it's fixed I'll come back and give 5 stars.",
+      "summary_vn": "Khen game nhưng kiểm tra địa chỉ nhà khi vào game rất lâu",
+      "summary_en": "Likes the game but the home address check on login takes very long.",
+      "sentiment": "Mixed",
+      "intent": "performance",
+      "rating": 4,
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "wifi",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game, kiểm tra nhà",
+        "note_vn": "Bước kiểm tra địa chỉ nhà khi vào game rất lâu dù wifi tốt",
+        "note_en": "House address check on login takes very long despite good wifi",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-03-19",
+      "id": "android-3b5b68fc8ba4f74c",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "ช***",
+      "text_th": "เกมนี้ดีมากๆเลยค่ะเป็นเกมแนวชีวิตประจำวันมีเควสให้ทำหลากหลายแถมยังมีเกมเพลย์ในตัวอีกส่วนภายในเกมรู้สึกว่าเล่นในแท็บเล็ตแล้วลื่นดีค่ะมีกระตกบ้างบางครั้ง เล่นข้ามเวลาได้ดีเลย",
+      "text_vn": "Game này rất hay ạ, là game kiểu đời sống thường ngày, có nhiều nhiệm vụ đa dạng để làm, lại có gameplay riêng nữa. Trong game thì mình thấy chơi trên máy tính bảng mượt ạ, thỉnh thoảng có giật chút. Chơi giết thời gian rất tốt",
+      "text_en": "This game is really good, it's a daily life type game with lots of different quests and its own gameplay too. I find it runs smoothly on a tablet, with a bit of lag now and then. Great for killing time",
+      "summary_vn": "Khen nhiệm vụ đa dạng, chơi mượt trên máy tính bảng",
+      "summary_en": "Praises varied quests, runs smoothly on tablet.",
+      "sentiment": "Positive",
+      "intent": "praise",
+      "rating": 5,
+      "keywords": [
+        "nhiệm vụ",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "chơi trên tablet",
+        "note_vn": "Chơi tablet mượt nhưng thỉnh thoảng giật",
+        "note_en": "Smooth on tablet but occasionally stutters",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-02-07",
+      "id": "android-2e20a0b9ae50c4c5",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "ธ***",
+      "text_th": "จะโหลดได้ไหมอ่ะค่ะโหลดช้า",
+      "text_vn": "Tải được không vậy ạ, tải chậm quá",
+      "text_en": "Can this even download? It's so slow",
+      "summary_vn": "Phàn nàn tải game quá chậm",
+      "summary_en": "Complains the game downloads too slowly.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 1,
+      "keywords": [
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "tải game",
+        "note_vn": "Tải game chậm, hỏi có tải được không",
+        "note_en": "Download is slow, asks if it will finish",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-02-05",
+      "id": "android-2024c007c038b0ba",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "T***",
+      "text_th": "เกมหรอยอย่างแรงครับ เล่นสบายๆเรื่อยๆไม่คิดมากครับ แล็คด้วย แต่สนุกดีให้อภัย🤣",
+      "text_vn": "Game ngon lành cành đào luôn ạ, chơi thong thả nhẹ nhàng không phải nghĩ nhiều. Có lag nữa, nhưng vui nên bỏ qua 🤣",
+      "text_en": "The game is totally great, chill and relaxing, no need to think much. There's some lag, but it's fun so I let it slide 🤣",
+      "summary_vn": "Khen game thư giãn, có lag nhưng vẫn vui",
+      "summary_en": "Praises the relaxing game; some lag but still fun.",
+      "sentiment": "Mixed",
+      "intent": "praise",
+      "rating": 5,
+      "keywords": [
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game vui nhưng có lag",
+        "note_en": "Game is fun but laggy",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-01-23",
+      "id": "ios-6abc4c4fc45db467",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1402384531",
+      "author_masked": "B***",
+      "text_th": "เล่นๆอยู่ดีๆเข้าเกมส์ไม่ได้พร้อมกัน3เครื่องบอกเครื่ งค่ายไม่สเถียร. ติดต่อที่ใคร",
+      "text_vn": "Đang chơi bình thường tự nhiên không vào game được, cả 3 máy cùng lúc, báo mạng nhà mạng không ổn định. Liên hệ ai đây?",
+      "text_en": "I was playing normally and suddenly couldn't get into the game, on all 3 devices at once, it says the network is unstable. Who do I contact?",
+      "summary_vn": "Ba thiết bị không vào được game, báo mạng không ổn định",
+      "summary_en": "Three devices can't enter the game, 'unstable network' error.",
+      "sentiment": "Negative",
+      "intent": "account",
+      "rating": 1,
+      "keywords": [
+        "đăng nhập",
+        "chăm sóc khách hàng"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "3 máy cùng không vào được, báo mạng nhà mạng không ổn định",
+        "note_en": "Three devices can't enter game; carrier network unstable message",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-01-12",
+      "id": "android-bb869322115cee73",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "A***",
+      "text_th": "ของในเกมแพงยุนะ หาเงินยากไปหน่อยนะ แอบบังคับยากตอนเล่นกระโดดไรไม่รุ้ สังคมไม่ค่อยหนุกเท่าเมื่อก่อน โหลดช้าเกินบางที",
+      "text_vn": "Đồ trong game đắt quá, kiếm tiền hơi khó. Điều khiển hơi khó lúc nhảy nhót gì đó. Cộng đồng không còn vui như trước. Đôi khi load chậm quá",
+      "text_en": "Items are too expensive, money is kind of hard to earn. Controls are a bit hard when jumping and stuff. The community isn't as fun as it used to be. Sometimes loading is really slow",
+      "summary_vn": "Chê đồ đắt, khó kiếm tiền, điều khiển khó, tải chậm",
+      "summary_en": "Complains about pricey items, hard-to-earn money, tricky controls and slow loading.",
+      "sentiment": "Mixed",
+      "intent": "complaint",
+      "rating": 4,
+      "keywords": [
+        "giá vật phẩm",
+        "kiếm tiền trong game",
+        "tải game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Đôi khi load game quá chậm",
+        "note_en": "Game sometimes loads too slowly",
+        "label_method": "ai_review"
+      }
+    },
+    {
+      "date": "2026-01-08",
+      "id": "android-9619bddd74945b5a",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.haegin.playtogether&hl=th",
+      "author_masked": "m***",
+      "text_th": "บัคโคตรเยอะ อัพแล้วก็บัคเหมือนเดิม เกมเอาแต่พวกเติมเยอะๆเติมบ่อยๆ พวกเติมจะดวงดีมากสังเกตมาหลายคนล่ะ โฆษณานานมากกก แถมเกมหลุดไปหน้าเซิฟโคตรบ่อย ยักตัวนึงกว่าจะออกพอออกก็เบ็ดขาด แล้วเจอพวกคนต่างปท.ชอบโปร ชอบปั่นน่ารำคาญทำให้ไม่อยากเล่น ออกไปเข้าแอพอื่นแปปเดียวหลุด น่าเบื่อ",
+      "text_vn": "Lỗi nhiều kinh khủng, update xong vẫn lỗi y như cũ. Game chỉ ưu ái mấy người nạp nhiều nạp thường xuyên, mấy người nạp toàn hên lắm, để ý nhiều người rồi. Quảng cáo lâu quááá. Lại còn văng game về màn hình chọn server thường xuyên kinh khủng. Con cá khổng lồ mãi mới ra, ra rồi thì đứt cần. Rồi gặp mấy người nước ngoài hay xài hack, hay phá, phiền phức làm không muốn chơi. Chuyển qua app khác một chút là văng. Chán",
+      "text_en": "Tons of bugs, after the update it's still just as buggy. The game only favors people who top up a lot and often, the big spenders are always lucky, I've noticed it with lots of people. Ads are sooo long. It also kicks me back to the server select screen way too often. The giant fish takes forever to show up and when it does the line snaps. Then there are foreign players who hack and troll, so annoying it makes me not want to play. Switch to another app for a second and it crashes. Boring",
+      "summary_vn": "Chê nhiều lỗi, ưu ái người nạp, quảng cáo dài, hay rớt mạng",
+      "summary_en": "Complains about bugs, favoring spenders, long ads and frequent disconnects.",
+      "sentiment": "Negative",
+      "intent": "complaint",
+      "rating": 1,
+      "keywords": [
+        "quảng cáo",
+        "nạp tiền",
+        "văng game"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "chuyển app khác",
+        "note_vn": "Hay bị văng về màn hình chọn server, rời app chút là văng",
+        "note_en": "Often kicked back to server select; leaving app briefly drops connection",
+        "label_method": "ai_review"
+      }
+    }
+  ]
+}

@@ -587,7 +587,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T23:45:17.669Z"
+      "collected_at": "2026-11-16T23:45:17.669Z",
+      "network_issue": {
+        "network": "mobile",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "mua trong sự kiện",
+        "note_vn": "Bấm mua không lên, nghĩ phải đăng ký gói mạng",
+        "note_en": "Purchase didn't register, thinks they need a data plan",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -3905,8 +3914,8 @@
       "granularity": "day",
       "incremental_avg_rating": 3.1064,
       "total_avg_rating": 4.5423,
-      "incremental_rating_count": -0.5069000000000004,
-      "total_rating_count": 385.78380000000004,
+      "incremental_rating_count": -0.6749000000000005,
+      "total_rating_count": 513.5594,
       "source": "Sensor Tower"
     },
     {

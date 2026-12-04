@@ -185,7 +185,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-10-29T03:50:00.000Z"
+      "collected_at": "2026-10-29T03:50:00.000Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Dạo này bị văng/rớt kết nối rất thường xuyên",
+        "note_en": "Getting disconnected very frequently lately",
+        "label_method": "ai_review"
+      }
     },
     {
       "date_basis": "published_at",

@@ -4268,7 +4268,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T14:00:00+07:00"
+      "collected_at": "2026-11-16T14:00:00+07:00",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Treo xoay vòng, không vào được game",
+        "note_en": "Stuck spinning, cannot enter the game",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "line-ea7a8d6b3ef2f07e",
@@ -4340,7 +4349,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T14:00:00+07:00"
+      "collected_at": "2026-11-16T14:00:00+07:00",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Cũng bị treo, ban đầu tưởng do mạng yếu",
+        "note_en": "Also stuck, initially thought own internet was weak",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "line-f25c4155a7d647ce",
@@ -4705,7 +4723,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T14:00:00+07:00"
+      "collected_at": "2026-11-16T14:00:00+07:00",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game lại bị treo/đứng hình nữa",
+        "note_en": "Game froze again",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "line-f820c65db56948ec",
@@ -4996,7 +5023,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-11-16T14:00:00+07:00"
+      "collected_at": "2026-11-16T14:00:00+07:00",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Vẫn còn bị treo, chưa vào được",
+        "note_en": "Still stuck, not in yet",
+        "label_method": "ai_review"
+      }
     },
     {
       "id": "line-801c52d91d486cdb",
@@ -5807,8 +5843,8 @@
       "granularity": "day",
       "incremental_avg_rating": 2.478,
       "total_avg_rating": 4.5703,
-      "incremental_rating_count": 1.1360000000000001,
-      "total_rating_count": 386.09209999999996,
+      "incremental_rating_count": 1.5120000000000022,
+      "total_rating_count": 513.9695,
       "source": "Sensor Tower"
     },
     {

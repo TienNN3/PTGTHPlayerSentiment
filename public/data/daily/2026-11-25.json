@@ -810,6 +810,148 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-02T12:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-3fe284b95e55c53d",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ก***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "ทำไมถึงทำความสะอาดหมูบ้านก่อนกำหนด",
+      "text_vn": "Sao lại dọn dẹp làng sớm hơn dự kiến vậy?",
+      "translation_method": "ai_contextual",
+      "sentiment": "Neutral",
+      "confidence": 0.75,
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "theme": "Hoạt động và tính năng trong game",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 1,
+      "intent": "question",
+      "keywords": [
+        "sự kiện"
+      ],
+      "summary_vn": "Hỏi vì sao dọn dẹp làng sớm hơn lịch.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Neutral",
+      "store_tags": [
+        "Game Progression"
+      ],
+      "app_version": "2.34.0",
+      "text_en": "Why did the village cleanup happen earlier than scheduled?",
+      "summary_en": "Asks why the village cleanup came earlier than scheduled."
+    },
+    {
+      "id": "gplay-vng-8852093f3f1038c9",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "T***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "แี",
+      "text_vn": "Tốt (gõ lỗi) (?)",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Bình luận ngắn, có thể là khen tốt.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Neutral",
+      "store_tags": [],
+      "app_version": "2.33.2",
+      "text_en": "Good (typo) (?)",
+      "summary_en": "Short comment, likely saying good."
+    },
+    {
+      "id": "gplay-vng-fed1848646a30f7d",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ณ***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมากๆๆๆ❤❤เลิฟ",
+      "text_vn": "Vui lắm lắm ❤❤ yêu ghê.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen game rất vui, rất yêu game.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "So so fun ❤❤ love it.",
+      "summary_en": "Says the game is very fun and loves it."
+    },
+    {
+      "id": "gplay-vng-c6a83e99adc68645",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "N***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "อยากให้ทางค่ายช่วยจัดการตัวเกมให้มีความเสถียรมากกว่านี้ เพราะ เกมค้างค่อนข้างบ่อยแทบเทียบแบบ 70 ℅ ในการเข้าไปเล่นเลยล่ะ",
+      "text_vn": "Mong nhà phát hành chỉnh cho game ổn định hơn, vì game bị treo khá thường xuyên, gần như 70% số lần vào chơi luôn.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Bug / Crash / Lag / Performance",
+      "topic_secondary": [],
+      "theme": "Game bị văng và treo",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "performance",
+      "keywords": [
+        "văng game",
+        "lag"
+      ],
+      "summary_vn": "Game treo khoảng 70% số lần chơi, mong ổn định hơn.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": "2.33.2",
+      "text_en": "I hope the developer can make the game more stable, because it freezes pretty often, about 70% of the times I play.",
+      "summary_en": "Game freezes about 70% of sessions, wants more stability."
     }
   ],
   "report": {
@@ -845,36 +987,62 @@
     ]
   },
   "metrics": {
-    "volume": 22,
+    "volume": 26,
     "noise": 0,
     "by_source": {
       "YouTube": 2,
       "TikTok": 6,
-      "LINE OpenChat": 14
+      "LINE OpenChat": 14,
+      "Google Play": 4
     },
     "by_sentiment": {
-      "Positive": 5,
-      "Neutral": 15,
-      "Negative": 2,
+      "Positive": 7,
+      "Neutral": 16,
+      "Negative": 3,
       "Mixed": 0
     },
     "by_topic": {
-      "Other": 6,
+      "Other": 8,
       "Event & Update content": 3,
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 13
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 14,
+      "Bug / Crash / Lag / Performance": 1
     },
     "by_segment": {
-      "unknown": 22
+      "unknown": 26
     },
-    "nss": 13.6,
+    "nss": 15.4,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 3.5,
       "ios_avg": null,
-      "star_1": 0,
-      "star_5": 0
+      "star_1": 1,
+      "star_5": 2
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 3.3111,
+      "total_avg_rating": 4.4916,
+      "incremental_rating_count": 0.11829999999999963,
+      "total_rating_count": 514.8506,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4.4,
+      "total_avg_rating": 4.1246,
+      "incremental_rating_count": 5,
+      "total_rating_count": 570,
+      "source": "Sensor Tower"
+    }
+  ]
 }

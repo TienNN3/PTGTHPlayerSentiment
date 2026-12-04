@@ -438,7 +438,16 @@
       "text_vn_machine": "Phản hồi tích cực về trải nghiệm chung và quảng cáo. Đây là tóm tắt phân loại; cần đối chiếu nguyên văn tiếng Thái.",
       "translation_method": "ai_contextual",
       "text_en": "This game is really good, it's a daily life type game with lots of different quests and its own gameplay too. I find it runs smoothly on a tablet, with a bit of lag now and then. Great for killing time",
-      "summary_en": "Praises varied quests, runs smoothly on tablet."
+      "summary_en": "Praises varied quests, runs smoothly on tablet.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "chơi trên tablet",
+        "note_vn": "Chơi tablet mượt nhưng thỉnh thoảng giật",
+        "note_en": "Smooth on tablet but occasionally stutters",
+        "label_method": "ai_review"
+      }
     }
   ]
 }

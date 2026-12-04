@@ -560,7 +560,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-10-15T23:39:16.303Z"
+      "collected_at": "2026-10-15T23:39:16.303Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Game quay vòng tải rồi đơ, hỏi do server hay máy",
+        "note_en": "Game stuck on loading spinner, asks if server or phone",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",

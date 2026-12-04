@@ -446,7 +446,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-10-16T23:25:29.982Z"
+      "collected_at": "2026-10-16T23:25:29.982Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Có internet nhưng không vào được game, hiện lỗi",
+        "note_en": "Has internet but can't enter game, error shown",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",
@@ -891,7 +900,16 @@
       "needs_review": true,
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
-      "collected_at": "2026-10-16T23:25:29.982Z"
+      "collected_at": "2026-10-16T23:25:29.982Z",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "vào nông trại",
+        "note_vn": "iPhone 17 vẫn giật khi vào nông trại, vào lại mới hết",
+        "note_en": "iPhone 17 still lags entering farm until restarting game",
+        "label_method": "ai_review"
+      }
     },
     {
       "source": "Facebook Group",

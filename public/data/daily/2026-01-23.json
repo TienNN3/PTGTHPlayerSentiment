@@ -131,7 +131,16 @@
       "text_vn_machine": "Ba thiết bị cùng lúc không thể vào game và hệ thống báo mạng không ổn định. Người chơi không biết liên hệ ai.",
       "translation_method": "ai_contextual",
       "text_en": "I was playing normally and suddenly couldn't get into the game, on all 3 devices at once, it says the network is unstable. Who do I contact?",
-      "summary_en": "Three devices can't enter the game, 'unstable network' error."
+      "summary_en": "Three devices can't enter the game, 'unstable network' error.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "3 máy cùng không vào được, báo mạng nhà mạng không ổn định",
+        "note_en": "Three devices can't enter game; carrier network unstable message",
+        "label_method": "ai_review"
+      }
     }
   ]
 }

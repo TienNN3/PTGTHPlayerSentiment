@@ -1,0 +1,140 @@
+{
+  "target_date": "2026-12-06",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-06T23:35:03.551Z",
+  "status": "partial",
+  "added_feedback": 47,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 06/12/2026: thêm 47 phản hồi, tất cả từ Facebook — playtogetherth 36, group chợ 815754622673816 4, group chính thức 3, group 473704433937505 3, fanpage 1. Nổi bật: cuộc thi câu cá khổng lồ (bảng xếp hạng ~11–12 triệu điểm, toàn người chơi sừng sỏ); review Cần Câu Tình Yêu Kỳ Diệu (275 baht) bị chê hay đứt dây, không đáng mua; máy đẩy xu hay rơi ra mép phải; người chơi mới hỏi cách kiếm tiền; than hack ở resort, quay ra alpaca trùng, không lấy được mã khi chuyển tài khoản. YouTube: không có video/bình luận mới. TikTok bị CAPTCHA nên chỉ quét được 1 creator. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 36,
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 06/12: quét New posts + Recent activity (34 bài), mở 34 permalink, giờ đăng lấy từ creation_time/created_time trong trang: thêm 36 (8 bài, 28 bình luận). Bỏ bài của admin, ảnh phụ trùng bài, phản ứng ngắn. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 4,
+      "detail": "Group chợ mua bán; lượt 06/12: mở 8 bài mới nhất, thêm 4 (4 bài, 0 bình luận) — rao bán trái cây/nhân sâm/thẻ, tìm thẻ. Bỏ bình luận trống."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Group chính thức; lượt 06/12: New posts không có bài mới ngày 06/12; Recent activity mở 10 bài, thêm 3 (0 bài, 3 bình luận) dưới bài báo hack ở resort và bài nông trại gấu."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 06/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 07/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; 07/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Lượt 06/12: mở 3 bài mới nhất, thêm 3 (3 bài, 0 bình luận) — tin rao bán đăng chéo từ group chợ."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 07/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 06/12: bài mới nhất 29/11, không có bài/bình luận ngày 06/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group trao đổi thẻ; lượt 06/12: bài mới nhất 05/12 03:02, mở 3 bài mới nhất, không có bài/bình luận ngày 06/12."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 06/12: mở 7 bài gần nhất (JSON trong trang), thêm 1 bình luận người dùng (dưới bài giới thiệu creator). Bỏ 2 bình luận của tài khoản Việt Nam (\"???\", \"Partner new\"); bài gói Sóc tuyết 06/12 chưa có bình luận."
+    },
+    {
+      "key": "YouTube",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "RSS 28 kênh + kênh chính thức (07/12): không có video Play Together tiếng Thái ngày 06/12 (video 06/12 của creator là Roblox/PUBG/Free Fire/Petit Planet/Heartopia). Bình luận 6 video gần nhất của kênh chính thức: chỉ có bình luận đã nhập ở lượt 03–04/12. Tìm kiếm \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\" (tuần): chỉ kênh chính thức, kênh Việt Nam hoặc video game khác."
+    },
+    {
+      "key": "TikTok",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Ngày 06/12: TikTok hiện CAPTCHA (kéo thanh trượt ghép hình) ngay từ creator thứ 2 và vẫn còn khi thử lại 3 lần (~20 phút) → không giải, dừng quét. Chỉ quét được @lemondoggopt (video PT mới nhất 18/11). 76 creator còn lại + kênh chính thức chưa quét ngày 06/12."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together th\", \"แลกเปลี่ยน play together\" — chỉ ra group Việt Nam/Global hoặc group đã theo dõi (493177613552238)",
+      "youtube (lọc tuần): \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\" — kênh chính thức, kênh Việt Nam đã loại (Sound Gaming Thai), video Petit Planet/Don't Starve Together; kiểm tra MheeGamer (không phải Play Together)",
+      "tiktok: không chạy được (CAPTCHA trên mọi trang hồ sơ) → bỏ qua tìm kiếm TikTok và look-alike TikTok lượt này"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [
+      {
+        "type": "youtube",
+        "id": "UClRxt-U7Gdi0QM8CQ8s0wmA",
+        "name": "MheeGamer",
+        "reason": "Video tổng hợp game PC (Stardew Valley, Don't Starve Together), không phải Play Together"
+      }
+    ],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/",
+      "TikTok trong trình duyệt tích hợp đang hiện CAPTCHA: mở https://www.tiktok.com trong trình duyệt tích hợp và tự giải để lượt sau quét được"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 46,
+      "Facebook Fanpage": 1
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 36,
+      "Facebook Group · 815754622673816": 4,
+      "Facebook Group · 1772363333745643": 3,
+      "Facebook Group · 473704433937505": 3,
+      "Facebook Fanpage · @playtogetherthailandofficial": 1
+    },
+    "by_kind": {
+      "post": 15,
+      "comment": 32
+    },
+    "by_sentiment": {
+      "Neutral": 34,
+      "Positive": 4,
+      "Mixed": 2,
+      "Negative": 7
+    }
+  }
+}

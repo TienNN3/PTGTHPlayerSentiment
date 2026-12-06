@@ -1,6 +1,6 @@
 {
   "note": "Danh sách kênh/creator và từ khoá tìm kiếm cho lượt thu thập hằng ngày. Lượt chạy được phép bổ sung bằng scripts/add-source.mjs; không xoá mục cũ (đổi status thay vì xoá). Group/fanpage Facebook nằm trong public/data/sources.json.",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06T23:34:34.209Z",
   "discovery_queries": {
     "facebook_groups": [
       "Play Together Thailand",
@@ -333,7 +333,7 @@
       "status": "active",
       "added": "2026-10-14",
       "source": "seed",
-      "last_checked": "2026-12-05",
+      "last_checked": "2026-12-06",
       "last_pt_video": "2026-11-18"
     },
     {
@@ -2181,6 +2181,12 @@
       "id": "UCE9eIhrmowNJ66cdyenJNrQ",
       "reason": "Sound Gaming Thai: kênh Việt Nam (tiêu đề livestream tiếng Việt 'Play together chill nào', 29/11), không phải creator Thái; kiểm tra 06/12",
       "checked": "2026-12-06"
+    },
+    {
+      "type": "youtube",
+      "id": "UClRxt-U7Gdi0QM8CQ8s0wmA",
+      "reason": "MheeGamer: video tổng hợp game PC (Stardew Valley, Don't Starve Together), không phải Play Together; kiểm tra 07/12",
+      "checked": "2026-12-07"
     }
   ],
   "youtube_pending_handles": [

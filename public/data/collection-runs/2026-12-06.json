@@ -82,9 +82,9 @@
     },
     {
       "key": "TikTok",
-      "status": "blocked",
+      "status": "no_new",
       "added_feedback": 0,
-      "detail": "Ngày 06/12: TikTok hiện CAPTCHA (kéo thanh trượt ghép hình) ngay từ creator thứ 2 và vẫn còn khi thử lại 3 lần (~20 phút) → không giải, dừng quét. Chỉ quét được @lemondoggopt (video PT mới nhất 18/11). 76 creator còn lại + kênh chính thức chưa quét ngày 06/12."
+      "detail": "Ngày 06/12: TikTok hiện CAPTCHA (kéo thanh trượt ghép hình) ngay từ creator thứ 2 và vẫn còn khi thử lại 3 lần (~20 phút) → không giải, dừng quét. Chỉ quét được @lemondoggopt (video PT mới nhất 18/11). 76 creator còn lại + kênh chính thức chưa quét ngày 06/12. · Kiểm tra bù 08/12 (lượt 07/12): quét lại 78 hồ sơ, không có video Play Together tiếng Thái ngày 06/12; bình luận 06/12 dưới video kênh chính thức toàn tiếng Việt/Hàn → không thêm mục nào."
     }
   ],
   "discovery": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:35:03.551Z",
+  "updated_at": "2026-12-07T23:36:16.789Z",
   "note": "Danh sách nguồn được theo dõi. Tên lấy từ tiêu đề trang Facebook; trạng thái mô tả phạm vi thu thập, không phải số phản hồi.",
   "statuses": {
     "full": "Đủ 30 ngày",
@@ -19,13 +19,13 @@
       "name": "Play Together VNG : THAILAND Community",
       "type": "group",
       "status": "full",
-      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 06/12: quét New posts + Recent activity (34 bài), mở 34 permalink, giờ đăng lấy từ creation_time/created_time trong trang: thêm 36 (8 bài, 28 bình luận). Bỏ bài của admin, ảnh phụ trùng bài, phản ứng ngắn. Bình luận chỉ gồm phần trang tải sẵn.",
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 07/12: quét New posts + Recent activity (31 bài), mở 31 permalink, giờ đăng lấy từ creation_time/created_time trong trang: thêm 35 (12 bài, 23 bình luận). Bỏ bài \"Update Preview\" của tài khoản đăng thông báo, bài/bình luận của admin, phản ứng ngắn/cảm ơn. Bình luận chỉ gồm phần trang tải sẵn.",
       "url": "https://www.facebook.com/groups/playtogetherth/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "collected",
-        "added_feedback": 36
+        "added_feedback": 35
       }
     },
     {
@@ -33,11 +33,11 @@
       "name": "Play Together : THAILAND ตลาดนัดซื้อขาย (chợ mua bán)",
       "type": "group",
       "status": "full",
-      "detail": "Group chợ mua bán; lượt 06/12: mở 8 bài mới nhất, thêm 4 (4 bài, 0 bình luận) — rao bán trái cây/nhân sâm/thẻ, tìm thẻ. Bỏ bình luận trống.",
+      "detail": "Group chợ mua bán; lượt 07/12: mở 7 bài mới nhất, thêm 4 (3 bài, 1 bình luận) — rao bán/tìm thẻ, trái cây, nhân sâm.",
       "url": "https://www.facebook.com/groups/815754622673816/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "collected",
         "added_feedback": 4
       }
@@ -47,13 +47,13 @@
       "name": "Play Together VNG Thailand Official (group)",
       "type": "group",
       "status": "full",
-      "detail": "Group chính thức; lượt 06/12: New posts không có bài mới ngày 06/12; Recent activity mở 10 bài, thêm 3 (0 bài, 3 bình luận) dưới bài báo hack ở resort và bài nông trại gấu.",
+      "detail": "Group chính thức; lượt 07/12: New posts + Recent activity mở 8 bài, thêm 2 (0 bài, 2 bình luận) dưới bài bảng xếp hạng cuộc thi người tuyết. Bỏ bài \"Update Preview\" (thông báo) và bài của admin.",
       "url": "https://www.facebook.com/groups/1772363333745643/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "collected",
-        "added_feedback": 3
+        "added_feedback": 2
       }
     },
     {
@@ -61,11 +61,11 @@
       "name": "GOI : Let's Play Together 🇹🇭 (tìm phòng, tìm bạn chơi)",
       "type": "group",
       "status": "inactive",
-      "detail": "Không mở lại 06/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive.",
+      "detail": "Không mở lại 07/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive.",
       "url": "https://www.facebook.com/groups/562362538882428/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "checked",
         "added_feedback": 0
       }
@@ -75,11 +75,11 @@
       "name": "Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (thảo luận, mua bán)",
       "type": "group",
       "status": "not_collected",
-      "detail": "Group riêng tư 16.8K thành viên; 07/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia.",
+      "detail": "Group riêng tư 16.8K thành viên; 08/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia.",
       "url": "https://www.facebook.com/groups/3252260471541104/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -89,11 +89,11 @@
       "name": "PLAY TOGETHER THAILAND : แลกเปลี่ยน ซื้อขาย (trao đổi, mua bán)",
       "type": "group",
       "status": "pending",
-      "detail": "Group riêng tư 7.4K thành viên; 07/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\").",
+      "detail": "Group riêng tư 7.4K thành viên; 08/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\").",
       "url": "https://www.facebook.com/groups/356675609124267/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -103,13 +103,13 @@
       "name": "ซื้อ-ขาย Play Together TH (mua bán)",
       "type": "group",
       "status": "partial",
-      "detail": "Lượt 06/12: mở 3 bài mới nhất, thêm 3 (3 bài, 0 bình luận) — tin rao bán đăng chéo từ group chợ.",
+      "detail": "Lượt 07/12: mở 4 bài mới nhất, thêm 1 (1 bài, 0 bình luận) — tin rao bán đăng chéo từ group chợ.",
       "url": "https://www.facebook.com/groups/473704433937505/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "collected",
-        "added_feedback": 3
+        "added_feedback": 1
       }
     },
     {
@@ -117,11 +117,11 @@
       "name": "Play Together แลกเปลี่ยนข้อมูล - ซื้อขายต่างๆ (trao đổi, mua bán)",
       "type": "group",
       "status": "pending",
-      "detail": "Group riêng tư 3.8K thành viên; 07/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\").",
+      "detail": "Group riêng tư 3.8K thành viên; 08/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\").",
       "url": "https://www.facebook.com/groups/847315523442353/",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "blocked",
         "added_feedback": 0
       }
@@ -131,12 +131,12 @@
       "name": "PLAYTOGETHER THAILAND [พูดคุย-ซื้อ-ขาย] (thảo luận, mua bán)",
       "type": "group",
       "status": "partial",
-      "detail": "Lượt 06/12: bài mới nhất 29/11, không có bài/bình luận ngày 06/12.",
+      "detail": "Lượt 07/12: bài mới nhất 29/11, không có bài/bình luận ngày 07/12.",
       "url": "https://www.facebook.com/groups/253674809721451/",
       "discovered_at": "2026-10-30",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "no_new",
         "added_feedback": 0
       }
@@ -146,12 +146,12 @@
       "name": "แลกเปลี่ยนการ์ด/ผัก Play Together Thailand (trao đổi thẻ/rau)",
       "type": "group",
       "status": "partial",
-      "detail": "Group trao đổi thẻ; lượt 06/12: bài mới nhất 05/12 03:02, mở 3 bài mới nhất, không có bài/bình luận ngày 06/12.",
+      "detail": "Group trao đổi thẻ; lượt 07/12: bài mới nhất 06/12 17:25, không có bài/bình luận ngày 07/12.",
       "url": "https://www.facebook.com/groups/493177613552238/",
       "discovered_at": "2026-11-03",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
         "status": "no_new",
         "added_feedback": 0
       }
@@ -161,13 +161,13 @@
       "name": "Fanpage Play Together Thailand Official",
       "type": "fanpage",
       "status": "partial",
-      "detail": "Lượt 06/12: mở 7 bài gần nhất (JSON trong trang), thêm 1 bình luận người dùng (dưới bài giới thiệu creator). Bỏ 2 bình luận của tài khoản Việt Nam (\"???\", \"Partner new\"); bài gói Sóc tuyết 06/12 chưa có bình luận.",
+      "detail": "Lượt 07/12: mở 16 bài gần nhất (JSON trong trang): không có bình luận người dùng ngày 07/12 (các bài tháng 12 chưa có bình luận).",
       "url": "https://www.facebook.com/playtogetherthailandofficial",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
-        "status": "collected",
-        "added_feedback": 1
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
+        "status": "no_new",
+        "added_feedback": 0
       }
     },
     {
@@ -190,13 +190,13 @@
       "name": "YouTube (video và bình luận tiếng Thái)",
       "type": "youtube",
       "status": "youtube",
-      "detail": "RSS 28 kênh + kênh chính thức (07/12): không có video Play Together tiếng Thái ngày 06/12 (video 06/12 của creator là Roblox/PUBG/Free Fire/Petit Planet/Heartopia). Bình luận 6 video gần nhất của kênh chính thức: chỉ có bình luận đã nhập ở lượt 03–04/12. Tìm kiếm \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\" (tuần): chỉ kênh chính thức, kênh Việt Nam hoặc video game khác.",
+      "detail": "RSS 28 kênh + kênh chính thức (08/12): thêm 1 video Play Together tiếng Thái ngày 07/12 (Rubycia, thi khoe người tuyết; chưa có bình luận). Video 07/12 khác của creator là PUBG/Roblox/Petit Planet. Bình luận 8 video gần nhất kênh chính thức: không có bình luận ngày 07/12. Tìm kiếm tuần \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"playtogether vng\", \"#playtogetherth\": chỉ kênh chính thức, kênh Việt Nam/Global hoặc game khác.",
       "url": "https://www.youtube.com/results?search_query=play+together+%E0%B9%84%E0%B8%97%E0%B8%A2",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
-        "status": "no_new",
-        "added_feedback": 0
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
+        "status": "collected",
+        "added_feedback": 1
       },
       "official_channel_url": "https://www.youtube.com/@playtogetherth"
     },
@@ -205,13 +205,13 @@
       "name": "TikTok (video và bình luận tiếng Thái)",
       "type": "tiktok",
       "status": "tiktok",
-      "detail": "Ngày 06/12: TikTok hiện CAPTCHA (kéo thanh trượt ghép hình) ngay từ creator thứ 2 và vẫn còn khi thử lại 3 lần (~20 phút) → không giải, dừng quét. Chỉ quét được @lemondoggopt (video PT mới nhất 18/11). 76 creator còn lại + kênh chính thức chưa quét ngày 06/12.",
+      "detail": "Quét 78 hồ sơ (77 creator xoay vòng + kênh chính thức) ngày 08/12, không gặp CAPTCHA sau lần thử lại: thêm 2 video Play Together tiếng Thái ngày 07/12 của @rukkung2000 (chỉ có bình luận của chủ kênh). Bình luận ngày 07/12 dưới video kênh chính thức đều là tiếng Việt → bỏ. @malenkapoil báo \"không tìm thấy tài khoản\". Kiểm tra bù 06/12: không có video PT tiếng Thái ngày 06/12, bình luận kênh chính thức 06/12 toàn tiếng Việt/Hàn.",
       "url": "https://www.tiktok.com/@playtogetherth.official",
       "last_check": {
-        "target_date": "2026-12-06",
-        "checked_at": "2026-12-06T23:35:03.551Z",
-        "status": "blocked",
-        "added_feedback": 0
+        "target_date": "2026-12-07",
+        "checked_at": "2026-12-07T23:36:16.789Z",
+        "status": "collected",
+        "added_feedback": 2
       }
     },
     {

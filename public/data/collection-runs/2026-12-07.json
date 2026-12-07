@@ -1,0 +1,143 @@
+{
+  "target_date": "2026-12-07",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-07T23:36:16.789Z",
+  "status": "complete",
+  "added_feedback": 45,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 07/12/2026: thêm 45 phản hồi — Facebook 42 (playtogetherth 35, group chợ 4, group chính thức 2, group 473704433937505 1; fanpage 0), YouTube 1, TikTok 2. Nổi bật: nhiều người bị kẹt khi chuyển/liên kết lại tài khoản VNG (đổi máy, đăng xuất bị đòi liên kết Global lại; cộng đồng mách tạo email mới/email dự phòng); cuộc thi người tuyết và bảng xếp hạng (nản vì điểm top lên 11 triệu, tụt hạng qua đêm, có người lên hạng 1 phút chót); hộp Giáng sinh, ban nhạc chuột Mousse Belly xuất hiện ngẫu nhiên; người chơi mới hỏi cách kiếm tiền. TikTok đã quét lại được sau CAPTCHA hôm trước. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 35,
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 07/12: quét New posts + Recent activity (31 bài), mở 31 permalink, giờ đăng lấy từ creation_time/created_time trong trang: thêm 35 (12 bài, 23 bình luận). Bỏ bài \"Update Preview\" của tài khoản đăng thông báo, bài/bình luận của admin, phản ứng ngắn/cảm ơn. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 4,
+      "detail": "Group chợ mua bán; lượt 07/12: mở 7 bài mới nhất, thêm 4 (3 bài, 1 bình luận) — rao bán/tìm thẻ, trái cây, nhân sâm."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Group chính thức; lượt 07/12: New posts + Recent activity mở 8 bài, thêm 2 (0 bài, 2 bình luận) dưới bài bảng xếp hạng cuộc thi người tuyết. Bỏ bài \"Update Preview\" (thông báo) và bài của admin."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 07/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 08/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.4K thành viên; 08/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 07/12: mở 4 bài mới nhất, thêm 1 (1 bài, 0 bình luận) — tin rao bán đăng chéo từ group chợ."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 08/12 vẫn đang chờ duyệt yêu cầu tham gia (nút \"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 07/12: bài mới nhất 29/11, không có bài/bình luận ngày 07/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group trao đổi thẻ; lượt 07/12: bài mới nhất 06/12 17:25, không có bài/bình luận ngày 07/12."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 07/12: mở 16 bài gần nhất (JSON trong trang): không có bình luận người dùng ngày 07/12 (các bài tháng 12 chưa có bình luận)."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "RSS 28 kênh + kênh chính thức (08/12): thêm 1 video Play Together tiếng Thái ngày 07/12 (Rubycia, thi khoe người tuyết; chưa có bình luận). Video 07/12 khác của creator là PUBG/Roblox/Petit Planet. Bình luận 8 video gần nhất kênh chính thức: không có bình luận ngày 07/12. Tìm kiếm tuần \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"playtogether vng\", \"#playtogetherth\": chỉ kênh chính thức, kênh Việt Nam/Global hoặc game khác."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Quét 78 hồ sơ (77 creator xoay vòng + kênh chính thức) ngày 08/12, không gặp CAPTCHA sau lần thử lại: thêm 2 video Play Together tiếng Thái ngày 07/12 của @rukkung2000 (chỉ có bình luận của chủ kênh). Bình luận ngày 07/12 dưới video kênh chính thức đều là tiếng Việt → bỏ. @malenkapoil báo \"không tìm thấy tài khoản\". Kiểm tra bù 06/12: không có video PT tiếng Thái ngày 06/12, bình luận kênh chính thức 06/12 toàn tiếng Việt/Hàn."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook groups: \"Play Together Thailand\", \"play together ไทย\" — chỉ ra group Việt Nam (Play Together VNG 🇻🇳, Mua Bán Trao Đổi…) và group đã theo dõi (493177613552238)",
+      "youtube (lọc tuần): \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"playtogether vng\", \"#playtogetherth\", \"play together คริสต์มาส\" — kênh chính thức TH/VN/Global, kênh Việt Nam, video Don't Starve Together; không có kênh Thái mới",
+      "tiktok (video): \"play together vng ไทย\", \"เพลย์ทูเก็ตเตอร์\" — kênh chính thức, creator đã theo dõi (cake_328), đã loại (shadow_1l) hoặc Việt Nam; @rose_aylia là tài khoản săn hashtag → loại",
+      "look-alike: \"play together roblox ไทย\" (TikTok) — chỉ creator Việt Nam và 9meehnoi (video PT mới nhất 25/05, >30 ngày)"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [
+      {
+        "type": "tiktok",
+        "id": "rose_aylia",
+        "name": "rose_aylia",
+        "reason": "Tài khoản săn hashtag/chương trình thưởng creator (Crossfire Legends, Marvel Rivals), chỉ 1 video #PTGCREATORTH 23/11"
+      }
+    ],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt 2 group riêng tư đã gửi yêu cầu: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 42,
+      "YouTube": 1,
+      "TikTok": 2
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 35,
+      "Facebook Group · 815754622673816": 4,
+      "Facebook Group · 1772363333745643": 2,
+      "Facebook Group · 473704433937505": 1,
+      "YouTube": 1,
+      "TikTok": 2
+    },
+    "by_kind": {
+      "post": 16,
+      "comment": 26,
+      "video": 3
+    },
+    "by_sentiment": {
+      "Negative": 8,
+      "Neutral": 28,
+      "Positive": 8,
+      "Mixed": 1
+    }
+  }
+}

@@ -4444,6 +4444,117 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-04T14:50:02.446Z"
+    },
+    {
+      "id": "line-e388a407ddb9373a",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:00",
+      "author_masked": "Y***",
+      "link": "line-openchat:play-together-thailand#2026-12-02T14:00",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "📢【ประกาศ】ขยายระยะเวลาย้ายบัญชีจาก Global ไปยัง VNG 🕰️\n🌟 ตามที่ชาวเกาะ Kaia หลายคนได้ขอเวลาเพิ่มเติมในการย้ายบัญชีจากเวอร์ชัน Global ไปยัง VNG ทางทีมงานได้ประสานงานกับฝ่ายที่เกี่ยวข้องเพื่อขยายระยะเวลาย้ายบัญชีให้แล้ว!\n⏰ สามารถย้ายบัญชีไปยังเวอร์ชัน VNG ได้จนถึงสิ้นวันที่ 27 ธันวาคม 2026\n‼️ หลังสิ้นสุดระยะเวลาที่ขยายนี้ Play Together Global จะยุติการเผยแพร่ในประเทศไทยอย่างเป็นทางการ ชาวเกาะ Kaia อย่าลืมย้ายบัญชีให้ทันกำหนดนะ!\n👇 ดูขั้นตอนการย้ายบัญชีอย่างละเอียดได้ที่:\nhttps://playtogether.vnggames.com/th/Landingpage-transfer\n📩 วิธีดาวน์โหลด Play Together เวอร์ชัน Global อีกครั้ง:\nhttps://www.facebook.com/reel/2091091794850854\nใครยังไม่ได้ย้ายอย่าลืมย้ายน้าาา มาร่วมเป็นครอบครัว Play Together VNG ด้วยกันน้า",
+      "text_vn": "[Thông báo] Gia hạn thời gian chuyển tài khoản từ bản Global sang VNG: theo yêu cầu của nhiều cư dân đảo Kaia, đội ngũ đã phối hợp với các bên liên quan để gia hạn. Có thể chuyển tài khoản sang bản VNG đến hết ngày 27/12/2026. Sau thời hạn này Play Together Global sẽ chính thức ngừng phát hành tại Thái Lan, đừng quên chuyển kịp nhé! Xem hướng dẫn chi tiết: https://playtogether.vnggames.com/th/Landingpage-transfer. Cách tải lại bản Global: https://www.facebook.com/reel/2091091794850854. Ai chưa chuyển nhớ chuyển nha, cùng về gia đình Play Together VNG nhé.",
+      "text_en": "[Announcement] The account transfer from Global to VNG is extended: many Kaia islanders asked for more time, so the team arranged an extension. You can move your account to the VNG version until the end of 27 December 2026. After that, Play Together Global will officially stop in Thailand, so don't miss the deadline! Step-by-step guide: https://playtogether.vnggames.com/th/Landingpage-transfer. How to download the Global version again: https://www.facebook.com/reel/2091091794850854. If you haven't moved yet, don't forget, come join the Play Together VNG family.",
+      "summary_vn": "Chia sẻ thông báo gia hạn chuyển tài khoản sang VNG đến 27/12",
+      "summary_en": "Shares notice: account transfer to VNG extended to 27 Dec",
+      "sentiment": "Neutral",
+      "intent": "share",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "sự kiện"
+      ],
+      "theme": "Đăng nhập tài khoản",
+      "topic": "Login / Account / Data",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:00",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-984571b5d51b695f",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:03",
+      "author_masked": "N***",
+      "link": "line-openchat:play-together-thailand#2026-12-02T14:03",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ติดต่อเพื่อนเก่ากลับมาได้คนเดียวเองง\nที่เหลือไม่มีช่องติดต่อเลยย",
+      "text_vn": "Mình chỉ liên lạc lại được với đúng một người bạn cũ thôi, những người còn lại không còn cách nào liên lạc cả.",
+      "text_en": "I could only get back in touch with one old friend, there's no way to contact the rest.",
+      "summary_vn": "Chỉ liên lạc lại được một bạn cũ sau khi chuyển bản",
+      "summary_en": "Could only reconnect with one old friend after the move",
+      "sentiment": "Negative",
+      "intent": "chat",
+      "keywords": [
+        "tìm bạn",
+        "chuyển tài khoản vng"
+      ],
+      "theme": "Đăng nhập tài khoản",
+      "topic": "Login / Account / Data",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:03",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-56b9886c66224c0c",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:22",
+      "author_masked": "M***",
+      "link": "line-openchat:play-together-thailand#2026-12-02T14:22",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "มี 2 ใบค่ะ ไปที่วิวสวยๆกับหน้าหนาวปาตี้ที่บ้าน @168",
+      "text_vn": "Mình có 2 thẻ nhé: \"đi ngắm cảnh đẹp\" và \"tiệc mùa đông ở nhà\" @168",
+      "text_en": "I have 2 cards: the \"scenic view trip\" and the \"winter party at home\" @168",
+      "summary_vn": "Báo có 2 thẻ để đổi cho người đang tìm",
+      "summary_en": "Says they have 2 cards to trade",
+      "sentiment": "Neutral",
+      "intent": "trade",
+      "keywords": [
+        "đổi thẻ",
+        "bộ sưu tập thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:22",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
     }
   ],
   "report": {
@@ -4479,10 +4590,10 @@
     ]
   },
   "metrics": {
-    "volume": 122,
+    "volume": 125,
     "noise": 0,
     "by_source": {
-      "LINE OpenChat": 1,
+      "LINE OpenChat": 4,
       "TikTok": 2,
       "Google Play": 2,
       "App Store": 1,
@@ -4491,22 +4602,22 @@
     },
     "by_sentiment": {
       "Positive": 24,
-      "Neutral": 76,
-      "Negative": 16,
+      "Neutral": 78,
+      "Negative": 17,
       "Mixed": 6
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 74,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 75,
       "Other": 19,
       "Bug / Crash / Lag / Performance": 1,
-      "Login / Account / Data": 13,
+      "Login / Account / Data": 15,
       "Gacha / Shop / Pricing": 6,
       "Event & Update content": 9
     },
     "by_segment": {
-      "unknown": 122
+      "unknown": 125
     },
-    "nss": 6.6,
+    "nss": 5.6,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

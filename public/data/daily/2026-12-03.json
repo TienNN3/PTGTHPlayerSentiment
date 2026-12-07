@@ -3246,6 +3246,247 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-04T14:50:02.446Z"
+    },
+    {
+      "id": "line-50bea662e259750c",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "03:25",
+      "author_masked": "c***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T03:25",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ไข่หนูหาจากไหนได้บ้างคะ",
+      "text_vn": "Trứng chuột tìm ở đâu được vậy ạ?",
+      "text_en": "Where can I get the mouse egg?",
+      "summary_vn": "Hỏi lấy trứng chuột ở đâu",
+      "summary_en": "Asks where to get the mouse egg",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "thú cưng",
+        "sự kiện"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "03:25",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-8d362baea897f98d",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "09:43",
+      "author_masked": "ห***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T09:43",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ตอนนี้ได้จากกิจเล่น150ด่านค่ะ น่าจะตามๆกันมาทีหลัง\nแต่ใดๆคือฟินมากค่ะ",
+      "text_vn": "Hiện giờ lấy được từ sự kiện chơi 150 màn nhé, chắc sau này sẽ có thêm cách khác. Nhưng dù sao cũng phê lắm.",
+      "text_en": "Right now you get it from the 150-stage event, more ways will probably come later. Either way it's so satisfying.",
+      "summary_vn": "Trả lời: trứng chuột lấy từ sự kiện 150 màn",
+      "summary_en": "Answers: mouse egg comes from the 150-stage event",
+      "sentiment": "Positive",
+      "intent": "answer",
+      "keywords": [
+        "thú cưng",
+        "sự kiện"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "topic": "Event & Update content",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "09:43",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-b01b3804d55a8ec6",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:19",
+      "author_masked": "j***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T14:19",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ค้างหน้านี้ตั่งแต่เมื่อวานยังเข้าไม่ได้เลยมีวิธีแก้ไหมครับ",
+      "text_vn": "Mình bị đứng ở màn hình này từ hôm qua đến giờ vẫn không vào được, có cách nào sửa không ạ?",
+      "text_en": "I've been stuck on this screen since yesterday and still can't get in, is there any fix?",
+      "summary_vn": "Kẹt ở màn hình tải từ hôm qua, không vào được game",
+      "summary_en": "Stuck on the loading screen since yesterday, can't get in",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "tải game",
+        "đăng nhập"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:19",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Kẹt màn hình tải từ hôm qua, không vào được game",
+        "note_en": "Stuck on the loading screen since yesterday, can't enter the game",
+        "label_method": "ai_review"
+      },
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-1abfdbd625ad6e2d",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:22",
+      "author_masked": "ห***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T14:22",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "เน็ตดีมั้ยคะ อาจจะเกี่ยวกับเน็ตด้วย ไม่ก็ลองลบแล้วโหลดใหม่ดูค่ะ🙇🏻‍♀️",
+      "text_vn": "Mạng có ổn không ạ? Có thể liên quan đến mạng đó, không thì thử xoá game rồi tải lại xem ạ 🙇🏻‍♀️",
+      "text_en": "Is your internet OK? It might be network-related, otherwise try deleting and reinstalling the game 🙇🏻‍♀️",
+      "summary_vn": "Gợi ý kiểm tra mạng hoặc xoá game tải lại",
+      "summary_en": "Suggests checking the network or reinstalling",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "tải game",
+        "xoá game"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:22",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-e88141abfb4c2ce7",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "14:26",
+      "author_masked": "j***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T14:26",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ทั่งลบ สลับเครื่อง  ก็ยังค้างหน้านี้ ไม่ได้โดนแบนใช่ไหมแบบนี้",
+      "text_vn": "Xoá game rồi, đổi cả máy rồi mà vẫn đứng ở màn hình này. Như vậy không phải bị ban đúng không?",
+      "text_en": "I deleted it and even switched devices but I'm still stuck on this screen. This doesn't mean I'm banned, right?",
+      "summary_vn": "Xoá game, đổi máy vẫn kẹt màn hình; lo bị ban",
+      "summary_en": "Reinstalled and switched devices, still stuck; worried about a ban",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "tải game",
+        "xoá game",
+        "đăng nhập"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "14:26",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game",
+        "note_vn": "Đã xoá game, đổi máy vẫn kẹt màn hình tải",
+        "note_en": "Reinstalled and switched devices, still stuck on the loading screen",
+        "label_method": "ai_review"
+      },
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-86f246e3370d1e0f",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "18:12",
+      "author_masked": "n***",
+      "link": "line-openchat:play-together-thailand#2026-12-03T18:12",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "เป็นที่เน็ตค่ะ",
+      "text_vn": "Là do mạng đó ạ.",
+      "text_en": "It's the network.",
+      "summary_vn": "Cho rằng lỗi kẹt màn hình là do mạng",
+      "summary_en": "Says the stuck screen is caused by the network",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "lag",
+        "tải game"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "18:12",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
     }
   ],
   "report": {
@@ -3281,32 +3522,34 @@
     ]
   },
   "metrics": {
-    "volume": 89,
+    "volume": 95,
     "noise": 0,
     "by_source": {
       "TikTok": 2,
       "YouTube": 1,
       "Facebook Group": 83,
-      "Facebook Fanpage": 3
+      "Facebook Fanpage": 3,
+      "LINE OpenChat": 6
     },
     "by_sentiment": {
-      "Positive": 24,
-      "Neutral": 47,
-      "Negative": 12,
+      "Positive": 25,
+      "Neutral": 50,
+      "Negative": 14,
       "Mixed": 6
     },
     "by_topic": {
       "Other": 17,
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 33,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 34,
       "Login / Account / Data": 22,
-      "Event & Update content": 5,
+      "Event & Update content": 6,
       "Gacha / Shop / Pricing": 8,
-      "Social / Scam / Harassment / Toxic": 4
+      "Social / Scam / Harassment / Toxic": 4,
+      "Bug / Crash / Lag / Performance": 4
     },
     "by_segment": {
-      "unknown": 89
+      "unknown": 95
     },
-    "nss": 13.5,
+    "nss": 11.6,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

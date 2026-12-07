@@ -175,9 +175,15 @@
       "name": "LINE OpenChat Play Together Thailand",
       "type": "line",
       "status": "line",
-      "detail": "Nhóm LINE OpenChat của người chơi Thái (mở 06/11/2026). Không thu thập tự động: người dùng xuất file .txt từ LINE và gửi vài ngày một lần; nhập bằng scripts/parse-line.mjs. Dữ liệu hiện có: 14/11 – 02/12/2026 (02/12 chưa đủ ngày), 529 tin. Bỏ tin hệ thống, sticker, ảnh, lời chào; tên người gửi, tên nhân vật và link trang cá nhân đã che.",
+      "detail": "Nhóm LINE OpenChat của người chơi Thái (mở 06/11/2026). Không thu thập tự động: người dùng xuất file .txt từ LINE và gửi vài ngày một lần; nhập bằng scripts/parse-line.mjs. Dữ liệu hiện có: 14/11 – 04/12/2026 (file xuất 07/12; 05–07/12 nhóm không có tin của người chơi), 540 tin. Bỏ tin hệ thống, sticker, ảnh, lời chào; tên người gửi, tên nhân vật và link trang cá nhân đã che.",
       "url": "",
-      "discovered_at": "2026-11-16"
+      "discovered_at": "2026-11-16",
+      "last_check": {
+        "target_date": "2026-12-04",
+        "checked_at": "2026-12-07T04:58:34.689Z",
+        "status": "collected",
+        "added_feedback": 11
+      }
     },
     {
       "key": "YouTube",

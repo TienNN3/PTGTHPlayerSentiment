@@ -2881,6 +2881,96 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-04T23:37:28.944Z"
+    },
+    {
+      "id": "line-972e3f6632483331",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "22:09",
+      "author_masked": "C***",
+      "link": "line-openchat:play-together-thailand#2026-12-04T22:09",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "วันนี้มีใครเล่นแล้วโดนค้างมั้ยคะ",
+      "text_vn": "Hôm nay có ai chơi mà bị đơ/treo không ạ?",
+      "text_en": "Has anyone been getting freezes while playing today?",
+      "summary_vn": "Hỏi hôm nay có ai bị đơ khi chơi không",
+      "summary_en": "Asks if anyone else is freezing in game today",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lag"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "22:09",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Hỏi hôm nay có ai bị đơ/treo khi chơi không",
+        "note_en": "Asks if others are freezing in game today",
+        "label_method": "ai_review"
+      },
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
+    },
+    {
+      "id": "line-aff64ff4152c818e",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "22:42",
+      "author_masked": "C***",
+      "link": "line-openchat:play-together-thailand#2026-12-04T22:42",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "นี้ใช้ wifi หรือ 4G คะ เราใช้เน็ตโดนค้างหลายครั้งเลย",
+      "text_vn": "Mọi người dùng wifi hay 4G vậy? Mình dùng mạng di động bị đơ nhiều lần lắm.",
+      "text_en": "Are you on wifi or 4G? I'm on mobile data and keep freezing many times.",
+      "summary_vn": "Dùng mạng di động bị đơ nhiều lần, hỏi wifi hay 4G",
+      "summary_en": "Freezes a lot on mobile data, asks wifi or 4G",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "lag"
+      ],
+      "theme": "Game bị văng và treo",
+      "topic": "Bug / Crash / Lag / Performance",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "22:42",
+      "network_issue": {
+        "network": "mobile",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Dùng dữ liệu di động bị đơ nhiều lần, hỏi người khác dùng wifi hay 4G",
+        "note_en": "Keeps freezing on mobile data, asks others whether they use wifi or 4G",
+        "label_method": "ai_review"
+      },
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-07T12:00:00+07:00"
     }
   ],
   "report": {
@@ -2916,18 +3006,19 @@
     ]
   },
   "metrics": {
-    "volume": 80,
+    "volume": 82,
     "noise": 0,
     "by_source": {
       "Facebook Group": 72,
       "Facebook Fanpage": 2,
       "YouTube": 3,
-      "TikTok": 3
+      "TikTok": 3,
+      "LINE OpenChat": 2
     },
     "by_sentiment": {
       "Positive": 15,
       "Neutral": 57,
-      "Negative": 3,
+      "Negative": 5,
       "Mixed": 5
     },
     "by_topic": {
@@ -2935,12 +3026,13 @@
       "Event & Update content": 5,
       "Other": 9,
       "Gacha / Shop / Pricing": 2,
-      "Login / Account / Data": 7
+      "Login / Account / Data": 7,
+      "Bug / Crash / Lag / Performance": 2
     },
     "by_segment": {
-      "unknown": 80
+      "unknown": 82
     },
-    "nss": 15,
+    "nss": 12.2,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

@@ -1,0 +1,143 @@
+{
+  "target_date": "2026-12-10",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-10T23:43:04.494Z",
+  "status": "complete",
+  "added_feedback": 83,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 10/12/2026: thêm 83 phản hồi — Facebook 75 (playtogetherth 64, group chính thức 7, group chợ 1, group 473704433937505 2, group thẻ 1; fanpage 0), YouTube 6, TikTok 2. Nổi bật: bản 2.34.1 (Làng hộp nhạc, phô mai 20 vị trí, cột lên dây cót, máy khoan, chuột Giáng sinh) mở ngày 10/12 — nhiều câu hỏi cách làm nhiệm vụ (chụp ảnh không được tính, cột xuất hiện lúc nào), chọn hệ số bấm, nâng cấp dụng cụ; khen nhạc mới và sự kiện ra đồ dễ. Vấn đề cần chú ý: người chơi quay lại đã xoá app/chơi bản Steam lo không chuyển được tài khoản sang VNG; bản PC qua Steam không mở (gợi ý tắt Smart App Control); 1 bình luận YouTube than người dùng bot khi đào. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 64,
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 11/12 (chạy bù 09/12 + D=10/12): quét New posts + Recent activity (~45 bài từ 08/12 trở đi), mở 41 permalink, giờ đăng lấy từ creation_time/created_time trong trang: ngày 10/12 thêm 64 (20 bài, 44 bình luận). Bỏ bài/bình luận của admin/tài khoản thông báo (Walaipan, Pemika, Natthakorn), câu cảm ơn, link trơn, bình luận tiếng Việt. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group chợ mua bán; lượt 11/12: mở 8 bài mới nhất: ngày 10/12 thêm 1 (1 bài, 0 bình luận) — rao bán trái cây/thẻ/nhân sâm, hỏi shop nạp. Bỏ bình luận quảng cáo shop."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 7,
+      "detail": "Group chính thức; lượt 11/12: New posts + Recent activity, mở 11 bài: ngày 10/12 thêm 7 (1 bài, 6 bình luận). Bỏ bài/trả lời của admin (coupon, thú cưng Giáng sinh, cập nhật 2.34.1) và 1 bài chỉ có văn bản lạ."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 11/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 11/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Lượt 11/12: mở 4 bài mới nhất: ngày 10/12 thêm 2 (2 bài, 0 bình luận) — tin rao bán đăng chéo, tìm vật phẩm."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 11/12: bài mới nhất vẫn 29/11, không có bài/bình luận 09–10/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group trao đổi thẻ; lượt 11/12: bài mới nhất 10/12 (tìm đổi thẻ); ngày 10/12 thêm 1."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 11/12: cuộn 12 bài gần nhất (3 bài ghim cũ + bài gói mới/Giáng sinh), mở 6 permalink: không có bình luận người dùng ngày 09–10/12."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 6,
+      "detail": "RSS 29 kênh + kênh chính thức (11/12): ngày 10/12 có 5 video Play Together tiếng Thái (Teddy Chanelplay 3, Wine Channel 1, Rubycia 1) về bản 2.34.1 Làng hộp nhạc/Giáng sinh; 1 bình luận tiếng Thái (~10/12, ngày gần đúng) dưới video kênh chính thức về ngựa gỗ xoay. Tìm kiếm tuần \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\": không có kênh Thái mới."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Quét 78 hồ sơ ngày 11/12, không gặp CAPTCHA: ngày 10/12 có 2 video Play Together tiếng Thái (@rukkung2000, @teddychanel). Bình luận 10/12 dưới 2 video kênh chính thức và 2 video creator: chỉ có số/tiếng Việt → bỏ. @malenkapoil: \"Không thể tìm thấy tài khoản\" → inactive."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together ไทย\" — chỉ ra group Việt Nam, Global và group đã theo dõi (493177613552238); không có group Thái mới",
+      "youtube (lọc tuần): \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\" — kênh chính thức TH, kênh không chơi Play Together (Don't Starve Together, Roblox, Teletubbies…); không có kênh Thái mới",
+      "tiktok (video): \"play together ไทย\", \"play together หมู่บ้านกล่องดนตรี\" — kênh chính thức TH/VN, creator đã theo dõi (zbing_z), creator Việt Nam (#ptgcreator) và 1 creator tiếng Anh",
+      "look-alike: \"#playtogethervng #freefire\" (TikTok) — toàn creator Việt Nam; không có creator Thái tương tự mới"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [
+      {
+        "type": "tiktok",
+        "id": "malenkapoil",
+        "reason": "Không thể tìm thấy tài khoản (11/12)"
+      }
+    ],
+    "rejected": [],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt yêu cầu tham gia: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 75,
+      "YouTube": 6,
+      "TikTok": 2
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 64,
+      "Facebook Group · 1772363333745643": 7,
+      "Facebook Group · 815754622673816": 1,
+      "Facebook Group · 473704433937505": 2,
+      "Facebook Group · 493177613552238": 1,
+      "YouTube": 6,
+      "TikTok": 2
+    },
+    "by_kind": {
+      "comment": 51,
+      "post": 25,
+      "video": 7
+    },
+    "by_sentiment": {
+      "Neutral": 56,
+      "Mixed": 4,
+      "Positive": 14,
+      "Negative": 9
+    }
+  }
+}

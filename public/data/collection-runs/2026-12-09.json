@@ -1,0 +1,121 @@
+{
+  "target_date": "2026-12-09",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-10T23:43:04.494Z",
+  "status": "complete",
+  "added_feedback": 26,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 09/12/2026 (chạy bù — lượt 10/12 bị lỡ): thêm 26 phản hồi — Facebook 24 (playtogetherth 15, group chính thức 2, group chợ 6, group 473704433937505 1, group thẻ 0; fanpage 0), YouTube 2, TikTok 0. Nổi bật: người chơi than minigame đẩy xu cứ rơi lệch (tốn 150+ xu mới lấy được), hỏi lai thú cưng nền cầu vồng/ba lô gấu, cân nặng tối đa cây thông cho cuộc thi; 1 bài báo nhân vật bị kẹt (thoát vào lại thì hết). Chợ mua bán: rao trái cây/thẻ, hỏi shop nạp tiền. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 15,
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 11/12 (chạy bù 09/12 + D=10/12): quét New posts + Recent activity (~45 bài từ 08/12 trở đi), mở 41 permalink, giờ đăng lấy từ creation_time/created_time trong trang: ngày 09/12 thêm 15 (4 bài, 11 bình luận). Bỏ bài/bình luận của admin/tài khoản thông báo (Walaipan, Pemika, Natthakorn), câu cảm ơn, link trơn, bình luận tiếng Việt. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 6,
+      "detail": "Group chợ mua bán; lượt 11/12: mở 8 bài mới nhất: ngày 09/12 thêm 6 (5 bài, 1 bình luận) — rao bán trái cây/thẻ/nhân sâm, hỏi shop nạp. Bỏ bình luận quảng cáo shop."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Group chính thức; lượt 11/12: New posts + Recent activity, mở 11 bài: ngày 09/12 thêm 2 (1 bài, 1 bình luận). Bỏ bài/trả lời của admin (coupon, thú cưng Giáng sinh, cập nhật 2.34.1) và 1 bài chỉ có văn bản lạ."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 11/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 11/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 11/12: mở 4 bài mới nhất: ngày 09/12 thêm 1 (1 bài, 0 bình luận) — tin rao bán đăng chéo, tìm vật phẩm."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 11/12: bài mới nhất vẫn 29/11, không có bài/bình luận 09–10/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group trao đổi thẻ; lượt 11/12: bài mới nhất 10/12 (tìm đổi thẻ); ngày 09/12 thêm 0."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 11/12: cuộn 12 bài gần nhất (3 bài ghim cũ + bài gói mới/Giáng sinh), mở 6 permalink: không có bình luận người dùng ngày 09–10/12."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "RSS 29 kênh + kênh chính thức (11/12): ngày 09/12 có 2 video Play Together tiếng Thái của Wine Channel (minigame bệ thờ rồng băng, giới thiệu sự kiện sắp tới); bình luận 09/12 dưới video kênh chính thức: không có. Video khác ngày 09/12 của creator là Petit Planet/RoV/Roblox/Lethal Company."
+    },
+    {
+      "key": "TikTok",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Quét 78 hồ sơ (77 creator xoay vòng + kênh chính thức) ngày 11/12, không gặp CAPTCHA: không có video Play Together tiếng Thái của creator ngày 09/12. Bình luận 09/12 dưới 2 video kênh chính thức: chỉ có bình luận tiếng Việt → bỏ."
+    }
+  ],
+  "discovery": {
+    "note": "Tìm nguồn mới thực hiện một lần trong lượt 11/12, ghi ở collection-runs/2026-12-10.json."
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 24,
+      "YouTube": 2
+    },
+    "by_community": {
+      "Facebook Group · 815754622673816": 6,
+      "Facebook Group · 473704433937505": 1,
+      "Facebook Group · playtogetherth": 15,
+      "Facebook Group · 1772363333745643": 2,
+      "YouTube": 2
+    },
+    "by_kind": {
+      "post": 11,
+      "comment": 13,
+      "video": 2
+    },
+    "by_sentiment": {
+      "Neutral": 21,
+      "Mixed": 1,
+      "Positive": 2,
+      "Negative": 2
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-11",
+  "alerts": [],
+  "items": [
+    {
+      "id": "line-90492cabc01c6c39",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "00:04",
+      "author_masked": "N***",
+      "link": "line-openchat:play-together-thailand#2026-12-11T00:04",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ของเราไม่ขึ้นเลยค่ะ เดินไปตรงป้ายกี่ทีก็ไม่ขึ้น",
+      "text_vn": "Của mình không hiện luôn ạ, đi tới chỗ bảng bao nhiêu lần cũng không hiện.",
+      "text_en": "Mine doesn't show at all, no matter how many times I walk to the sign.",
+      "summary_vn": "Bảng nhiệm vụ vẫn không hiện dù thử nhiều lần",
+      "summary_en": "Quest sign still won't show after many tries",
+      "sentiment": "Negative",
+      "intent": "bug",
+      "keywords": [
+        "nhiệm vụ",
+        "sự kiện"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "00:04",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-12-11.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 1,
+    "noise": 0,
+    "by_source": {
+      "LINE OpenChat": 1
+    },
+    "by_sentiment": {
+      "Positive": 0,
+      "Neutral": 0,
+      "Negative": 1,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 1
+    },
+    "by_segment": {
+      "unknown": 1
+    },
+    "nss": -100,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

@@ -1631,6 +1631,43 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-07T23:35:07.737Z"
+    },
+    {
+      "id": "line-1b2cafc5efcc0454",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:06",
+      "author_masked": "บ***",
+      "link": "line-openchat:play-together-thailand#2026-12-07T23:06",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ลองพยายามใส่โค้ดย้ายจากในสตรีมมาในเวอร์ชัน VNG แล้วมันขึ้นแบบนี้ตลอดเลยค่ะ มีใครรู้วิธีแก้ไหมคะ",
+      "text_vn": "Mình thử nhập mã chuyển từ bản Steam sang bản VNG mà lúc nào cũng hiện như thế này, có ai biết cách sửa không ạ?",
+      "text_en": "I tried entering the transfer code from the Steam version into the VNG version but it always shows this. Does anyone know how to fix it?",
+      "summary_vn": "Nhập mã chuyển từ Steam sang VNG luôn báo lỗi",
+      "summary_en": "Steam-to-VNG transfer code keeps showing an error",
+      "sentiment": "Negative",
+      "intent": "account",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "phiên bản pc"
+      ],
+      "theme": "Đăng nhập tài khoản",
+      "topic": "Login / Account / Data",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:06",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
     }
   ],
   "report": {
@@ -1666,30 +1703,31 @@
     ]
   },
   "metrics": {
-    "volume": 45,
+    "volume": 46,
     "noise": 0,
     "by_source": {
       "Facebook Group": 42,
       "YouTube": 1,
-      "TikTok": 2
+      "TikTok": 2,
+      "LINE OpenChat": 1
     },
     "by_sentiment": {
       "Positive": 8,
       "Neutral": 28,
-      "Negative": 8,
+      "Negative": 9,
       "Mixed": 1
     },
     "by_topic": {
-      "Login / Account / Data": 10,
+      "Login / Account / Data": 11,
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 22,
       "Other": 6,
       "Gacha / Shop / Pricing": 2,
       "Event & Update content": 5
     },
     "by_segment": {
-      "unknown": 45
+      "unknown": 46
     },
-    "nss": 0,
+    "nss": -2.2,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

@@ -1155,6 +1155,262 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-08T23:30:53.238Z"
+    },
+    {
+      "id": "line-6ed6e33ec1b9454f",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "07:38",
+      "author_masked": "N***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T07:38",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "กดเริ่มบัญชีใหม่แล้วใช้บัญชีเดิมเชื่อมค่ะ\nเราก็เคยเป็น",
+      "text_vn": "Bấm bắt đầu tài khoản mới rồi dùng tài khoản cũ để liên kết nhé. Mình cũng từng bị vậy.",
+      "text_en": "Tap start a new account, then link it with your old account. It happened to me too.",
+      "summary_vn": "Trả lời: tạo tài khoản mới rồi liên kết tài khoản cũ",
+      "summary_en": "Answers: start a new account, then link the old one",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "đăng nhập"
+      ],
+      "theme": "Đăng nhập tài khoản",
+      "topic": "Login / Account / Data",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "07:38",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-5876bb064ad32faf",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "10:12",
+      "author_masked": "M***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T10:12",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "อันนนี้ถ้าใช้จะได้อะไรมั้ยคะแบบติดกลายพันธ์ประเภทไหนน",
+      "text_vn": "Cái này nếu dùng thì được gì không ạ, kiểu ra loại đột biến nào vậy?",
+      "text_en": "If I use this, does it give anything, like which mutation type?",
+      "summary_vn": "Hỏi vật phẩm này cho loại đột biến nào",
+      "summary_en": "Asks which mutation this item gives",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "trồng trọt"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "10:12",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-98f09a42ec5d532d",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "10:17",
+      "author_masked": "^***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T10:17",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "เปียกชื้นคับ\nใช้ได้นานขึ้น+วงกว้างขึ้นเฉยๆ",
+      "text_vn": "Ẩm ướt nhé. Chỉ dùng được lâu hơn và phạm vi rộng hơn thôi.",
+      "text_en": "It's the wet one. It just lasts longer and covers a wider area.",
+      "summary_vn": "Trả lời: loại ẩm ướt, dùng lâu và rộng hơn",
+      "summary_en": "Answers: wet type, lasts longer with wider range",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "trồng trọt"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "10:17",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-300f84e44a1e8d99",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "20:28",
+      "author_masked": "B***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T20:28",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "มีใครพอจะรู้มั้ยคะ ว่าตานี้เรืองแสงมั้ย",
+      "text_vn": "Có ai biết lượt này có phát sáng không ạ?",
+      "text_en": "Does anyone know if this one glows?",
+      "summary_vn": "Hỏi lượt này có phát sáng không",
+      "summary_en": "Asks whether this one glows",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "câu cá"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "20:28",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-864e95e954155d9a",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:23",
+      "author_masked": "N***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T23:23",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ปกติเมล็ดต้นเบาบับกับเมล็ดต้นถั่วจะเติมตอนไหนบ้างหรอคะ",
+      "text_vn": "Bình thường hạt giống cây baobab với hạt đậu được bổ sung lúc nào vậy ạ?",
+      "text_en": "When do baobab seeds and bean seeds usually get restocked?",
+      "summary_vn": "Hỏi giờ bổ sung hạt baobab và hạt đậu",
+      "summary_en": "Asks when baobab and bean seeds restock",
+      "sentiment": "Neutral",
+      "intent": "question",
+      "keywords": [
+        "trồng trọt",
+        "cửa hàng"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:23",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-b3ebe24c0c074863",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:30",
+      "author_masked": "^***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T23:30",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "สุ่มคับ\nไม่มีเวลาที่แน่นอน",
+      "text_vn": "Ngẫu nhiên nhé, không có giờ cố định.",
+      "text_en": "It's random, there's no fixed time.",
+      "summary_vn": "Trả lời: hạt giống về ngẫu nhiên, không cố định",
+      "summary_en": "Answers: seed restock is random",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "trồng trọt",
+        "cửa hàng"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:30",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "line-f12b40e92fbc42e7",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:36",
+      "author_masked": "N***",
+      "link": "line-openchat:play-together-thailand#2026-12-08T23:36",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "อ๋อออ ว่าอยู่ ทำไมเข้าไปทีไรก็ไม่เคยมีให้กดซื้อเลย 5555",
+      "text_vn": "À ra vậy, đang thắc mắc sao lần nào vào cũng chẳng thấy có để mua 5555",
+      "text_en": "Ah, I see, I was wondering why there's never any to buy whenever I check lol",
+      "summary_vn": "Thắc mắc vì lần nào vào cũng không có hạt để mua",
+      "summary_en": "Wondered why seeds were never in stock",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "trồng trọt",
+        "cửa hàng"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:36",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-11T12:00:00+07:00"
     }
   ],
   "report": {
@@ -1190,27 +1446,28 @@
     ]
   },
   "metrics": {
-    "volume": 32,
+    "volume": 39,
     "noise": 0,
     "by_source": {
-      "Facebook Group": 32
+      "Facebook Group": 32,
+      "LINE OpenChat": 7
     },
     "by_sentiment": {
       "Positive": 5,
-      "Neutral": 21,
+      "Neutral": 28,
       "Negative": 6,
       "Mixed": 0
     },
     "by_topic": {
       "Event & Update content": 9,
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 19,
-      "Login / Account / Data": 1,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 25,
+      "Login / Account / Data": 2,
       "Other": 3
     },
     "by_segment": {
-      "unknown": 32
+      "unknown": 39
     },
-    "nss": -3.1,
+    "nss": -2.6,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

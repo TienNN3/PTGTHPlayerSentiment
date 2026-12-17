@@ -1,0 +1,121 @@
+{
+  "target_date": "2026-12-13",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-17T04:37:15.422Z",
+  "status": "complete",
+  "added_feedback": 39,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 13/12/2026 (chạy bù trong lượt 17/12): thêm 39 phản hồi — group playtogetherth 24, group 1772363333745643 12, YouTube 2, TikTok 1. Nổi bật: hỏi nhiệm vụ bắt côn trùng/tìm đồ thất lạc, than xẻng hỏng và minigame nổ bom liên tiếp; tiếp tục than hacker. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 24,
+      "detail": "Bài đăng và bình luận hiển thị, theo dõi hằng ngày; lượt 17/12 (chạy bù 11–15/12 + D=16/12): quét New posts (64 bài 11–16/12) + Recent activity (thêm 1 bài sót + 5 bài cũ có bình luận mới), mở 70 permalink, giờ đăng lấy từ creation_time/created_time: 11/12: 81, 12/12: 37, 13/12: 24, 14/12: 41, 15/12: 35, 16/12: 26. Bỏ bài/bình luận admin (Walaipan, Pemika, Natthakorn), câu cảm ơn/tag tên, emoji, link trơn, tiếng Việt. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group chợ mua bán; lượt 17/12: đọc feed 11–16/12 (25 bài): 11/12: 1, 12/12: 0, 13/12: 0, 14/12: 1, 15/12: 1, 16/12: 5. Bỏ tin rao shop lặp lại mỗi ngày (Med Noon, BooBoo, Va Vi, Cha Ton); không mở bình luận."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 12,
+      "detail": "Group chính thức; lượt 17/12: New posts, mở 26 bài 10–16/12: 11/12: 6, 12/12: 2, 13/12: 12, 14/12: 8, 15/12: 16, 16/12: 5. Bỏ bài/trả lời của admin (khảo sát, VVIP, bảo trì, tuyển dụng)."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 11/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 11/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 17/12: 16 bài 11–16/12 đều là tin rao shop lặp lại (Med Noon, Va Vi, Cha Ton, BooBoo — đã đăng chéo ở group 815754622673816) → bỏ, thêm 0."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 11/12 vẫn đang chờ duyệt yêu cầu tham gia."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 17/12: bài mới nhất vẫn 29/11, không có bài/bình luận 11–16/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group trao đổi thẻ; lượt 17/12: 4 bài 11–16/12, mở cả 4 permalink: 11/12: 1, 12/12: 1, 13/12: 0, 14/12: 0, 15/12: 2, 16/12: 3."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 17/12: cuộn ~30 bài gần nhất, mở 19 permalink 09–16/12 (4 reel bỏ qua): chỉ 2 bình luận người dùng (thông báo bảo trì 15/12) — 11/12: 0, 12/12: 0, 13/12: 0, 14/12: 0, 15/12: 1, 16/12: 1."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "RSS 29 kênh + kênh chính thức (17/12): 11–16/12 có 9 video Play Together tiếng Thái (Rubycia 6, Teddy Chanelplay 2, Wine Channel 1) về Làng hộp nhạc, VVIP Pass Devil Holiday; 2 bình luận tiếng Thái (ngày gần đúng). Video kênh chính thức: chỉ 1 bình luận emoji. Tìm kiếm tuần 7 từ khoá: 2 kênh mới (Mây Mây, XiaoxMoca TV) là kênh Việt Nam → loại. Theo ngày: 11/12: 4, 12/12: 2, 13/12: 2, 14/12: 0, 15/12: 2, 16/12: 1."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Quét 52 hồ sơ (luân phiên) + kênh chính thức ngày 17/12, không gặp CAPTCHA: 11–16/12 có 2 video Play Together tiếng Thái (@lemondoggopt 11/12, @teddychanel 13/12). Bình luận dưới 3 video chính thức + 2 video creator: toàn tiếng Việt/emoji → bỏ. Tìm kiếm TikTok đòi đăng nhập → dùng trang hashtag (#playtogetherth, #ptgcreatorth, #เพลย์ทูเก็ตเตอร์): chỉ creator Việt Nam. @jasminniiiz.jsmz, @ayeshaaslam5303: \"Không thể tìm thấy tài khoản\" (lần đầu, theo dõi thêm). Theo ngày: 11/12: 1, 12/12: 0, 13/12: 1, 14/12: 0, 15/12: 0, 16/12: 0."
+    }
+  ],
+  "discovery": {
+    "note": "Tìm nguồn mới thực hiện một lần trong lượt 17/12, ghi ở collection-runs/2026-12-16.json."
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 36,
+      "YouTube": 2,
+      "TikTok": 1
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 24,
+      "Facebook Group · 1772363333745643": 12,
+      "YouTube": 2,
+      "TikTok": 1
+    },
+    "by_kind": {
+      "comment": 27,
+      "post": 9,
+      "video": 3
+    },
+    "by_sentiment": {
+      "Negative": 10,
+      "Positive": 4,
+      "Mixed": 2,
+      "Neutral": 23
+    }
+  }
+}

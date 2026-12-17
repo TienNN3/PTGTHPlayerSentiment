@@ -1,0 +1,150 @@
+{
+  "target_date": "2026-12-17",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-17T23:36:26.863Z",
+  "status": "complete",
+  "added_feedback": 26,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 17/12/2026 (ngày D trong lượt 18/12, không có ngày thiếu cần chạy bù): thêm 26 phản hồi — group playtogetherth 10, group 1772363333745643 2, group 493177613552238 3, group 815754622673816 1, group 473704433937505 1, YouTube 5, TikTok 4; fanpage 0. Ngày khá vắng; nổi bật: creator lớn (JAI RAW livestream, ccraftedstudio, แซลมอนขยี้ใจ) làm nội dung Giáng sinh, người chơi tiếc code livestream chỉ phát 1 lần, hỏi mua thêm động tác/biểu tượng cảm xúc, mỉa mai gặp lỗi (\"phải làm QA\"). Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 10,
+      "detail": "Lượt 18/12 (D=17/12): New posts (22 bài 15–18/12) + Recent activity (thêm 14 bài cũ có hoạt động), mở 35 permalink, giờ lấy từ creation_time/created_time: 17/12: 4 bài + 6 bình luận. Bỏ bài/bình luận admin (Walaipan, Pemika, Natthakorn), câu cảm ơn, tiếng Việt. Ngày khá vắng (chủ yếu bài livestream của admin). Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group chợ mua bán; lượt 18/12: đọc feed 13–17/12 (22 bài): 17/12 có 5 bài, giữ 1 (rao bán tài khoản); bỏ tin rao shop lặp lại (Med Noon, BooBoo, Va Vi) và 1 tin spam link kiếm tiền."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Group chính thức; lượt 18/12: New posts 12–17/12, mở 15 bài 15–17/12 + 2 bài ghim: 17/12 không có bài người chơi, 2 bình luận dưới bài sự kiện \"thông điệp trong chai\". Bỏ bài/trả lời của admin."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 18/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 18/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 18/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 18/12: 16 bài 12–17/12; 17/12 có 4 bài, giữ 1 (tìm thẻ); 3 tin rao shop lặp lại (Med Noon, Va Vi, BooBoo — đăng chéo ở group 815754622673816) → bỏ."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 18/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 18/12: bài mới nhất vẫn 29/11, không có bài/bình luận 17/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Group trao đổi thẻ; lượt 18/12: 3 bài 15–17/12, mở cả 3 permalink: 17/12: 1 bài + 2 bình luận."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 18/12: cuộn ~35 bài gần nhất, mở 10 permalink 14–17/12 (2 reel): không có bình luận người dùng ngày 17/12."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 5,
+      "detail": "RSS 29 kênh + kênh chính thức (18/12): 17/12 có 4 video Play Together tiếng Thái (JAI RAW livestream Giáng sinh 11,5K view, Teddy Chanelplay 2 video minigame, Rubycia gói trang phục mới) + 1 bình luận tiếng Thái (ngày gần đúng) dưới video Rubycia 15/12. Video kênh chính thức 17/12: chỉ bình luận emoji. Tìm kiếm tuần 6 từ khoá: 2 kênh mới (Otil, Hy Sun) là kênh Việt Nam → loại."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 4,
+      "detail": "Quét 52 hồ sơ (luân phiên) + kênh chính thức ngày 18/12, không gặp CAPTCHA: 17/12 có 4 video Play Together tiếng Thái (@lemondoggopt, @teddychanel, @psalmonsm, @ccraftedstudio). Bình luận dưới 4 video creator + video chính thức: chỉ emoji/tiếng Việt/Khmer → bỏ. Trang hashtag #playtogetherth, #เพลย์ทูเก็ตเตอร์: creator Việt/Hàn hoặc creator Thái không hoạt động >30 ngày. @jasminniiiz.jsmz hiển thị lại bình thường."
+    }
+  ],
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\" — chỉ group Việt Nam, group creator/địa phương không liên quan và group riêng tư đã biết (3252260471541104); không có group Thái mới",
+      "youtube (lọc tuần): play together ไทย, playtogether vng, เพลย์ทูเก็ตเตอร์, #playtogetherth, play together คริสต์มาส, #playtogethervng — kênh đã theo dõi, kênh Việt/Global/Hàn, Don't Starve Together; 2 kênh Việt (Otil, Hy Sun) → loại",
+      "tiktok: trang hashtag #playtogetherth, #เพลย์ทูเก็ตเตอร์ (tìm kiếm video đòi đăng nhập) — creator Việt Nam/Hàn Quốc; creator Thái (shadow_1l, zeerose_wp23, jobgy_1880) video PT mới nhất 08/2026 (>30 ngày) → không thêm",
+      "look-alike: creator lớn trong danh sách mẫu (ccraftedstudio, psalmonsm) đăng video PT ngày 17/12 cùng tag @playtogetherth.official; không thấy creator Thái tương tự mới qua hashtag/kết quả YouTube"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [
+      {
+        "type": "youtube",
+        "id": "UCaxfwh0l3PO8rGYMDfiJ1YA",
+        "name": "Otil",
+        "reason": "Kênh Việt Nam (Shorts Play Together tiếng Việt)"
+      },
+      {
+        "type": "youtube",
+        "id": "UCVTsz7r02aU7BGS_9EUHpew",
+        "name": "Hy Sun",
+        "reason": "Kênh Việt Nam (video Play Together tiếng Việt)"
+      }
+    ],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt yêu cầu tham gia: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  },
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 17,
+      "YouTube": 5,
+      "TikTok": 4
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 10,
+      "Facebook Group · 1772363333745643": 2,
+      "Facebook Group · 493177613552238": 3,
+      "Facebook Group · 815754622673816": 1,
+      "Facebook Group · 473704433937505": 1,
+      "YouTube": 5,
+      "TikTok": 4
+    },
+    "by_kind": {
+      "post": 7,
+      "comment": 11,
+      "video": 8
+    },
+    "by_sentiment": {
+      "Neutral": 15,
+      "Negative": 2,
+      "Positive": 7,
+      "Mixed": 2
+    }
+  }
+}

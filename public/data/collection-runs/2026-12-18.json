@@ -1,0 +1,144 @@
+{
+  "target_date": "2026-12-18",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-18T23:33:12.592Z",
+  "status": "complete",
+  "added_feedback": 33,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 18/12/2026 (ngày D trong lượt 19/12, không có ngày thiếu cần chạy bù): thêm 33 phản hồi — group playtogetherth 21, group 1772363333745643 7, group 473704433937505 1, group 493177613552238 1, YouTube 2, TikTok 1; fanpage 0. Nổi bật: thay đổi hệ thống nhặt thẻ (bỏ thẻ dưới đất, thêm thẻ bay) được khen nhiều vì giảm tranh giành và hack dịch chuyển, nhưng vẫn có người than gặp bot, ghép thẻ không ra; báo lỗi nhiệm vụ chế tạo không tính lượt thứ ba; hỏi nhiệm vụ nhà có quay lại không. Thêm kênh YouTube mới Chalandear. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 21,
+      "detail": "Lượt 19/12 (D=18/12): New posts + Recent activity (Recent activity thêm 3 bài 18/12 mà New posts bỏ sót), mở 23 permalink, giờ lấy từ creation_time/created_time: 18/12: 4 bài + 17 bình luận (nổi bật: bài tóm tắt thay đổi hệ thống nhặt thẻ được khen, lỗi nhiệm vụ chế tạo không tính lượt 3). Bỏ bài/bình luận admin (Walaipan), link. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group chợ mua bán; lượt 19/12: feed 10–18/12: 18/12 chỉ có 1 tin rao cày thuê lặp lại (Cha Ton) → bỏ; mở bài 16/12 có 25 bình luận: không có bình luận 18/12."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 7,
+      "detail": "Group chính thức; lượt 19/12: New posts 11–19/12, mở 11 bài: 18/12: 1 bài hỏi nhiệm vụ nhà + 3 bình luận, 2 bài dự thi ảnh Giáng sinh (chỉ hashtag), 1 bình luận dưới bài sự kiện \"thông điệp trong chai\". Bỏ bài/trả lời admin."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 19/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 19/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 19/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 19/12: feed 11–18/12; 18/12 chỉ có tin rao shop lặp lại (Cha Ton, Med Noon) → bỏ; 1 bình luận 18/12 (người bán trả lời bài tìm thẻ 17/12)."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 19/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 19/12: bài mới nhất vẫn 29/11, không có bài/bình luận 18/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group trao đổi thẻ; lượt 19/12: 18/12 có 1 bài tìm đổi thẻ (tên trong game đã che)."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 19/12: cuộn ~28 bài gần nhất, mở 8 permalink 15–18/12 (4 bài 18/12): không có bình luận người dùng ngày 18/12."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "RSS 29 kênh (19/12) + trang video/shorts kênh chính thức (RSS 404): 18/12 có 2 video Play Together tiếng Thái (Rubycia VIP Play Pass, Chalandear Shorts Giáng sinh — kênh mới). Mellowlop livestream Silver Palace (game khác), JAI RAW/PP Dog/STAG FLATION… video game khác → bỏ. Bình luận dưới 6 video creator 15–17/12 + 10 video kênh chính thức: không có bình luận tiếng Thái mới về game (1 bình luận nhờ creator chơi game khác, emoji, 1 bình luận đã có)."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Quét 45 hồ sơ (luân phiên) + kênh chính thức ngày 19/12, không gặp CAPTCHA: 18/12 không có video Play Together tiếng Thái của creator. Bình luận dưới 4 video creator 17/12 + 3 video chính thức: 1 bình luận tiếng Thái (hỏi cách đào kho báu, video psalmonsm); còn lại tiếng Việt/emoji → bỏ. Trang hashtag #ptgcreatorth, #playtogetherth: gần như toàn creator Việt Nam."
+    }
+  ],
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 30,
+      "YouTube": 2,
+      "TikTok": 1
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 21,
+      "Facebook Group · 1772363333745643": 7,
+      "Facebook Group · 473704433937505": 1,
+      "Facebook Group · 493177613552238": 1,
+      "YouTube": 2,
+      "TikTok": 1
+    },
+    "by_kind": {
+      "post": 8,
+      "comment": 23,
+      "video": 2
+    },
+    "by_sentiment": {
+      "Negative": 5,
+      "Neutral": 16,
+      "Positive": 11,
+      "Mixed": 1
+    }
+  },
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together th\", \"เพลย์ทูเก็ตเตอร์\" — chỉ group Việt Nam và group không liên quan (creator, mua bán khác); không có group Thái mới",
+      "youtube (lọc tuần): play together ไทย, playtogether vng, เพลย์ทูเก็ตเตอร์, #playtogetherth, play together คริสต์มาส, #ptgcreatorth — phần lớn kênh Việt/Global, Don't Starve Together; 1 kênh Thái mới: Chalandear",
+      "tiktok: trang hashtag #ptgcreatorth, #playtogetherth (tìm kiếm video đòi đăng nhập) — gần như toàn creator Việt Nam; cake_328 (Thái) video PT mới nhất 10/11 (>30 ngày) → không thêm",
+      "look-alike: creator mẫu ccraftedstudio, psalmonsm, lemondoggopt không có video PT mới 18/12; @soomnyyy_ (1,2M follower, được fanpage mời livestream Giáng sinh 18/12) chỉ có TikTok LIVE, không có video PT → chưa thêm; Chalandear (creator Sims 4 người Thái) thêm làm look-alike nhóm creator game xã hội"
+    ],
+    "added": [
+      {
+        "type": "youtube",
+        "id": "UCA_H1wNc1539GaY1xjtO2Fw",
+        "name": "Chalandear",
+        "status": "active",
+        "evidence": "Shorts E1SmsGc8DBY \"Play Together VNG ต้อนรับวันคริสต์มาส…\" 20:54 18/12, 997 view"
+      }
+    ],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt yêu cầu tham gia: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  }
+}

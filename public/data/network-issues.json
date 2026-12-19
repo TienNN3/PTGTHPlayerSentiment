@@ -1,12 +1,41 @@
 {
-  "generated_at": "2026-12-18T23:33:12.669Z",
+  "generated_at": "2026-12-19T23:34:24.608Z",
   "coverage": {
     "first_date": "2023-01-19",
-    "last_date": "2026-12-18",
-    "scanned_items": 6510
+    "last_date": "2026-12-19",
+    "scanned_items": 6584
   },
-  "count": 60,
+  "count": 61,
   "items": [
+    {
+      "date": "2026-12-19",
+      "id": "facebook-90de25a98da7d6c6",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29476377995306667/",
+      "author_masked": "K***",
+      "content_kind": "post",
+      "date_basis": "published_at",
+      "text_th": "เกมหลุดบ่อยจังเป็นที่เกมหรือเป็นที่เน็ตเรา ",
+      "text_vn": "Game văng/rớt hoài, không biết do game hay do mạng nhà mình nữa",
+      "text_en": "The game keeps dropping out. Is it the game or my internet?",
+      "summary_vn": "Than game hay bị rớt, không rõ do game hay do mạng.",
+      "summary_en": "Says the game disconnects often and wonders if it's the game or their internet.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "văng game",
+        "kết nối mạng"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "disconnect",
+        "carrier": null,
+        "context_vn": null,
+        "note_vn": "Game hay rớt, không rõ do game hay mạng",
+        "note_en": "Game drops out often; unsure if game or internet"
+      }
+    },
     {
       "date": "2026-12-04",
       "id": "line-972e3f6632483331",

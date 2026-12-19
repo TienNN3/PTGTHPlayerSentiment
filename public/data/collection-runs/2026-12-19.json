@@ -1,0 +1,142 @@
+{
+  "target_date": "2026-12-19",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-19T23:35:00.440Z",
+  "status": "complete",
+  "added_feedback": 74,
+  "added_ratings": 0,
+  "collection_complete": true,
+  "summary_vn": "Ngày 19/12/2026 (ngày D trong lượt 20/12, không có ngày thiếu cần chạy bù — 18/12 đã có từ lượt trước): thêm 74 phản hồi — group playtogetherth 58, group 1772363333745643 8, group 493177613552238 4, group 815754622673816 1, fanpage 1, YouTube 2; TikTok 0. Nổi bật: sự kiện thông điệp trong chai mới mở gây nhiều câu hỏi (chai xuất hiện ở đâu, theo giờ hay ngẫu nhiên, người khác có thấy không) và than chai hiếm, ra trùng, nghi hack warp nhặt hết; góp ý tăng tỉ lệ ra gói thẻ khi câu cá; nhiều người lỡ quên nhận quà phát miễn phí; vướng mắc khi chuyển tài khoản/nhập mã sang VNG; 1 bài than game hay rớt. Facebook đăng nhập bình thường; 3 group riêng tư vẫn chưa vào được. Không thêm nguồn mới. Sensor Tower bỏ qua theo runbook.",
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook; rating/review store do người dùng tự nhập tay."
+  },
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 58,
+      "detail": "Lượt 20/12 (D=19/12): New posts + Recent activity (hook graphql, giờ từ creation_time/created_time), mở 23 permalink: 19/12: 14 bài + 44 bình luận (nổi bật: nhiều câu hỏi về sự kiện thông điệp trong chai — chai hiếm, ra trùng, nghi hack warp; lỗi chuyển tài khoản/nhập mã; 1 bài than game hay rớt). Bỏ bài/bình luận staff (Walaipan, Thititat), link, bình luận chỉ có ảnh/\"+1\"/cảm ơn. Bình luận chỉ gồm phần trang tải sẵn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group chợ mua bán; lượt 20/12: feed 13–19/12: 19/12 chỉ có tin rao shop lặp lại (Va Vi, Med Noon) → bỏ; mở 3 bài: 1 bình luận 19/12 (xin kết bạn với người bán)."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 8,
+      "detail": "Group chính thức; lượt 20/12: New posts 15–20/12, mở 8 bài: 19/12: 2 bài người chơi (hỏi chuyển tài khoản, khoe nhà Giáng sinh) + 6 bình luận (góp ý tăng tỉ lệ ra gói thẻ khi câu cá, hỏi chuyển tài khoản, hỏi giờ xuất hiện chai). Bỏ bài/trả lời admin và trang Play Together."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 20/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16.8K thành viên; 20/12 vẫn hiện nút \"Join group\" (chưa là thành viên) → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 7.3K thành viên; 20/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 20/12: feed 12–19/12; 19/12 chỉ có tin rao shop lặp lại (Va Vi, Med Noon) → bỏ; không có bình luận 19/12."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 3.8K thành viên; 20/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 20/12: bài mới nhất vẫn 29/11, không có bài/bình luận 19/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 4,
+      "detail": "Group trao đổi thẻ; lượt 20/12: 19/12 có 2 bài tìm đổi thẻ + 2 bình luận trả lời."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 20/12: quét ~30 bài gần nhất (hook graphql), mở 5 permalink 18–19/12: 1 bình luận người dùng ngày 19/12 (chê phần thưởng đào kho báu lặp lại đồ cũ, dưới bài sự kiện Đảo bị lãng quên)."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "RSS 29 kênh + kênh chính thức (20/12): 19/12 có 1 video Play Together tiếng Thái (Rubycia — tìm thông điệp trong chai) + 1 bình luận tiếng Thái dưới video đó. Mellowlop (Puni the florist), Chalandear (Whimsy Business Wave), JAI RAW, AuAu, PP Dog, zbing z.… video game khác → bỏ. Bình luận dưới 9 video PT 17–19/12 khác (kênh chính thức + creator): chỉ tiếng Việt/emoji/nhờ chơi game khác → bỏ. Tìm kiếm tuần: không có kênh Thái mới."
+    },
+    {
+      "key": "TikTok",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Quét 49 hồ sơ creator (luân phiên) + kênh chính thức ngày 20/12, không gặp CAPTCHA: 19/12 không có video Play Together tiếng Thái của creator (ranyagaming.th chỉ livestream). Bình luận dưới 7 video PT 17–18/12 (chính thức + creator): 1 bình luận 19/12 nhưng tiếng Việt → bỏ. @ayeshaaslam5303 lần 2 \"Không thể tìm thấy tài khoản\" → inactive. Hashtag #ptgcreatorth, #เพลย์ทูเก็ตเตอร์: gần như toàn creator Việt Nam."
+    }
+  ],
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 71,
+      "Facebook Fanpage": 1,
+      "YouTube": 2
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 58,
+      "Facebook Group · 1772363333745643": 8,
+      "Facebook Group · 815754622673816": 1,
+      "Facebook Group · 493177613552238": 4,
+      "Facebook Fanpage · @playtogetherthailandofficial": 1,
+      "YouTube": 2
+    },
+    "by_kind": {
+      "post": 18,
+      "comment": 55,
+      "video": 1
+    },
+    "by_sentiment": {
+      "Negative": 15,
+      "Neutral": 50,
+      "Positive": 7,
+      "Mixed": 2
+    }
+  },
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together vng thailand\" — toàn group Việt Nam/Global/Philippines và group Thái đã theo dõi (253674809721451); không có group Thái mới",
+      "youtube (lọc tuần): play together ไทย, เพลย์ทูเก็ตเตอร์, playtogether vng, #playtogetherth, #ptgcreatorth, play together ขวดแก้ว — kênh Thái đã có (Rubycia, Teddy Chanelplay, kênh chính thức); Mây Mây (Việt Nam, đã trong rejected); còn lại kênh Việt/không liên quan",
+      "tiktok: trang hashtag #ptgcreatorth, #เพลย์ทูเก็ตเตอร์ — gần như toàn creator Việt Nam; không có creator Thái mới có video PT trong 30 ngày",
+      "look-alike: creator mẫu ranyagaming.th (livestream PT 19/12 theo thông báo group chính thức, không có video PT), ccraftedstudio, psalmonsm, lemondoggopt — không có video PT mới 19/12, không thấy creator tương tự mới đạt tiêu chí"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [
+      {
+        "type": "tiktok",
+        "id": "ayeshaaslam5303",
+        "reason": "TikTok báo \"Không thể tìm thấy tài khoản này\" lần 2 (17/12, 20/12)"
+      }
+    ],
+    "rejected": [],
+    "needs_user_action": [
+      "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16.8K thành viên): https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt yêu cầu tham gia: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+    ]
+  }
+}

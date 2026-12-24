@@ -2599,6 +2599,46 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-24T03:00:13.835Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@chalandear/video/7720641366664957192",
+      "author_masked": "C***",
+      "text_th": "🎄Play Together VNG กับกิจกรรมสนุกๆต้อนรับวันคริสต์มาส ของรางวัลน่ารักเพียบ!🎁✨ @playtogetherth.official #PlayTogether #PlayTogetherVNG #playtogetherth",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "20:51 18/12 (video id)",
+      "engagement": {
+        "reactions": [
+          "Views: 155900",
+          "Likes: 453"
+        ],
+        "comment_count": 2
+      },
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "giáng sinh",
+        "sự kiện",
+        "phần thưởng"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "text_vn": "🎄Play Together VNG với các hoạt động vui đón Giáng sinh, cực nhiều phần thưởng dễ thương!🎁✨",
+      "text_en": "🎄Play Together VNG has fun Christmas activities with lots of cute rewards!🎁✨",
+      "summary_vn": "Creator Chalandear giới thiệu sự kiện Giáng sinh nhiều quà.",
+      "summary_en": "Creator Chalandear shows the Christmas event and its many rewards.",
+      "date_basis": "published_at",
+      "id": "tiktok-cabdba0741be54cc",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T23:36:41.221Z"
     }
   ],
   "report": {
@@ -2634,16 +2674,16 @@
     ]
   },
   "metrics": {
-    "volume": 71,
+    "volume": 72,
     "noise": 0,
     "by_source": {
       "Facebook Group": 30,
       "YouTube": 2,
-      "TikTok": 1,
+      "TikTok": 2,
       "LINE OpenChat": 38
     },
     "by_sentiment": {
-      "Positive": 18,
+      "Positive": 19,
       "Neutral": 39,
       "Negative": 11,
       "Mixed": 3
@@ -2652,13 +2692,13 @@
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 53,
       "Other": 1,
       "Gacha / Shop / Pricing": 4,
-      "Event & Update content": 11,
+      "Event & Update content": 12,
       "Social / Scam / Harassment / Toxic": 2
     },
     "by_segment": {
-      "unknown": 71
+      "unknown": 72
     },
-    "nss": 9.9,
+    "nss": 11.1,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

@@ -3383,6 +3383,46 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-24T03:40:13.714Z"
+    },
+    {
+      "source": "TikTok",
+      "community": "TikTok",
+      "link": "https://www.tiktok.com/@lalinthealien/video/7721688319721082113",
+      "author_masked": "L***",
+      "text_th": "คริสต์มาสนี้ใน PLAY TOGETHER VNG มีอะไรบ้าง?  สรุปมาให้ครบ 2 อีเวนต์ @playtogetherth.official     #PlayTogether #PlayTogetherVNG #PlayTogetherTH",
+      "content_kind": "video",
+      "activity_type": "Video của người chơi",
+      "published_label": "16:34 21/12 (video id)",
+      "engagement": {
+        "reactions": [
+          "Views: 112300",
+          "Likes: 660"
+        ],
+        "comment_count": 2
+      },
+      "sentiment": "Positive",
+      "intent": "share",
+      "keywords": [
+        "giáng sinh",
+        "sự kiện",
+        "creator"
+      ],
+      "theme": "Phần thưởng sự kiện",
+      "text_vn": "Giáng sinh này trong PLAY TOGETHER VNG có gì? Tổng hợp đủ 2 sự kiện cho mọi người",
+      "text_en": "What's in PLAY TOGETHER VNG this Christmas? Here's a full summary of the 2 events",
+      "summary_vn": "Creator LALIN tổng hợp 2 sự kiện Giáng sinh trong game.",
+      "summary_en": "Creator LALIN sums up the two Christmas events in the game.",
+      "date_basis": "published_at",
+      "id": "tiktok-19be2eba8cd511ed",
+      "topic": "Event & Update content",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T23:36:41.221Z"
     }
   ],
   "report": {
@@ -3418,22 +3458,23 @@
     ]
   },
   "metrics": {
-    "volume": 92,
+    "volume": 93,
     "noise": 0,
     "by_source": {
       "Facebook Group": 64,
       "Facebook Fanpage": 2,
       "YouTube": 1,
-      "LINE OpenChat": 25
+      "LINE OpenChat": 25,
+      "TikTok": 1
     },
     "by_sentiment": {
-      "Positive": 13,
+      "Positive": 14,
       "Neutral": 64,
       "Negative": 13,
       "Mixed": 2
     },
     "by_topic": {
-      "Event & Update content": 22,
+      "Event & Update content": 23,
       "Gacha / Shop / Pricing": 9,
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 37,
       "Login / Account / Data": 17,
@@ -3441,9 +3482,9 @@
       "Social / Scam / Harassment / Toxic": 2
     },
     "by_segment": {
-      "unknown": 92
+      "unknown": 93
     },
-    "nss": 0,
+    "nss": 1.1,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

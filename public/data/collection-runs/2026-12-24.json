@@ -1,0 +1,177 @@
+{
+ "target_date": "2026-12-24",
+ "time_zone": "Asia/Bangkok",
+ "checked_at": "2026-12-24T23:37:19.999Z",
+ "status": "complete",
+ "added_feedback": 62,
+ "added_ratings": 0,
+ "collection_complete": true,
+ "summary_vn": "Ngày 24/12/2026: thêm 62 phản hồi — group playtogetherth 32, group đổi thẻ 493177613552238 3, group 1772363333745643 1, YouTube 3, TikTok 23. Nổi bật: chuyển máy chủ xong nhưng vào lại bị bắt tạo nhân vật mới; người chơi mới giật mình vì giọng AI đọc chat; code livestream tháng 12 báo vượt số lần dùng; hỏi cách tìm thẻ bay và cá quái vật. Fanpage không có bình luận mới; 3 group riêng tư vẫn chưa vào được. Sensor Tower bỏ qua theo runbook.",
+ "sensor_tower": {
+  "status": "skipped",
+  "note": "Bỏ qua theo runbook: rating/review store do người dùng tự nhập tay."
+ },
+ "sources": [
+  {
+   "key": "Facebook Group · playtogetherth",
+   "status": "collected",
+   "added_feedback": 32,
+   "detail": "Lượt 25/12: New posts + Recent activity (giờ từ creation_time/created_time), đọc 21 bài có hoạt động gần đây. Bỏ bài/bình luận staff (Walaipan, Pemika), bình luận chỉ có emoji, chỉ tag tên hoặc chỉ cảm ơn."
+  },
+  {
+   "key": "Facebook Group · 815754622673816",
+   "status": "no_new",
+   "added_feedback": 0,
+   "detail": "Group chợ; lượt 25/12: New posts + Recent activity, bài mới nhất 23/12 (tin rao shop), không có bài/bình luận ngày 24/12."
+  },
+  {
+   "key": "Facebook Group · 1772363333745643",
+   "status": "collected",
+   "added_feedback": 1,
+   "detail": "Group chính thức; lượt 25/12: Recent activity, đọc 13 bài 20–24/12. Ngày 24/12 chỉ có 1 bài của người chơi; các bài còn lại là của staff hoặc lời chúc nghi của staff → bỏ."
+  },
+  {
+   "key": "Facebook Group · 562362538882428",
+   "status": "checked",
+   "added_feedback": 0,
+   "detail": "Không mở lại 25/12 (lượt 19/11: bài mới nhất 14/03/2023); giữ inactive."
+  },
+  {
+   "key": "Facebook Group · 3252260471541104",
+   "status": "blocked",
+   "added_feedback": 0,
+   "detail": "Group riêng tư 16K thành viên; 25/12 vẫn hiện nút \"Join group\" → cần người dùng tự tham gia."
+  },
+  {
+   "key": "Facebook Group · 356675609124267",
+   "status": "blocked",
+   "added_feedback": 0,
+   "detail": "Group riêng tư; 25/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+  },
+  {
+   "key": "Facebook Group · 473704433937505",
+   "status": "no_new",
+   "added_feedback": 0,
+   "detail": "Lượt 25/12: Recent activity, bài mới nhất 23/12 (tin rao shop), không có bài ngày 24/12."
+  },
+  {
+   "key": "Facebook Group · 847315523442353",
+   "status": "blocked",
+   "added_feedback": 0,
+   "detail": "Group riêng tư; 25/12 vẫn đang chờ duyệt yêu cầu tham gia (\"Cancel request\")."
+  },
+  {
+   "key": "Facebook Group · 253674809721451",
+   "status": "no_new",
+   "added_feedback": 0,
+   "detail": "Lượt 25/12: bài mới nhất vẫn 29/11, không có bài/bình luận ngày 24/12."
+  },
+  {
+   "key": "Facebook Group · 493177613552238",
+   "status": "collected",
+   "added_feedback": 3,
+   "detail": "Group trao đổi thẻ; lượt 25/12: Recent activity, đọc 7 bài gần nhất; bài và bình luận tìm/đổi thẻ. Một bài 22/12 có 10 bình luận nhưng chỉ tải được 2."
+  },
+  {
+   "key": "Facebook Fanpage · @playtogetherthailandofficial",
+   "status": "no_new",
+   "added_feedback": 0,
+   "detail": "Lượt 25/12: quét bài 14–24/12, mở 19 bài/reel gần đây hoặc có bình luận; không có bình luận người dùng ngày 24/12."
+  },
+  {
+   "key": "LINE OpenChat · Play Together Thailand",
+   "status": "skipped",
+   "added_feedback": 0,
+   "detail": "Nhập tay từ file người dùng gửi; lượt 6h không mở LINE. File ngày 24/12 đã có 3 tin của ngày này."
+  },
+  {
+   "key": "YouTube",
+   "status": "collected",
+   "added_feedback": 3,
+   "detail": "Lượt 25/12: RSS 35 kênh + kênh chính thức + 6 từ khoá tìm kiếm (lọc tuần); đọc bình luận 23 video Play Together từ 18/12. Không có video creator Thái mới về Play Together ngày 24/12. Bỏ bình luận chỉ có emoji, điểm danh, về game khác."
+  },
+  {
+   "key": "TikTok",
+   "status": "collected",
+   "added_feedback": 23,
+   "detail": "Lượt 25/12: quét 54 hồ sơ creator (32 bắt buộc + 22 last_checked cũ nhất) + kênh chính thức + 6 trang hashtag, không gặp CAPTCHA; bình luận qua API (vài video chỉ tải được một phần, vd kinokinoko15 69/127). Bỏ bình luận tiếng Việt, chỉ emoji, điểm danh, của chủ kênh. Bổ sung 2 video Giáng sinh bị sót: lalinthealien 21/12, chalandear 18/12."
+  }
+ ],
+ "new_feedback": {
+  "by_source": {
+   "Facebook Group": 36,
+   "YouTube": 3,
+   "TikTok": 23
+  },
+  "by_community": {
+   "Facebook Group · playtogetherth": 32,
+   "Facebook Group · 1772363333745643": 1,
+   "Facebook Group · 493177613552238": 3,
+   "YouTube": 3,
+   "TikTok": 23
+  },
+  "by_kind": {
+   "post": 8,
+   "comment": 53,
+   "video": 1
+  },
+  "by_sentiment": {
+   "Positive": 28,
+   "Neutral": 28,
+   "Negative": 2,
+   "Mixed": 4
+  }
+ },
+ "backfilled_feedback": {
+  "2026-12-18": 1,
+  "2026-12-21": 1
+ },
+ "discovery": {
+  "queries": [
+   "facebook groups: \"เพลย์ทูเก็ตเตอร์\", \"play together ไทย\", \"แลกเปลี่ยน play together\" — chỉ group Việt Nam/Global và group Thái đã theo dõi",
+   "youtube (lọc tuần): play together ไทย, playtogether vng, เพลย์ทูเก็ตเตอร์, #playtogetherth, #playtogethervng, play together คริสต์มาส — không có kênh Thái mới",
+   "tiktok: hashtag #playtogethervngthailand, #playtogetherth, #ptgcreatorth, #เพลย์ทูเก็ตเตอร์, #playtogethervng, #ptgth — 3 creator Thái mới",
+   "look-alike: creator mẫu jairaw007, pangboyz (cùng đợt video Giáng sinh) và nhóm Free Fire trong creator_list_2026, tìm qua hashtag chiến dịch"
+  ],
+  "added": [
+   {
+    "type": "tiktok",
+    "id": "lalinthealien",
+    "name": "LALINชอบเล่นเกม",
+    "status": "active",
+    "evidence": "7721688319721082113 21/12; look-alike jairaw007"
+   },
+   {
+    "type": "tiktok",
+    "id": "chalandear",
+    "name": "Chalandear",
+    "status": "active",
+    "evidence": "7720641366664957192 18/12; đã theo dõi trên YouTube"
+   },
+   {
+    "type": "tiktok",
+    "id": "chaokuay314",
+    "name": "เฉาก๊วย",
+    "status": "active",
+    "evidence": "video PT 25/11; look-alike nhóm Free Fire"
+   }
+  ],
+  "reactivated": [],
+  "inactivated": [
+   "youtube Rattanan CH. (video mới nhất 08/11)",
+   "youtube ตะอึ่ง (21/11)",
+   "tiktok ijerdshorts (14/11)"
+  ],
+  "rejected": [
+   {
+    "type": "tiktok",
+    "id": "nishadgk3",
+    "reason": "Tài khoản gom hashtag, không có nội dung tiếng Thái"
+   }
+  ],
+  "needs_user_action": [
+   "Tham gia group riêng tư Play Together TH พูดคุย/ซื้อขาย-แลกเปลี่ยน (16K thành viên): https://www.facebook.com/groups/3252260471541104/",
+   "Chờ duyệt yêu cầu tham gia: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/"
+  ]
+ }
+}

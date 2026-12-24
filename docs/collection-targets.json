@@ -1,6 +1,6 @@
 {
   "note": "Danh sách kênh/creator và từ khoá tìm kiếm cho lượt thu thập hằng ngày. Lượt chạy được phép bổ sung bằng scripts/add-source.mjs; không xoá mục cũ (đổi status thay vì xoá). Group/fanpage Facebook nằm trong public/data/sources.json.",
-  "updated_at": "2026-12-24T03:03:24.247Z",
+  "updated_at": "2026-12-24",
   "discovery_queries": {
     "facebook_groups": [
       "Play Together Thailand",
@@ -25,7 +25,8 @@
       "#playtogethervng",
       "#playtogetherth",
       "play together ไทย",
-      "#ptgcreatorth"
+      "#ptgcreatorth",
+      "#playtogethervngthailand"
     ]
   },
   "youtube_channels": [
@@ -1617,6 +1618,41 @@
       "note": "Phát hiện 24/12 qua #playtogetherth; video tiếng Thái 7720961001683733780 ngày 19/12 về sự kiện Giáng sinh (125K lượt xem)",
       "last_checked": "2026-12-23",
       "last_pt_video": "2026-12-19"
+    },
+    {
+      "handle": "kinokinoko15",
+      "status": "active",
+      "added": "2026-12-24",
+      "source": "discovery",
+      "note": "look-alike chiến dịch #playtogethervngthailand; video PT tiếng Thái 23/12, 287 like / 116 bình luận"
+    },
+    {
+      "handle": "jairaw007",
+      "status": "active",
+      "added": "2026-12-24",
+      "source": "discovery",
+      "note": "creator ใจร้าว, kênh YouTube cùng tên đã theo dõi; video PT tiếng Thái 23/12, 19.7K view"
+    },
+    {
+      "handle": "earn_iti",
+      "status": "active",
+      "added": "2026-12-24",
+      "source": "discovery",
+      "note": "video PT tiếng Thái 23/12 tag @Play Together VNG Thailand, 126 like"
+    },
+    {
+      "handle": "euneun.cozy.game",
+      "status": "active",
+      "added": "2026-12-24",
+      "source": "discovery",
+      "note": "cozy game creator; video PT tiếng Thái 23/12, 4.3K view"
+    },
+    {
+      "handle": "kannn.ny",
+      "status": "active",
+      "added": "2026-12-24",
+      "source": "discovery",
+      "note": "video PT tiếng Thái 23/12, 3.7K view"
     }
   ],
   "tiktok_official": [

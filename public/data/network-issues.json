@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T03:03:24.380Z",
+  "generated_at": "2026-12-24T04:19:49.609Z",
   "coverage": {
     "first_date": "2023-01-19",
-    "last_date": "2026-12-23",
-    "scanned_items": 6831
+    "last_date": "2026-12-24",
+    "scanned_items": 7849
   },
-  "count": 61,
+  "count": 64,
   "items": [
     {
       "date": "2026-12-19",
@@ -34,6 +34,97 @@
         "context_vn": null,
         "note_vn": "Game hay rớt, không rõ do game hay mạng",
         "note_en": "Game drops out often; unsure if game or internet"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "id": "line-0e62d002475d08ef",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-12-17T23:55",
+      "author_masked": "ร***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "แค่เข้าเกมริก็เสียเวลาไป5นาทีแล้วค่ะ535646545555",
+      "text_vn": "Chỉ riêng việc vào game thôi đã mất 5 phút rồi ạ haha.",
+      "text_en": "Just getting into the game already takes 5 minutes, haha.",
+      "summary_vn": "Than mất tới 5 phút chỉ để vào được game.",
+      "summary_en": "Complains it takes five minutes just to load into the game.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "tải chậm",
+        "đăng nhập tài khoản"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "แค่เข้าเกมริก็เสียเวลาไป5นาทีแล้ว",
+        "note_vn": "Người chơi mất khoảng 5 phút chỉ để tải vào game.",
+        "note_en": "Player spends about five minutes just loading into the game.",
+        "label_method": "manual"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "id": "line-b141579e32cc99fa",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "link": "line-openchat:play-together-thailand#2026-12-12T20:02",
+      "author_masked": "อ***",
+      "content_kind": "message",
+      "date_basis": "published_at",
+      "text_th": "ลองเข้าไปใน AppStore แล้วลองดูค่ะอยู่ในเวอร์ชั่นล่าสุดรึเปล่า\nลองปัดแอพเปลี่ยนเน็ตดูค่ะถ้ายังไม่ได้",
+      "text_vn": "Thử vào App Store xem đã ở phiên bản mới nhất chưa ạ. Nếu vẫn không được thì thử tắt hẳn app và đổi mạng xem sao.",
+      "text_en": "Try checking the App Store to see if you're on the latest version. If it still doesn't work, close the app and switch networks.",
+      "summary_vn": "Khuyên cập nhật bản mới và đổi mạng nếu vẫn lỗi",
+      "summary_en": "Advises updating the app and switching networks if it persists",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "cập nhật mới",
+        "nhiệm vụ"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "ลองปัดแอพเปลี่ยนเน็ตดูค่ะถ้ายังไม่ได้",
+        "note_vn": "Khuyên tắt app và đổi đường truyền mạng khi nội dung không tải lên.",
+        "note_en": "Advises closing the app and switching network when content fails to load.",
+        "label_method": "manual"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "id": "gplay-vng-ea4846ecf886accf",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ข***",
+      "content_kind": "review",
+      "date_basis": "published_at",
+      "text_th": "โหลดมาแล้ว พอกดเข้าเกมโหลดอัตเดตต่อไม่ไปใหนเลยค่ะ ไม่ขยับเลย",
+      "text_vn": "Tải game về rồi, nhưng bấm vào game thì nó tải bản cập nhật tiếp mà đứng im một chỗ, không nhúc nhích gì luôn ạ.",
+      "text_en": "I downloaded the game, but when I open it the update download just freezes and doesn't move at all.",
+      "summary_vn": "Mở game thì tải cập nhật bị đứng, không chạy tiếp.",
+      "summary_en": "Opening the game leaves the update download stuck and not progressing.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "rating": 4,
+      "app_name": "Play Together VNG",
+      "keywords": [
+        "tải game",
+        "cập nhật mới"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game tải bản cập nhật đứng im, không nhúc nhích",
+        "note_vn": "Quá trình tải bản cập nhật trong game đứng yên, nghi do đường truyền hoặc máy chủ tải.",
+        "note_en": "The in-game update download freezes, likely a connection or download server issue.",
+        "label_method": "manual"
       }
     },
     {

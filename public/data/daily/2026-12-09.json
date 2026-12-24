@@ -944,6 +944,80 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-10T23:42:10.233Z"
+    },
+    {
+      "id": "gplay-vng-30741a4a676afdc7",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ส***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "ฉันไม่ชอบเวลาเข้าเกม แล้ว ตัวละคร ชอบ ยืน t-post ใส่ บางที ก็โหลดตัวละครไม่ทัน ขนาดกดใช้รถ ยังไม่ค่อยจะกดติดให้ เฮ้อ...",
+      "text_vn": "Mình không thích lúc vào game nhân vật hay đứng tư thế t-pose, có khi còn tải nhân vật không kịp. Đến bấm dùng xe cũng hay không ăn nút. Haizz...",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "theme": "Hoạt động và tính năng trong game",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "bug",
+      "keywords": [
+        "lỗi hiển thị",
+        "nhiệm vụ"
+      ],
+      "summary_vn": "Nhân vật đứng t-pose, tải chậm, nút dùng xe hay không ăn.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "I don't like that when I enter the game the characters often stand in a T-pose, and sometimes they don't load in time. Even tapping to use a vehicle often doesn't register. Sigh...",
+      "summary_en": "Characters T-pose, load late, and the vehicle button often fails to respond."
+    },
+    {
+      "id": "gplay-vng-3ff9d5f5afe91dd1",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "R***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "ดีมากมีหลายๆอย่างให้ ให้ทุกอย่างเหมือนในชีวิตจริง",
+      "text_vn": "Rất hay, có nhiều thứ để làm, cái gì cũng có y như ngoài đời thật.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "giải trí"
+      ],
+      "summary_vn": "Khen game có nhiều thứ, giống cuộc sống ngoài đời.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [
+        "Service"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "Very good, there's a lot to do — it gives you everything just like in real life.",
+      "summary_en": "Praises the game for offering a lot, just like real life."
     }
   ],
   "report": {
@@ -979,36 +1053,61 @@
     ]
   },
   "metrics": {
-    "volume": 26,
+    "volume": 28,
     "noise": 0,
     "by_source": {
       "Facebook Group": 24,
-      "YouTube": 2
+      "YouTube": 2,
+      "Google Play": 2
     },
     "by_sentiment": {
-      "Positive": 2,
+      "Positive": 3,
       "Neutral": 21,
-      "Negative": 2,
+      "Negative": 3,
       "Mixed": 1
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 19,
-      "Other": 1,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 20,
+      "Other": 2,
       "Event & Update content": 3,
       "Bug / Crash / Lag / Performance": 3
     },
     "by_segment": {
-      "unknown": 26
+      "unknown": 28
     },
     "nss": 0,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 4,
       "ios_avg": null,
       "star_1": 0,
-      "star_5": 0
+      "star_5": 1
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4.6667,
+      "total_avg_rating": 4.1326,
+      "incremental_rating_count": 3,
+      "total_rating_count": 641,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 2.4962,
+      "total_avg_rating": 4.534,
+      "incremental_rating_count": -0.9325000000000001,
+      "total_rating_count": 516.644,
+      "source": "Sensor Tower"
+    }
+  ]
 }

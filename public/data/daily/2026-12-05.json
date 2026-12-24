@@ -2092,6 +2092,186 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-05T23:44:49.823Z"
+    },
+    {
+      "id": "gplay-vng-1029a97948c5552a",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ธ***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกดี55",
+      "text_vn": "Chơi vui phết haha.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen ngắn gọn là game chơi vui.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "Pretty fun haha.",
+      "summary_en": "Short praise saying the game is fun."
+    },
+    {
+      "id": "gplay-vng-7cb06e451cfdbf54",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "T***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "ดี",
+      "text_vn": "Hay.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen ngắn gọn là game hay.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "Good.",
+      "summary_en": "Short praise saying the game is good."
+    },
+    {
+      "id": "gplay-vng-9f7436e872582cb9",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ร***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เริ่ดมากกก",
+      "text_vn": "Đỉnh lắm luôn.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen ngắn gọn là game quá đỉnh.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "Absolutely fabulous.",
+      "summary_en": "Short praise calling the game fabulous."
+    },
+    {
+      "id": "gplay-vng-39ce2728c2b51b2a",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "h***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "กลับมาเล่นใหม่ไม่สามารถเข้าเซิฟเวอร์เดิมได้",
+      "text_vn": "Quay lại chơi mà không vào được máy chủ cũ.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Login / Account / Data",
+      "topic_secondary": [],
+      "theme": "Đăng nhập tài khoản",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 1,
+      "intent": "account",
+      "keywords": [
+        "người chơi quay lại",
+        "chuyển tài khoản vng",
+        "đăng nhập"
+      ],
+      "summary_vn": "Người chơi quay lại không vào được máy chủ cũ.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": null,
+      "text_en": "I came back to play but I can't get into my old server.",
+      "summary_en": "A returning player cannot access the old server."
+    },
+    {
+      "id": "appstore-vng-29260a7453cae8f0",
+      "source": "App Store",
+      "link": "https://apps.apple.com/th/app/id1612175933",
+      "author_masked": "N***",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "text_th": "บัคปลูกผัก. เวบ่เก็บผัดทั้งหมดอะมันเก็บผักที่ล็อกไว้แล้วออกมาด้วยแทบทั้ฝหมเ เป็นบ่อมาก",
+      "text_vn": "Lỗi trồng rau. Lúc thu hoạch toàn bộ rau thì nó gặt luôn cả mấy cây mình đã khoá, gần như gặt sạch. Bị khá thường xuyên.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "theme": "Hoạt động và tính năng trong game",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "bug",
+      "keywords": [
+        "nông trại",
+        "nhiệm vụ"
+      ],
+      "summary_vn": "Thu hoạch toàn bộ gặt nhầm cả cây đã khoá, lặp lại thường xuyên.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "Farming bug. When I harvest all the crops it also harvests the ones I had locked, pretty much all of them. This happens a lot.",
+      "summary_en": "Harvest-all also collects locked crops, and it happens often."
     }
   ],
   "report": {
@@ -2127,37 +2307,64 @@
     ]
   },
   "metrics": {
-    "volume": 58,
+    "volume": 63,
     "noise": 0,
     "by_source": {
       "Facebook Group": 57,
-      "Facebook Fanpage": 1
+      "Facebook Fanpage": 1,
+      "Google Play": 4,
+      "App Store": 1
     },
     "by_sentiment": {
-      "Positive": 6,
+      "Positive": 9,
       "Neutral": 34,
-      "Negative": 17,
+      "Negative": 19,
       "Mixed": 1
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 30,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 31,
       "Event & Update content": 8,
       "Social / Scam / Harassment / Toxic": 14,
       "Gacha / Shop / Pricing": 5,
-      "Other": 1
+      "Other": 4,
+      "Login / Account / Data": 1
     },
     "by_segment": {
-      "unknown": 58
+      "unknown": 63
     },
-    "nss": -19,
+    "nss": -15.9,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
-      "ios_avg": null,
-      "star_1": 0,
-      "star_5": 0
+      "gp_avg": 4,
+      "ios_avg": 3,
+      "star_1": 1,
+      "star_5": 3
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 5,
+      "total_avg_rating": 4.122,
+      "incremental_rating_count": 4,
+      "total_rating_count": 623,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 2.6175,
+      "total_avg_rating": 4.4544,
+      "incremental_rating_count": -0.9180000000000001,
+      "total_rating_count": 516.677,
+      "source": "Sensor Tower"
+    }
+  ]
 }

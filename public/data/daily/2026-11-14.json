@@ -5760,6 +5760,44 @@
       "app_version": "2.33.1",
       "text_en": "What is this? I've tried getting in more than 10 times and can't. No freezing or anything, it runs really smoothly, but as soon as I move, the screen goes black and the game closes by itself. Whatever, forget it.",
       "summary_en": "Screen goes black and game quits on moving, after 10+ tries."
+    },
+    {
+      "id": "line-88162e8f9e33d75a",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "19:21",
+      "author_masked": "U***",
+      "link": "line-openchat:play-together-thailand#2026-11-14T19:21",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ตาสีฟ้าๆแฉกดาว คนเวียดนามฮิตใส่",
+      "text_vn": "Cặp mắt xanh hình ngôi sao đó, dân Việt Nam hay đeo lắm.",
+      "text_en": "Those blue star-shaped eyes, Vietnamese players love wearing them.",
+      "summary_vn": "Nhận xét món mắt xanh ngôi sao được người chơi Việt ưa chuộng",
+      "summary_en": "Notes blue star eyes item is popular with Vietnamese players",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "ngoại hình nhân vật",
+        "trang phục",
+        "trò chuyện"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "19:21",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.824Z"
     }
   ],
   "report": {
@@ -5795,25 +5833,25 @@
     ]
   },
   "metrics": {
-    "volume": 157,
+    "volume": 158,
     "noise": 0,
     "by_source": {
       "Facebook Group": 89,
       "Facebook Fanpage": 3,
       "YouTube": 2,
       "TikTok": 5,
-      "LINE OpenChat": 53,
+      "LINE OpenChat": 54,
       "Google Play": 4,
       "App Store": 1
     },
     "by_sentiment": {
       "Positive": 33,
-      "Neutral": 78,
+      "Neutral": 79,
       "Negative": 40,
       "Mixed": 6
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 74,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 75,
       "Login / Account / Data": 7,
       "Gacha / Shop / Pricing": 11,
       "Other": 29,
@@ -5822,9 +5860,9 @@
       "Bug / Crash / Lag / Performance": 19
     },
     "by_segment": {
-      "unknown": 157
+      "unknown": 158
     },
-    "nss": -4.5,
+    "nss": -4.4,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {

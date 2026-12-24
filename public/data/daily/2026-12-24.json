@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-24",
+  "alerts": [],
+  "items": [
+    {
+      "id": "line-362004c7dfedc362",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "01:49",
+      "author_masked": "n***",
+      "link": "line-openchat:play-together-thailand#2026-12-24T01:49",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "🤦🏽‍♂️",
+      "text_vn": "(chỉ có biểu tượng cảm xúc)",
+      "text_en": "(emoji only)",
+      "summary_vn": "Chỉ gửi biểu tượng cảm xúc bó tay",
+      "summary_en": "Sends only a facepalm emoji",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "bình luận ngắn"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "01:49",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.836Z"
+    },
+    {
+      "id": "line-30a04d405b82b649",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "07:18",
+      "author_masked": "ꜱ***",
+      "link": "line-openchat:play-together-thailand#2026-12-24T07:18",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ฮาโหลตื่นกันยังครับ",
+      "text_vn": "Alo mọi người dậy chưa ạ?",
+      "text_en": "Hello, is anyone awake yet?",
+      "summary_vn": "Chào hỏi xem mọi người trong nhóm dậy chưa",
+      "summary_en": "Greets the group asking if anyone is awake",
+      "sentiment": "Neutral",
+      "intent": "chat",
+      "keywords": [
+        "trò chuyện",
+        "nhóm chat"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "07:18",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.836Z"
+    },
+    {
+      "id": "line-a4531e8d01b7f14d",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "07:22",
+      "author_masked": "ꜱ***",
+      "link": "line-openchat:play-together-thailand#2026-12-24T07:22",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "หาต้นเบาบับ2ต้นคับ ผมมีแล้ว1ต้น:>",
+      "text_vn": "Mình đang tìm 2 cây bao báp ạ, mình có 1 cây rồi :>",
+      "text_en": "I'm looking for 2 baobab trees, I already have 1 :>",
+      "summary_vn": "Tìm thêm 2 cây bao báp, đã có sẵn 1 cây",
+      "summary_en": "Looking for 2 more baobab trees, already has one",
+      "sentiment": "Neutral",
+      "intent": "trade",
+      "keywords": [
+        "trồng trọt",
+        "sự kiện"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "07:22",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.836Z"
+    }
+  ],
+  "report": {
+    "overview": "Phản hồi ngày 2026-12-24.",
+    "bright_spots": [],
+    "pain_points": [],
+    "segments": {
+      "new": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "midgame": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "veteran": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      },
+      "payer": {
+        "summary": "Không đủ dữ liệu.",
+        "links": []
+      }
+    },
+    "next_actions": {
+      "new": [],
+      "midgame": [],
+      "veteran": [],
+      "payer": []
+    },
+    "data_health": [
+      "Thu thập hằng ngày: Facebook, YouTube, TikTok (đã che tên tác giả)."
+    ]
+  },
+  "metrics": {
+    "volume": 3,
+    "noise": 0,
+    "by_source": {
+      "LINE OpenChat": 3
+    },
+    "by_sentiment": {
+      "Positive": 0,
+      "Neutral": 3,
+      "Negative": 0,
+      "Mixed": 0
+    },
+    "by_topic": {
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 3
+    },
+    "by_segment": {
+      "unknown": 3
+    },
+    "nss": 0,
+    "nss_d1": null,
+    "nss_7d_avg": null,
+    "store": {
+      "gp_avg": null,
+      "ios_avg": null,
+      "star_1": 0,
+      "star_5": 0
+    }
+  },
+  "data_mode": "production"
+}

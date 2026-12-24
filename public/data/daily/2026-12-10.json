@@ -3520,6 +3520,234 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-11T12:00:00+07:00"
+    },
+    {
+      "id": "gplay-vng-ea4846ecf886accf",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ข***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "โหลดมาแล้ว พอกดเข้าเกมโหลดอัตเดตต่อไม่ไปใหนเลยค่ะ ไม่ขยับเลย",
+      "text_vn": "Tải game về rồi, nhưng bấm vào game thì nó tải bản cập nhật tiếp mà đứng im một chỗ, không nhúc nhích gì luôn ạ.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Bug / Crash / Lag / Performance",
+      "topic_secondary": [],
+      "theme": "Game bị văng và treo",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 4,
+      "intent": "performance",
+      "keywords": [
+        "tải game",
+        "cập nhật mới"
+      ],
+      "summary_vn": "Mở game thì tải cập nhật bị đứng, không chạy tiếp.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Performance And Bugs"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "I downloaded the game, but when I open it the update download just freezes and doesn't move at all.",
+      "summary_en": "Opening the game leaves the update download stuck and not progressing.",
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "slow_load",
+        "carrier": null,
+        "context_vn": "vào game tải bản cập nhật đứng im, không nhúc nhích",
+        "note_vn": "Quá trình tải bản cập nhật trong game đứng yên, nghi do đường truyền hoặc máy chủ tải.",
+        "note_en": "The in-game update download freezes, likely a connection or download server issue.",
+        "label_method": "manual"
+      }
+    },
+    {
+      "id": "gplay-vng-e6027d28464992a1",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "김***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เราว่ามันก็สนุกดีนะแต่ว่าไม่ค่อยชอบ เสียงเอฟเฟคตอนเดิน จะปิดก็ได้อยู่แต่ว่ามันไปปิดเสียงอื่นๆด้วยที่ไม่ใช่แค่เสียงเอฟเฟคเดิน",
+      "text_vn": "Mình thấy game cũng vui đấy, nhưng không thích tiếng động khi đi bộ lắm. Tắt thì tắt được nhưng nó tắt luôn cả mấy âm thanh khác chứ không riêng tiếng bước chân.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Mixed",
+      "confidence": 0.75,
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "theme": "Hoạt động và tính năng trong game",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 4,
+      "intent": "suggestion",
+      "keywords": [
+        "âm thanh",
+        "giải trí"
+      ],
+      "summary_vn": "Muốn tắt riêng tiếng bước chân thay vì tắt luôn âm thanh khác.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Mixed",
+      "store_tags": [
+        "Sound And Music",
+        "Customization"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "I think it's fun, but I don't really like the walking sound effect. You can turn it off, but doing so also mutes other sounds, not just the footsteps.",
+      "summary_en": "Wants to mute footstep sounds alone instead of all other sounds."
+    },
+    {
+      "id": "gplay-vng-f83c65e0de74f614",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "A***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมาก",
+      "text_vn": "Vui lắm.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Khen ngắn gọn là game rất vui.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "Very fun.",
+      "summary_en": "Short praise saying the game is very fun."
+    },
+    {
+      "id": "gplay-vng-e5f543678f98b4c8",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "S***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เกมคุณดีที่สุดผมรักเกมให้ฉันผมจะให้ 5 ดาวเลยจริงๆไม่ให้ 5 ดาวหรอกผมจะให้ 100 ดาวไปเลย ดาวไปเลย",
+      "text_vn": "Game của bạn hay nhất, mình yêu game này. Mình cho 5 sao luôn, mà thật ra không phải 5 sao đâu, mình cho hẳn 100 sao luôn ấy!",
+      "translation_method": "ai_contextual",
+      "sentiment": "Positive",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Trải nghiệm game tích cực",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "praise",
+      "keywords": [
+        "khen game",
+        "giải trí"
+      ],
+      "summary_vn": "Rất yêu thích game, muốn chấm tới 100 sao.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "Your game is the best, I love it. I'd give it 5 stars — actually no, not 5 stars, I'd give it a full 100 stars!",
+      "summary_en": "Loves the game and would give it 100 stars."
+    },
+    {
+      "id": "gplay-vng-c0869a7dc7d2d927",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ว***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "ดวงดาว is the most 🔥 👌 67",
+      "text_vn": "Ngôi sao đỉnh nhất luôn 🔥 👌 67",
+      "translation_method": "ai_contextual",
+      "sentiment": "Neutral",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Góp ý trải nghiệm chung",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "chat",
+      "keywords": [
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Bình luận ngắn, vui đùa, không nêu vấn đề cụ thể.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Happy",
+      "store_tags": [],
+      "app_version": null,
+      "text_en": "The stars are the most 🔥 👌 67",
+      "summary_en": "Short joking comment with no specific issue raised."
+    },
+    {
+      "id": "gplay-vng-da40067b061b759d",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ท***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "เกือบดี ได้แค่เกือบบางอย่างไม่เสถียร ไม่มีอะไรใหม่นอกจากกิจกรรม เควสเดิมๆ บางอย่างก็หายากเกิน ทำเควสต่อไม่ได้",
+      "text_vn": "Gần hay thôi, chỉ dừng ở mức gần. Vài thứ chạy không ổn định, chẳng có gì mới ngoài mấy sự kiện, nhiệm vụ thì lặp đi lặp lại. Có mấy món hiếm quá mức nên không làm tiếp nhiệm vụ được.",
+      "translation_method": "ai_contextual",
+      "sentiment": "Negative",
+      "confidence": 0.75,
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "topic_secondary": [],
+      "theme": "Hoạt động và tính năng trong game",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 3,
+      "intent": "complaint",
+      "keywords": [
+        "nhiệm vụ",
+        "sự kiện",
+        "cập nhật mới"
+      ],
+      "summary_vn": "Chê nội dung lặp lại, vật phẩm quá hiếm nên kẹt nhiệm vụ.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Unhappy",
+      "store_tags": [
+        "Game Progression",
+        "Content",
+        "Feature Requests"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "Almost good, but only almost. Some things aren't stable, there's nothing new besides events, and the quests are the same old ones. Some items are way too rare, so I can't continue my quests.",
+      "summary_en": "Finds content repetitive and items too rare, blocking quest progress."
     }
   ],
   "report": {
@@ -3555,41 +3783,66 @@
     ]
   },
   "metrics": {
-    "volume": 97,
+    "volume": 103,
     "noise": 0,
     "by_source": {
       "Facebook Group": 75,
       "YouTube": 6,
       "TikTok": 2,
-      "LINE OpenChat": 14
+      "LINE OpenChat": 14,
+      "Google Play": 6
     },
     "by_sentiment": {
-      "Positive": 18,
-      "Neutral": 64,
-      "Negative": 11,
-      "Mixed": 4
+      "Positive": 20,
+      "Neutral": 65,
+      "Negative": 13,
+      "Mixed": 5
     },
     "by_topic": {
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 55,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 57,
       "Gacha / Shop / Pricing": 6,
-      "Other": 10,
+      "Other": 13,
       "Event & Update content": 13,
       "Login / Account / Data": 9,
-      "Bug / Crash / Lag / Performance": 3,
+      "Bug / Crash / Lag / Performance": 4,
       "Social / Scam / Harassment / Toxic": 1
     },
     "by_segment": {
-      "unknown": 97
+      "unknown": 103
     },
-    "nss": 7.2,
+    "nss": 6.8,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 4,
       "ios_avg": null,
       "star_1": 0,
-      "star_5": 0
+      "star_5": 2
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4,
+      "total_avg_rating": 4.132,
+      "incremental_rating_count": 3,
+      "total_rating_count": 644,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 3.0867,
+      "total_avg_rating": 4.5071,
+      "incremental_rating_count": 1.080400000000001,
+      "total_rating_count": 517.7243,
+      "source": "Sensor Tower"
+    }
+  ]
 }

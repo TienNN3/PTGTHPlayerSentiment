@@ -1692,6 +1692,119 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-06T23:33:30.858Z"
+    },
+    {
+      "id": "gplay-vng-5ecb10268b74b42c",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "f***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมาเล่นมาตั้งแต่เด็กๆเล่นง่ายมากทำให้มีเพื่อนเยอะขึ้นและได้เข้าสังคมแต่อยากจะถามว่าเอาไอดีเดิมกลับมายังไง",
+      "text_vn": "Vui lắm, mình chơi từ hồi nhỏ rồi, chơi rất dễ, nhờ vậy mà quen được nhiều bạn và hoà nhập hơn. Nhưng cho mình hỏi là làm sao để lấy lại tài khoản cũ vậy ạ?",
+      "translation_method": "ai_contextual",
+      "sentiment": "Mixed",
+      "confidence": 0.75,
+      "topic": "Login / Account / Data",
+      "topic_secondary": [],
+      "theme": "Đăng nhập tài khoản",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "account",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "mất dữ liệu",
+        "người chơi lâu năm"
+      ],
+      "summary_vn": "Khen game nhưng hỏi cách lấy lại tài khoản cũ.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Mixed",
+      "store_tags": [
+        "Game Progression",
+        "Social And Community",
+        "Login"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "So much fun — I've played since I was a kid. It's really easy to play and it helped me make lots of friends and be more social. But I'd like to ask: how do I get my old account back?",
+      "summary_en": "Praises the game but asks how to recover the old account."
+    },
+    {
+      "id": "gplay-vng-50af861081b4055f",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "ก***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "what is the temperature today",
+      "text_vn": "Hôm nay nhiệt độ bao nhiêu vậy?",
+      "translation_method": "ai_contextual",
+      "sentiment": "Neutral",
+      "confidence": 0.75,
+      "topic": "Other",
+      "topic_secondary": [],
+      "theme": "Góp ý trải nghiệm chung",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 5,
+      "intent": "chat",
+      "keywords": [
+        "bình luận ngắn"
+      ],
+      "summary_vn": "Bình luận lạc đề, không liên quan tới game.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Neutral",
+      "store_tags": [],
+      "app_version": "2.34.1",
+      "text_en": "What is the temperature today?",
+      "summary_en": "Off-topic comment unrelated to the game."
+    },
+    {
+      "id": "gplay-vng-ceeeda556985f01e",
+      "source": "Google Play",
+      "link": "https://play.google.com/store/apps/details?id=com.vng.playtogether&hl=th",
+      "author_masked": "P***",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "text_th": "สนุกมักๆไปลองเล่นกันดูแต่ตอนแรกต้องฟาร์มเยอะหน่อยน้า อีกเครื่องเข้าไม่ได้อ่ะมันขึ้นว่าขัดข้อง🥺",
+      "text_vn": "Vui lắm, mọi người thử chơi đi, nhưng lúc đầu phải cày nông trại hơi nhiều nha. Mà máy kia của mình thì không vào được, nó báo lỗi hệ thống 🥺",
+      "translation_method": "ai_contextual",
+      "sentiment": "Mixed",
+      "confidence": 0.75,
+      "topic": "Login / Account / Data",
+      "topic_secondary": [],
+      "theme": "Lỗi đăng nhập đa thiết bị",
+      "segment": "unknown",
+      "severity": null,
+      "needs_review": true,
+      "rating": 4,
+      "intent": "account",
+      "keywords": [
+        "đăng nhập",
+        "khen game"
+      ],
+      "summary_vn": "Khen game nhưng không đăng nhập được trên thiết bị thứ hai.",
+      "label_method": "ai_review",
+      "content_kind": "review",
+      "activity_type": "Đánh giá store",
+      "date_basis": "published_at",
+      "store_sentiment": "Mixed",
+      "store_tags": [
+        "Game Progression",
+        "Performance And Bugs",
+        "Error Handling And Messages"
+      ],
+      "app_version": "2.34.1",
+      "text_en": "So much fun, give it a try — though at first you have to farm quite a bit. But I can't get in on my other device, it says there's an error 🥺",
+      "summary_en": "Praises the game but cannot log in on a second device."
     }
   ],
   "report": {
@@ -1727,37 +1840,62 @@
     ]
   },
   "metrics": {
-    "volume": 47,
+    "volume": 50,
     "noise": 0,
     "by_source": {
       "Facebook Group": 46,
-      "Facebook Fanpage": 1
+      "Facebook Fanpage": 1,
+      "Google Play": 3
     },
     "by_sentiment": {
       "Positive": 4,
-      "Neutral": 34,
+      "Neutral": 35,
       "Negative": 7,
-      "Mixed": 2
+      "Mixed": 4
     },
     "by_topic": {
       "Activities (fishing, bugs, pets, housing, jobs, minigames)": 38,
-      "Other": 3,
+      "Other": 4,
       "Gacha / Shop / Pricing": 3,
-      "Login / Account / Data": 1,
+      "Login / Account / Data": 3,
       "Social / Scam / Harassment / Toxic": 2
     },
     "by_segment": {
-      "unknown": 47
+      "unknown": 50
     },
-    "nss": -6.4,
+    "nss": -6,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
-      "gp_avg": null,
+      "gp_avg": 4.67,
       "ios_avg": null,
       "star_1": 0,
-      "star_5": 0
+      "star_5": 2
     }
   },
-  "data_mode": "production"
+  "data_mode": "production",
+  "ratings": [
+    {
+      "platform": "App Store",
+      "app_name": "Play Together VNG",
+      "app_id": "1612175933",
+      "granularity": "day",
+      "incremental_avg_rating": 4.6,
+      "total_avg_rating": 4.1258,
+      "incremental_rating_count": 5,
+      "total_rating_count": 628,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 3.2261,
+      "total_avg_rating": 4.4596,
+      "incremental_rating_count": 0.7020000000000011,
+      "total_rating_count": 517.3791,
+      "source": "Sensor Tower"
+    }
+  ]
 }

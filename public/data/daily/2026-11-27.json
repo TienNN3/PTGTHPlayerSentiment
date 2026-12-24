@@ -6657,17 +6657,6 @@
   "data_mode": "production",
   "ratings": [
     {
-      "platform": "Google Play",
-      "app_name": "Play Together VNG",
-      "app_id": "com.vng.playtogether",
-      "granularity": "day",
-      "incremental_avg_rating": 1.4406,
-      "total_avg_rating": 4.3922,
-      "incremental_rating_count": 0.38629999999999964,
-      "total_rating_count": 515.4098,
-      "source": "Sensor Tower"
-    },
-    {
       "platform": "App Store",
       "app_name": "Play Together VNG",
       "app_id": "1612175933",
@@ -6676,6 +6665,17 @@
       "total_avg_rating": 4.1155,
       "incremental_rating_count": 8,
       "total_rating_count": 580,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 1.4406,
+      "total_avg_rating": 4.3922,
+      "incremental_rating_count": 0.38629999999999964,
+      "total_rating_count": 515.4098,
       "source": "Sensor Tower"
     }
   ]

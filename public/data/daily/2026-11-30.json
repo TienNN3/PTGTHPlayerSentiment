@@ -3202,6 +3202,155 @@
       "translation_method": "ai_contextual",
       "label_method": "ai_review",
       "collected_at": "2026-12-04T14:50:02.446Z"
+    },
+    {
+      "id": "line-7594a9a46eb93204",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "16:00",
+      "author_masked": "U***",
+      "link": "line-openchat:play-together-thailand#2026-11-30T16:00",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ดูตามสภาพอากาศว่ามีอะไรมาบ้าง หรือมีพวกสัตว์เลี้ยงไม่ก็เบ็ดที่มีฟังชั่นที่มีสถานะ",
+      "text_vn": "Tuỳ thời tiết xem ra được những gì, hoặc xem thú cưng với cần câu nào có chức năng kèm hiệu ứng trạng thái.",
+      "text_en": "It depends on the weather what you get, or on pets and rods that have status-effect functions.",
+      "summary_vn": "Giải thích kết quả phụ thuộc thời tiết, thú cưng và cần câu có hiệu ứng",
+      "summary_en": "Explains results depend on weather, pets and rods with status effects",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "câu cá",
+        "thú cưng",
+        "trồng trọt"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "16:00",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.831Z"
+    },
+    {
+      "id": "line-0360cc4e0397ed3d",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:49",
+      "author_masked": "U***",
+      "link": "line-openchat:play-together-thailand#2026-11-30T23:49",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "ไม่เพิ่มเพื่อนก็ได้ค่า",
+      "text_vn": "Không cần kết bạn cũng được ạ.",
+      "text_en": "You don't have to add each other as friends.",
+      "summary_vn": "Nói rằng không cần kết bạn vẫn thực hiện được",
+      "summary_en": "Says adding as friends is not required",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "tìm bạn",
+        "đổi thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:49",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.831Z"
+    },
+    {
+      "id": "line-63deff330ea1caab",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:49",
+      "author_masked": "U***",
+      "link": "line-openchat:play-together-thailand#2026-11-30T23:49",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "แลกการ์ดได้น๊า",
+      "text_vn": "Đổi thẻ được nha.",
+      "text_en": "You can trade cards, you know.",
+      "summary_vn": "Cho biết có thể đổi thẻ với nhau",
+      "summary_en": "Says card trading between players is possible",
+      "sentiment": "Neutral",
+      "intent": "answer",
+      "keywords": [
+        "đổi thẻ",
+        "bộ sưu tập thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:49",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.831Z"
+    },
+    {
+      "id": "line-3315aef429f634be",
+      "source": "LINE OpenChat",
+      "community": "LINE OpenChat · Play Together Thailand",
+      "time": "23:51",
+      "author_masked": "U***",
+      "link": "line-openchat:play-together-thailand#2026-11-30T23:51",
+      "content_kind": "message",
+      "activity_type": "Tin nhắn LINE",
+      "date_basis": "published_at",
+      "text_th": "หรือใครมีขาย เค้าพร้อมโอนน๊า",
+      "text_vn": "Hoặc ai có bán thì mình sẵn sàng chuyển khoản nha.",
+      "text_en": "Or if anyone is selling, I'm ready to transfer the money.",
+      "summary_vn": "Ngỏ ý mua thẻ, sẵn sàng chuyển tiền cho người bán",
+      "summary_en": "Offers to buy cards and pay by transfer",
+      "sentiment": "Neutral",
+      "intent": "trade",
+      "keywords": [
+        "đổi thẻ",
+        "bộ sưu tập thẻ"
+      ],
+      "theme": "Hoạt động và tính năng trong game",
+      "topic": "Activities (fishing, bugs, pets, housing, jobs, minigames)",
+      "engagement": {
+        "reactions": [],
+        "comment_count": null
+      },
+      "published_label": "23:51",
+      "topic_secondary": [],
+      "segment": "unknown",
+      "severity": null,
+      "confidence": 0.7,
+      "needs_review": true,
+      "translation_method": "ai_contextual",
+      "label_method": "ai_review",
+      "collected_at": "2026-12-24T03:00:13.831Z"
     }
   ],
   "report": {
@@ -3237,25 +3386,25 @@
     ]
   },
   "metrics": {
-    "volume": 88,
+    "volume": 92,
     "noise": 0,
     "by_source": {
       "YouTube": 2,
       "TikTok": 6,
-      "LINE OpenChat": 10,
+      "LINE OpenChat": 14,
       "Google Play": 1,
       "Facebook Group": 68,
       "Facebook Fanpage": 1
     },
     "by_sentiment": {
       "Positive": 25,
-      "Neutral": 50,
+      "Neutral": 54,
       "Negative": 11,
       "Mixed": 2
     },
     "by_topic": {
       "Event & Update content": 10,
-      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 35,
+      "Activities (fishing, bugs, pets, housing, jobs, minigames)": 39,
       "Other": 12,
       "Gacha / Shop / Pricing": 2,
       "Social / Scam / Harassment / Toxic": 6,
@@ -3263,9 +3412,9 @@
       "Bug / Crash / Lag / Performance": 5
     },
     "by_segment": {
-      "unknown": 88
+      "unknown": 92
     },
-    "nss": 15.9,
+    "nss": 15.2,
     "nss_d1": null,
     "nss_7d_avg": null,
     "store": {
@@ -3278,17 +3427,6 @@
   "data_mode": "production",
   "ratings": [
     {
-      "platform": "Google Play",
-      "app_name": "Play Together VNG",
-      "app_id": "com.vng.playtogether",
-      "granularity": "day",
-      "incremental_avg_rating": 5,
-      "total_avg_rating": 4.1849,
-      "incremental_rating_count": 0.7593999999999994,
-      "total_rating_count": 516.6890000000001,
-      "source": "Sensor Tower"
-    },
-    {
       "platform": "App Store",
       "app_name": "Play Together VNG",
       "app_id": "1612175933",
@@ -3297,6 +3435,17 @@
       "total_avg_rating": 4.0908,
       "incremental_rating_count": 11,
       "total_rating_count": 606,
+      "source": "Sensor Tower"
+    },
+    {
+      "platform": "Google Play",
+      "app_name": "Play Together VNG",
+      "app_id": "com.vng.playtogether",
+      "granularity": "day",
+      "incremental_avg_rating": 5,
+      "total_avg_rating": 4.1849,
+      "incremental_rating_count": 0.7593999999999994,
+      "total_rating_count": 516.6890000000001,
       "source": "Sensor Tower"
     }
   ]

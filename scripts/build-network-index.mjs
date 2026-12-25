@@ -1,10 +1,11 @@
 // Tạo public/data/network-issues.json: toàn bộ phản hồi (mọi thời điểm) có nhãn network_issue,
 // để tab "Mạng & độ trễ" hiển thị all time mà không phải tải hết file ngày.
 // Usage: node scripts/build-network-index.mjs [--check]   (--check: báo lỗi nếu file đang lệch dữ liệu)
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const root = new URL("../", import.meta.url).pathname, dailyDir = join(root, "public/data/daily"), outPath = join(root, "public/data/network-issues.json");
+const root = fileURLToPath(new URL("../", import.meta.url)), dailyDir = join(root, "public/data/daily"), outPath = join(root, "public/data/network-issues.json");
 export async function buildNetworkIndex() {
   const items = []; let scanned = 0, first = null, last = null;
   for (const file of (await readdir(dailyDir)).filter((n) => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort()) {

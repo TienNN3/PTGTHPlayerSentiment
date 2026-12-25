@@ -4,10 +4,11 @@
 // hoặc lượt thu thập ngày đó ghi các group Facebook chính là "blocked" (vd phiên Facebook bị đăng xuất) → cần chạy bù Facebook.
 // In danh sách ngày cần chạy bù (cũ → mới), kết thúc bằng ngày mục tiêu D = hôm qua theo giờ Bangkok.
 // Usage: node scripts/check-gaps.mjs [số ngày nhìn lại, mặc định 14] [--json]
+import { fileURLToPath } from "node:url";
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const lookback = Number(process.argv.find((arg) => /^\d+$/.test(arg)) || 14);
 const asJson = process.argv.includes("--json");
 const bangkokToday = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Bangkok" }).format(new Date());

@@ -1,6 +1,7 @@
 // Áp nhãn loại nội dung (intent), từ khoá và câu tóm tắt vào dữ liệu theo ngày.
 // Đầu vào: một hoặc nhiều file JSON dạng { "<item id>": { intent, keywords, sentiment, summary } }.
 // Không đổi nội dung phản hồi; cảm xúc cũ được giữ trong sentiment_rule để đối chiếu.
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { buildMetrics } from "./lib/metrics.mjs";
@@ -32,7 +33,7 @@ const normKeyword = (value) => { const k = String(value || "").normalize("NFC").
 
 const labels = {};
 for (const path of inputs) Object.assign(labels, JSON.parse(await readFile(path, "utf8")));
-const dailyDir = new URL("../public/data/daily/", import.meta.url).pathname;
+const dailyDir = fileURLToPath(new URL("../public/data/daily/", import.meta.url));
 let applied = 0, sentimentChanged = 0;
 for (const file of (await readdir(dailyDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name))) {
   const path = join(dailyDir, file);

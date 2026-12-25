@@ -2,6 +2,7 @@
 // Không xoá, không sửa mục đã có: mục trùng id hoặc trùng (link + nguyên văn) bị bỏ qua.
 // Mỗi mục phải đã được che tên, dịch tiếng Việt + tiếng Anh và gắn nhãn (xem docs/daily-collection.md).
 // Usage: node scripts/import-daily.mjs <staging.json> [--dry-run]
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -10,7 +11,7 @@ import { buildMetrics } from "./lib/metrics.mjs";
 const inputPath = process.argv[2];
 const dryRun = process.argv.includes("--dry-run");
 if (!inputPath) throw new Error("Usage: node scripts/import-daily.mjs <staging.json> [--dry-run]");
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 const indexPath = join(root, "public/data/index.json");
 const staging = JSON.parse(await readFile(inputPath, "utf8"));

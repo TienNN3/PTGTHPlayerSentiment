@@ -1,5 +1,6 @@
 // Nhập video/bình luận YouTube tiếng Thái đã làm sạch vào dữ liệu theo ngày.
 // Chỉ thêm hoặc cập nhật mục có source "YouTube" theo id; không đụng tới Facebook, store hay rating.
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -7,7 +8,7 @@ import { buildMetrics } from "./lib/metrics.mjs";
 
 const inputPath = process.argv[2];
 if (!inputPath) throw new Error("Usage: node scripts/import-youtube.mjs <youtube-staging-json>");
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 const indexPath = join(root, "public/data/index.json");
 const staging = JSON.parse(await readFile(inputPath, "utf8"));

@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { buildMetrics } from "./lib/metrics.mjs";
@@ -46,7 +47,7 @@ async function readRatings(path, platform) {
 const ratings = [...await readRatings(androidPath, "Google Play"), ...await readRatings(iosPath, "App Store")];
 const unique = new Map(ratings.map((row) => [`${row.date}|${row.platform}|${row.app_id}`, row]));
 const byDate = Map.groupBy([...unique.values()], (row) => row.date);
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 await mkdir(dailyDir, { recursive: true });
 const files = (await readdir(dailyDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name));

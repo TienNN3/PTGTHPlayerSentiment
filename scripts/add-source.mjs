@@ -7,9 +7,10 @@
 //   node scripts/add-source.mjs tiktok <handle> --note "<lý do thêm>"
 //   node scripts/add-source.mjs reject <group|youtube|tiktok> <id> --reason "<lý do không phù hợp>"
 //   Thêm --dry-run để chỉ kiểm tra.
+import { fileURLToPath } from "node:url";
 import { readFile, writeFile } from "node:fs/promises";
 
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const sourcesPath = `${root}public/data/sources.json`, targetsPath = `${root}docs/collection-targets.json`;
 const argv = process.argv.slice(2), dryRun = argv.includes("--dry-run");
 const opt = (name) => { const i = argv.indexOf(`--${name}`); return i >= 0 ? String(argv[i + 1] || "").trim() : ""; };

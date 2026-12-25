@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -5,7 +6,7 @@ import { buildMetrics } from "./lib/metrics.mjs";
 
 const inputPath = process.argv[2];
 if (!inputPath) throw new Error("Usage: node scripts/import-facebook.mjs <facebook-observations-json>");
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 const indexPath = join(root, "public/data/index.json");
 const allowedSources = new Set(["Facebook Group", "Facebook Fanpage"]);

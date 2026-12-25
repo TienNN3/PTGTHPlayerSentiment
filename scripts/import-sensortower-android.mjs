@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -84,7 +85,7 @@ for (const row of rows) {
   if (!imported.get(row.Date).some((existing) => existing.id === item.id)) imported.get(row.Date).push(item);
 }
 
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 await mkdir(dailyDir, { recursive: true });
 const existingFiles = (await readdir(dailyDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name));

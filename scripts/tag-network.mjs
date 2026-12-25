@@ -3,6 +3,7 @@
 // Usage: node scripts/tag-network.mjs <labels.json> [--force] [--dry-run]
 //   labels.json: { "<id>": { network, symptom, carrier, context_vn, note_vn, note_en }, ... }
 // Sau đó chạy: node scripts/build-network-index.mjs
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -12,7 +13,7 @@ if (!labelsPath) throw new Error("Usage: node scripts/tag-network.mjs <labels.js
 export const NETWORKS = ["4G", "5G", "mobile", "wifi", "unspecified"];
 export const SYMPTOMS = ["lag", "delay", "disconnect", "slow_load", "data_usage"];
 export const CARRIERS = ["AIS", "True", "dtac", "NT"];
-const dailyDir = join(new URL("../", import.meta.url).pathname, "public/data/daily");
+const dailyDir = join(fileURLToPath(new URL("../", import.meta.url)), "public/data/daily");
 const labels = JSON.parse(await readFile(labelsPath, "utf8"));
 const errors = [];
 for (const [id, l] of Object.entries(labels)) {

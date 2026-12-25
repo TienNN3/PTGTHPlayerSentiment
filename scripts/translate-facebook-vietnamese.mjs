@@ -1,11 +1,12 @@
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const dailyDir = new URL("../public/data/daily/", import.meta.url).pathname;
+const dailyDir = fileURLToPath(new URL("../public/data/daily/", import.meta.url));
 const fallback = /cần dịch|cần review thủ công/iu;
 const imageOnly = /^\[(?:Image post|Post without accessible text)/iu;
 // Bộ nhớ đệm bản dịch (thư mục .staging được ignore) để chạy lại không phải dịch lại khi bị giới hạn tần suất.
-const cachePath = new URL("../.staging/translations-vi.json", import.meta.url).pathname;
+const cachePath = fileURLToPath(new URL("../.staging/translations-vi.json", import.meta.url));
 const cache = new Map(Object.entries(await readFile(cachePath, "utf8").then(JSON.parse).catch(() => ({}))));
 const saveCache = () => writeFile(cachePath, `${JSON.stringify(Object.fromEntries(cache), null, 2)}\n`).catch(() => {});
 

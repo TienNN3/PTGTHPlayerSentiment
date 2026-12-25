@@ -5,6 +5,7 @@
 // - Review (đã dịch + gắn nhãn ở staging): chỉ thêm/cập nhật theo id, không đụng review cũ.
 // Ngày của Sensor Tower là ngày theo lịch trong export (không có giờ), giữ nguyên không quy đổi múi giờ.
 // Usage: node scripts/import-sensortower-vng.mjs --ratings <csv> [--ratings <csv>] [--reviews <staging.json>]
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 import { buildMetrics, maskAuthor } from "./lib/metrics.mjs";
@@ -41,7 +42,7 @@ function parseDelimited(raw) {
   return parsed.map((values) => Object.fromEntries(headers.map((header, index) => [header, values[index] ?? ""])));
 }
 
-const root = new URL("../", import.meta.url).pathname;
+const root = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(root, "public/data/daily");
 const indexPath = join(root, "public/data/index.json");
 const payloads = new Map();

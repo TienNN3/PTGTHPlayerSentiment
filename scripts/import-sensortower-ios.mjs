@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
@@ -143,7 +144,7 @@ for (const [index, row] of rows.entries()) {
   if (!duplicate) byDate.get(row.Date).push(item);
 }
 
-const projectRoot = new URL("../", import.meta.url).pathname;
+const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 const dailyDir = join(projectRoot, "public/data/daily");
 await mkdir(dailyDir, { recursive: true });
 const sortedDates = [...byDate.keys()].sort();

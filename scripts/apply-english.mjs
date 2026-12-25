@@ -1,6 +1,7 @@
 // Áp bản dịch tiếng Anh của phản hồi vào dữ liệu theo ngày (chế độ EN của dashboard).
 // Đầu vào: một hoặc nhiều file JSON { "<item id>": { "text": "...", "summary": "..." } }.
 // Chỉ ghi text_en / summary_en; text_vn, summary_vn và nguyên văn tiếng Thái giữ nguyên.
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -8,7 +9,7 @@ const inputs = process.argv.slice(2);
 if (!inputs.length) throw new Error("Usage: node scripts/apply-english.mjs <english.json> [...]");
 const english = {};
 for (const path of inputs) Object.assign(english, JSON.parse(await readFile(path, "utf8")));
-const dailyDir = new URL("../public/data/daily/", import.meta.url).pathname;
+const dailyDir = fileURLToPath(new URL("../public/data/daily/", import.meta.url));
 let applied = 0;
 for (const file of (await readdir(dailyDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name))) {
   const path = join(dailyDir, file);

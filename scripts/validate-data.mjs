@@ -1,7 +1,8 @@
+import { fileURLToPath } from "node:url";
 import { readdir, readFile } from "node:fs/promises";
 import { join } from "node:path";
 
-const dataDir = new URL("../public/data/", import.meta.url).pathname;
+const dataDir = fileURLToPath(new URL("../public/data/", import.meta.url));
 const errors = [];
 const parse = async (path) => {
   try { return JSON.parse(await readFile(path, "utf8")); }

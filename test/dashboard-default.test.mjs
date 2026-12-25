@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
@@ -223,7 +224,7 @@ test("keeps out-of-scope feedback such as unofficial APK errors out of the actio
 
 test("checks for missing collection days before each daily run", async () => {
   const { execFileSync } = await import("node:child_process");
-  const out = JSON.parse(execFileSync(process.execPath, [new URL("../scripts/check-gaps.mjs", import.meta.url).pathname, "14", "--json"], { encoding: "utf8" }));
+  const out = JSON.parse(execFileSync(process.execPath, [fileURLToPath(new URL("../scripts/check-gaps.mjs", import.meta.url)), "14", "--json"], { encoding: "utf8" }));
   assert.equal(out.rows.length, 14);
   assert.equal(out.todo.at(-1), out.target, "the target day is always collected last");
   for (const row of out.rows) if (!row.has_run || !row.community_feedback) assert.ok(out.todo.includes(row.date), `${row.date} must be re-collected`);
@@ -240,7 +241,7 @@ test("parses a LINE OpenChat export into masked, deduplicated chat items", async
     "2026.11.14 Saturday", "12:01 bunny ply 🐰. joined the chat.", "12:02 bunny ply 🐰. Stickers", "12:03 bunny ply 🐰. สวัสดีค่ะ",
     "12:04 bunny ply 🐰. ขาดทอง1ใบ", "12:05 bunny ply 🐰. ชุดแรก", "12:30 Unknown เว็บเติมล่ม", "ค้างเข้าไม่ได้เลย", "12:31 Unknown unsent a message."
   ].join("\n"));
-  execFileSync(process.execPath, [new URL("../scripts/parse-line.mjs", import.meta.url).pathname, `${dir}/chat.txt`, dir]);
+  execFileSync(process.execPath, [fileURLToPath(new URL("../scripts/parse-line.mjs", import.meta.url)), `${dir}/chat.txt`, dir]);
   const items = JSON.parse(await readFile(`${dir}/line-candidates.json`, "utf8"));
   assert.equal(items.length, 2);
   assert.equal(items[0].author_masked, "b***");

@@ -1,6 +1,7 @@
 // Áp bản dịch tiếng Việt theo ngữ cảnh (theo docs/translation-guide.md) vào dữ liệu theo ngày.
 // Đầu vào: một hoặc nhiều file JSON { "<item id>": "<bản dịch>" }. Nguyên văn không đổi;
 // bản dịch trước đó được giữ một lần trong text_vn_machine để đối chiếu.
+import { fileURLToPath } from "node:url";
 import { readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -8,7 +9,7 @@ const inputs = process.argv.slice(2);
 if (!inputs.length) throw new Error("Usage: node scripts/apply-translations.mjs <translations.json> [...]");
 const translations = {};
 for (const path of inputs) Object.assign(translations, JSON.parse(await readFile(path, "utf8")));
-const dailyDir = new URL("../public/data/daily/", import.meta.url).pathname;
+const dailyDir = fileURLToPath(new URL("../public/data/daily/", import.meta.url));
 let applied = 0;
 for (const file of (await readdir(dailyDir)).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name))) {
   const path = join(dailyDir, file);

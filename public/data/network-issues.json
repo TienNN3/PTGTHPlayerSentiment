@@ -1,12 +1,41 @@
 {
-  "generated_at": "2026-12-26T03:07:19.023Z",
+  "generated_at": "2026-12-26T23:41:00.662Z",
   "coverage": {
     "first_date": "2023-01-19",
-    "last_date": "2026-12-25",
-    "scanned_items": 7956
+    "last_date": "2026-12-26",
+    "scanned_items": 7989
   },
-  "count": 64,
+  "count": 65,
   "items": [
+    {
+      "date": "2026-12-26",
+      "id": "facebook-1d63a13aafb8ec7d",
+      "source": "Facebook Group",
+      "community": "Facebook Group · playtogetherth",
+      "link": "https://www.facebook.com/groups/playtogetherth/posts/29500719892872477/?comment_id=29553624540915345",
+      "author_masked": "A***",
+      "content_kind": "comment",
+      "date_basis": "published_at",
+      "text_th": "ย้ายเรียบร้อยแล้ว แต่ตัวเกมมันหน่วงๆ ปกติไหม",
+      "text_vn": "Chuyển xong rồi ạ, nhưng game cứ bị giật trễ, vậy có bình thường không?",
+      "text_en": "I've finished transferring, but the game feels laggy — is that normal?",
+      "summary_vn": "Người chơi chuyển tài khoản xong thấy game bị giật trễ.",
+      "summary_en": "A player finds the game laggy after transferring.",
+      "sentiment": "Negative",
+      "intent": "performance",
+      "keywords": [
+        "chuyển tài khoản vng",
+        "lag"
+      ],
+      "network_issue": {
+        "network": "unspecified",
+        "symptom": "lag",
+        "carrier": null,
+        "context_vn": "sau khi chuyển sang bản VNG",
+        "note_vn": "Game giật trễ sau khi chuyển tài khoản",
+        "note_en": "Game lags after account transfer"
+      }
+    },
     {
       "date": "2026-12-19",
       "id": "facebook-90de25a98da7d6c6",

@@ -1,0 +1,162 @@
+{
+  "target_date": "2026-12-25",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-26T03:07:17.878Z",
+  "status": "partial",
+  "added_feedback": 43,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 25/12/2026: thêm 43 phản hồi — Facebook group 37, fanpage 1, YouTube 3, TikTok 2. Nổi bật: câu cá bị đứt dây, hỏi chỉ số cần câu, chúc Giáng sinh, than gacha đắt và đen. TikTok bị chặn giữa lượt nên thiếu dữ liệu; 4 group riêng tư chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook: rating/review store do người dùng tự nhập tay."
+  },
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 29,
+      "detail": "Lượt 26/12: New posts + Recent activity (giờ từ creation_time/created_time), mở các bài có bình luận ngày 25/12. Bỏ bài/bình luận staff, cảm ơn suông, chỉ ảnh/emoji, link trơn."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Group chợ; lượt 26/12: Recent activity, tin rao shop ngày 25/12."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Group chính thức; lượt 26/12: Recent activity, 1 bài và 2 bình luận của người chơi ngày 25/12; bỏ nội dung staff."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 26/12 (bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16K thành viên; vẫn hiện \"Join group\" → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư; yêu cầu tham gia vẫn chờ duyệt (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Lượt 26/12: Recent activity, tin rao shop ngày 25/12; bỏ bài tuyển người tham gia nghiên cứu (quảng cáo)."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư; yêu cầu tham gia vẫn chờ duyệt (\"Cancel request\")."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 26/12: bài mới nhất vẫn 29/11, không có bài/bình luận ngày 25/12."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Group trao đổi thẻ; lượt 26/12: Recent activity, 1 bài đổi thẻ ngày 25/12."
+    },
+    {
+      "key": "Facebook Group · 783603726677761",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Mới phát hiện 26/12: group riêng tư ~2,0K thành viên, có bài mới trong ngày → cần người dùng bấm tham gia."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 26/12: xem số bình luận các bài 14–25/12 và mở các bài/reel 25/12 và một số bài cũ có bình luận; 1 bình luận người dùng có chữ ngày 25/12."
+    },
+    {
+      "key": "LINE OpenChat · Play Together Thailand",
+      "status": "skipped",
+      "added_feedback": 0,
+      "detail": "Nhập tay từ file người dùng gửi; lượt chạy không mở LINE."
+    },
+    {
+      "key": "YouTube",
+      "status": "collected",
+      "added_feedback": 3,
+      "detail": "Lượt 26/12: RSS 23 kênh đang theo dõi + kênh chính thức + 7 từ khoá (lọc tuần); đọc bình luận 25 video từ 18/12. 2 video creator ngày 25/12 (Rubycia, Teddy)."
+    },
+    {
+      "key": "TikTok",
+      "status": "blocked",
+      "added_feedback": 2,
+      "detail": "Lượt 26/12: quét được 62 hồ sơ creator + kênh chính thức + 6 hashtag, sau đó TikTok trả \"Access Denied\" khi lấy bình luận/mô tả; một lúc sau mở lại được, chỉ đọc bình luận vài video qua giao diện (một số video không tải được). Dữ liệu TikTok ngày 25/12 CHƯA ĐẦY ĐỦ, nên chạy bù."
+    }
+  ],
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 37,
+      "Facebook Fanpage": 1,
+      "YouTube": 3,
+      "TikTok": 2
+    },
+    "by_community": {
+      "Facebook Group · playtogetherth": 29,
+      "Facebook Group · 1772363333745643": 3,
+      "Facebook Group · 493177613552238": 1,
+      "Facebook Group · 815754622673816": 2,
+      "Facebook Group · 473704433937505": 2,
+      "Facebook Fanpage · @playtogetherthailandofficial": 1,
+      "YouTube": 3,
+      "TikTok": 2
+    },
+    "by_kind": {
+      "post": 16,
+      "comment": 25,
+      "video": 2
+    },
+    "by_sentiment": {
+      "Positive": 8,
+      "Neutral": 24,
+      "Negative": 8,
+      "Mixed": 3
+    }
+  },
+  "discovery": {
+    "queries": [
+      "facebook groups: \"Play Together Thailand\", \"เพลย์ทูเก็ตเตอร์\", \"ซื้อขาย play together\"",
+      "youtube (lọc tuần): 7 từ khoá — không có kênh Thái mới về Play Together",
+      "tiktok: hashtag #playtogethervng, #playtogetherth, #เพลย์ทูเก็ตเตอร์, #ptgcreatorth, #playtogethervngthailand, #ptgth — chưa xác minh được creator mới vì TikTok chặn lấy mô tả",
+      "look-alike: chưa làm được vì TikTok chặn"
+    ],
+    "added": [
+      {
+        "type": "group",
+        "id": "783603726677761",
+        "name": "Drama Together : Play Together Thailand Community",
+        "status": "discovered",
+        "evidence": "riêng tư, ~2,0K thành viên, có bài mới 26/12"
+      }
+    ],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [],
+    "needs_user_action": [
+      "Tham gia group riêng tư Drama Together: https://www.facebook.com/groups/783603726677761/",
+      "Tham gia group riêng tư: https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/",
+      "Kiểm tra lại link TikTok @algamestar (không còn tài khoản)",
+      "Chạy bù TikTok ngày 25/12"
+    ]
+  }
+}

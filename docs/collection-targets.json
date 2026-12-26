@@ -1,6 +1,6 @@
 {
   "note": "Danh sách kênh/creator và từ khoá tìm kiếm cho lượt thu thập hằng ngày. Lượt chạy được phép bổ sung bằng scripts/add-source.mjs; không xoá mục cũ (đổi status thay vì xoá). Group/fanpage Facebook nằm trong public/data/sources.json.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "discovery_queries": {
     "facebook_groups": [
       "Play Together Thailand",
@@ -46,8 +46,8 @@
       "source": "seed",
       "handle": "@ThePigpanter",
       "list": "user_added",
-      "last_checked": "2026-12-24",
-      "last_pt_video": "2026-12-17"
+      "last_checked": "2026-12-25",
+      "last_pt_video": "2026-12-25"
     },
     {
       "id": "UCGoL2q1h7J30hnmoWK3AdjQ",
@@ -55,7 +55,7 @@
       "status": "active",
       "added": "2026-10-13",
       "source": "seed",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-11"
     },
     {
@@ -83,7 +83,7 @@
       "added": "2026-10-13",
       "source": "seed",
       "note": "Kích hoạt lại 29/11/2026: livestream Play Together tiếng Thái 28/11 (RTbwIiqkmEk) và 24/10; trước đó: Video PTG mới nhất 27/09/2026 (>30 ngày; video gần đây là Coral Island/Undertale/Genshin); chuyển inactive 13/11",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-28"
     },
     {
@@ -111,7 +111,7 @@
       "added": "2026-11-13",
       "source": "discovery",
       "note": "Live sHlc02Bl4lo (12/11/2026, ~10.8K lượt xem) tiếng Thái chơi Play Together VNG; streamer được PTVNG mời (chiến dịch 5 streamer/5 ngày), xem lại sau chiến dịch",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-17"
     },
     {
@@ -133,7 +133,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCyBXh03YgZyAKppUgVlrlFw",
@@ -144,7 +144,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCCu-YpP8A5yyoRpl4cp44fQ",
@@ -177,7 +177,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCGuRqCzH3WhGclCkyw5Qkkw",
@@ -188,7 +188,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCXlXEBmye29QiMBDj8lW2GA",
@@ -199,7 +199,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCTfiJL2IEprECVkfWzCoNDA",
@@ -210,7 +210,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCWaaM6npywYPb774lETSC5g",
@@ -221,7 +221,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCB5GdRZPGh2laHHIaiDfDow",
@@ -243,7 +243,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCQNwnYjN1BThx3ApquF6ShA",
@@ -254,7 +254,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCOlrxEtT3HYVfTLOyt567fQ",
@@ -276,7 +276,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Kênh YouTube của creator trong danh sách Play Together Creators 2026-2027",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCBS4YwTYBMdSWoxTdUYehqg",
@@ -307,8 +307,8 @@
       "added": "2026-11-21",
       "source": "discovery",
       "note": "Phát hiện 2026-11-20 qua tìm kiếm YouTube 'play together vng ไทย'/'เพลย์ทูเก็ตเตอร์'; creator Thái #PTGCreator đăng video PT gần như mỗi ngày (cv7mDMRLVCE 20/11 mở thú cưng Baby Gelakius, bhMVlh5cZ4s nhiệm vụ Siam Town)",
-      "last_checked": "2026-12-24",
-      "last_pt_video": "2026-12-22"
+      "last_checked": "2026-12-25",
+      "last_pt_video": "2026-12-25"
     },
     {
       "id": "UC5zGJZpxeZPFcds5gFcDE7Q",
@@ -317,7 +317,7 @@
       "added": "2026-11-21",
       "source": "discovery",
       "note": "Look-alike: kênh YouTube của creator TikTok zbing_z (creator game Thái lớn, giống hồ sơ creator_list_2026); livestream PT 3sIcUM7wEPY 'ช่วยพี่แป้งหารถตุ๊กๆ' ~14/11; phần lớn video là game kinh dị/Roblox",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "id": "UCA_H1wNc1539GaY1xjtO2Fw",
@@ -326,7 +326,7 @@
       "added": "2026-12-19",
       "source": "discovery",
       "note": "Phát hiện 19/12 qua tìm kiếm YouTube 'play together คริสต์มาส': Shorts E1SmsGc8DBY 'Play Together VNG ต้อนรับวันคริสต์มาส…' 20:54 18/12 (997 view); creator Sims 4 người Thái (EA Creator Network), look-alike nhóm creator game xã hội",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-18"
     },
     {
@@ -336,7 +336,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua tìm kiếm YouTube 'play together ไทย'; short tiếng Thái SQ03Q8B5OOM ngày 23/12 về Giáng sinh trong Play Together VNG",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -346,7 +346,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua tìm kiếm YouTube; short tiếng Thái u6wbCcHBuZU ngày 23/12 (chụp ảnh Giáng sinh); look-alike cùng đợt video Giáng sinh với ranyagaming.th",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -356,7 +356,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua tìm kiếm YouTube; short tiếng Thái MjD837EKdBc ngày 22/12; kênh chính thức cũng đăng video 'พี่จุ๊บแจง' 22/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-22"
     },
     {
@@ -366,7 +366,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Kênh YouTube của creator TikTok ranyagaming.th (đã theo dõi); short tiếng Thái WCxah05AlWs ngày 22/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-22"
     },
     {
@@ -376,7 +376,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua tìm kiếm YouTube 'play together คริสต์มาส'; short tiếng Thái XpilYKW9Qe8 ngày 21/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-21"
     },
     {
@@ -386,7 +386,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua tìm kiếm YouTube; short tiếng Thái gSdVMH_HvTA ngày 23/12; fanpage chính thức giới thiệu livestream 20/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     }
   ],
@@ -404,7 +404,7 @@
       "status": "active",
       "added": "2026-10-14",
       "source": "seed",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-17"
     },
     {
@@ -412,7 +412,7 @@
       "status": "active",
       "added": "2026-10-14",
       "source": "seed",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-10"
     },
     {
@@ -421,7 +421,7 @@
       "added": "2026-11-11",
       "source": "discovery",
       "note": "Video 7706406953941093684 (10/11/2026) tiếng Thái câu cá Play Together, #PTGCREATORTH; phát hiện qua tìm kiếm 'play together ไทย'",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -433,7 +433,7 @@
       "list": "creator_list_2026",
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@baitoeihom_taiyang/video/7671517428123241746",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -445,7 +445,7 @@
       "list": "creator_list_2026",
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@baitoeihom_46/video/7672330549964360968",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -454,7 +454,7 @@
       "added": "2026-11-11",
       "source": "discovery",
       "note": "Video 7706493744840789266 (10/11/2026) tiếng Thái 'เกมสนุก' Play Together, #PTGCREATORTH; creator gaming lớn (~2.2M), cần xem có tiếp tục làm PTG",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -463,7 +463,7 @@
       "added": "2026-11-12",
       "source": "discovery",
       "note": "Video 7706890957093883144 (11/11/2026) tiếng Thái: câu cá cầu vồng không được nên làm nhân viên khách sạn 1 ngày, #PTGCREATORTH; creator game Thái ~19.9K follower",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-11"
     },
     {
@@ -475,7 +475,7 @@
       "list": "creator_list_2026",
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@nikky2288n8/video/7671649770942909717",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-11"
     },
     {
@@ -487,7 +487,7 @@
       "list": "creator_list_2026",
       "main_game": "Roblox",
       "pt_video": "https://www.tiktok.com/@tiktokpoomjaii/video/7675416447056760082",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-12"
     },
     {
@@ -499,7 +499,7 @@
       "list": "creator_list_2026",
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@jasminniiiz.jsmz/video/7671584012296539410",
-      "last_checked": "2026-12-23",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -508,8 +508,8 @@
       "added": "2026-11-13",
       "source": "discovery",
       "note": "Video 7705668470498659604 (08/11/2026) Play Together #playtogethetTH; TikTok của Teddy Chanelplay (kênh YouTube đang theo dõi)",
-      "last_checked": "2026-12-24",
-      "last_pt_video": "2026-12-17"
+      "last_checked": "2026-12-25",
+      "last_pt_video": "2026-12-25"
     },
     {
       "handle": "7878dada",
@@ -518,7 +518,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing)",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "_natza",
@@ -529,7 +529,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@_natza/video/7671840862065773845",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "al7start",
@@ -540,7 +540,7 @@
       "main_game": "khác",
       "pt_video": "https://www.tiktok.com/@al7start/video/7673841014381088021",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-11"
     },
     {
@@ -551,7 +551,7 @@
       "list": "creator_list_2026",
       "main_game": "Roblox",
       "pt_video": "https://www.tiktok.com/@algamestar/video/7675683371850140949",
-      "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
+      "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP 26/12: trang báo không tìm thấy tài khoản, cần kiểm tra lại link.",
       "last_checked": "2026-12-20",
       "last_pt_video": "2026-11-11"
     },
@@ -594,7 +594,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing)",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-11"
     },
     {
@@ -637,7 +637,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@bankner.72/video/7673846519514025224",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "barfibnhqhu",
@@ -648,7 +648,7 @@
       "main_game": "khác",
       "pt_video": "https://www.tiktok.com/@barfibnhqhu/video/7671889409561611527",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "bennyychannel",
@@ -657,7 +657,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing)",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "bestsu_tt",
@@ -668,7 +668,7 @@
       "main_game": "Roblox",
       "pt_video": "https://www.tiktok.com/@bestsu_tt/video/7679503270859083029",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-08-30"
     },
     {
@@ -971,7 +971,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@lilith_taiyang/video/7672045686380186901",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-20"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "lopad888",
@@ -1101,7 +1101,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@mookke3/video/7672216030499966229",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-30"
     },
     {
@@ -1149,7 +1149,7 @@
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@nneko_000/video/7671854702023265557",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-10"
     },
     {
@@ -1211,7 +1211,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@panaraii_taiyang/video/7671666554232196372",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-12"
     },
     {
@@ -1223,7 +1223,7 @@
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@peang_taiyang/video/7671559255899606292",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-14"
     },
     {
@@ -1235,7 +1235,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@phoenix.s56/video/7673055929578917137",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-28"
     },
     {
@@ -1269,7 +1269,7 @@
       "main_game": "Roblox",
       "pt_video": "https://www.tiktok.com/@ppdog01/video/7676139912042728725",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-19"
     },
     {
@@ -1292,7 +1292,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@ro8ios/video/7679465966765411602",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-11"
     },
     {
@@ -1305,7 +1305,7 @@
       "pt_video": "https://www.tiktok.com/@ropad_888/video/7679467938956545288",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
       "last_pt_video": "2026-11-12",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "saima.baloch1993",
@@ -1345,7 +1345,7 @@
       "list": "creator_list_2026",
       "main_game": "game cạnh tranh",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-22"
     },
     {
@@ -1357,7 +1357,7 @@
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@supojzall/video/7671830519721512200",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-12"
     },
     {
@@ -1393,7 +1393,7 @@
       "main_game": "Free Fire",
       "pt_video": "https://www.tiktok.com/@tonklatv/video/7672703193314250002",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "ukpkx7",
@@ -1403,7 +1403,7 @@
       "list": "creator_list_2026",
       "pt_video": "https://www.tiktok.com/@ukpkx7/video/7677991729861070100",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "user68169670429261",
@@ -1414,7 +1414,7 @@
       "main_game": "RoV",
       "pt_video": "https://www.tiktok.com/@user68169670429261/video/7674637734719409415",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "wrd_pj",
@@ -1423,7 +1423,7 @@
       "source": "creator_list_2026",
       "list": "creator_list_2026",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing)",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "yogapradika",
@@ -1433,7 +1433,7 @@
       "list": "creator_list_2026",
       "pt_video": "https://www.tiktok.com/@yogapradika/video/7672007658227961095",
       "note": "Creator trong danh sách Play Together Creators 2026-2027 (đội marketing); làm video Play Together trong GIP",
-      "last_checked": "2026-12-19"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "yt.rem.ff",
@@ -1463,7 +1463,7 @@
       "source": "discovery",
       "note": "look-alike của nhóm creator_list_2026 (cùng chiến dịch #PTGCREATORTH, ví dụ cake_328/ndpp_124); video 7706780115379866898 (11/11/2026) tiếng Thái 'มาสนุกกันกับเกมน่ารักๆแบบนี้' về Play Together VNG; ~748K follower; phát hiện 13/11 qua tìm kiếm 'PTGCREATORTH เกมสนุก'",
       "last_pt_video": "2026-11-20",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "du_dul1_taiyang",
@@ -1472,7 +1472,7 @@
       "source": "discovery",
       "note": "look-alike của chuka_taiyang/lilith_taiyang (cùng Taiyang Media); video 7706526424781327622 (10/11/2026) tiếng Thái giới thiệu Play Together VNG; ~877K follower; phát hiện 13/11 qua tìm kiếm 'เพลย์ทูเก็ตเตอร์'",
       "last_pt_video": "2026-11-17",
-      "last_checked": "2026-12-24"
+      "last_checked": "2026-12-25"
     },
     {
       "handle": "psalmonsm",
@@ -1480,7 +1480,7 @@
       "added": "2026-11-14",
       "source": "discovery",
       "note": "Phát hiện 14/11 qua tìm kiếm 'play together vng ตุ๊กตุ๊ก' (hashtag game + Play Together, cách tìm look-alike); video 7707588268036017409 (18:00 13/11/2026) tiếng Thái về sự kiện xe tuk tuk Play Together VNG, ~63.7K lượt xem; ~150K follower (แซลมอนขยี้ใจ)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-17"
     },
     {
@@ -1489,7 +1489,7 @@
       "added": "2026-11-14",
       "source": "discovery",
       "note": "Phát hiện 14/11 qua tìm kiếm 'play together vng ตุ๊กตุ๊ก'; video 7706425269795507457 (10/11/2026) 'ตุ๊กตุ๊กไทยมาแล้ว' #PTGCREATORTH; AnTiger, creator Thái lồng tiếng/stream game, ~241K follower; look-alike nhóm creator_list_2026 (cùng chiến dịch #PTGCREATORTH)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-13"
     },
     {
@@ -1498,7 +1498,7 @@
       "added": "2026-11-14",
       "source": "discovery",
       "note": "Phát hiện 14/11 cùng lúc an_kanlaya1 (tài khoản phụ 'แอนไทเกอร์'); video 7706426674019044626 (10/11/2026) 'ความเป็นไทยในเกมมาแล้ว' #PTGCREATORTH; ~11.3K follower",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-13"
     },
     {
@@ -1507,7 +1507,7 @@
       "added": "2026-11-16",
       "source": "discovery",
       "note": "Phát hiện 2026-11-15 (lượt 16/11) qua tìm kiếm 'play together vng ตุ๊กตุ๊ก'; look-alike nhóm creator_list_2026 (creator game Thái, chủ yếu Gangstar Mirage City/Free Fire, ~626 follower); video PT 7707310920044645638 ngày 12/11 'รับตุ๊กตุ๊กฟรี' #PTGCREATORTH",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-12"
     },
     {
@@ -1516,7 +1516,7 @@
       "added": "2026-11-20",
       "source": "discovery",
       "note": "Phát hiện 2026-11-19 (lượt 20/11) qua tìm kiếm 'play together vng ไทย'; creator game Thái lớn (Zbing z.), look-alike nhóm creator_list_2026; video PT 7709705562094619911 ngày 19/11 'ใครอยากเที่ยวชิลๆ และซิ่งรถตุ๊กตุ๊ก…' (hợp tác có trả phí, chiến dịch tuk-tuk)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-19"
     },
     {
@@ -1525,7 +1525,7 @@
       "added": "2026-11-20",
       "source": "discovery",
       "note": "Phát hiện 2026-11-19 qua tìm kiếm 'play together vng ไทย'; creator game Thái (RanyaGaming); video PT 7709066962520902932 ngày 17/11 về nhiệm vụ 30 điểm mở khoá xe tuk-tuk (hợp tác có trả phí)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-22"
     },
     {
@@ -1534,7 +1534,7 @@
       "added": "2026-11-20",
       "source": "discovery",
       "note": "Phát hiện 2026-11-19 qua tìm kiếm 'play together vng ไทย'; video PT 7709070307708947732 ngày 17/11 'มาทำกิจกรรมชมรมตัวตึงสยามทาวน์ ปลดล็อกรถตุ๊กตุ๊ก…'",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-17"
     },
     {
@@ -1543,7 +1543,7 @@
       "added": "2026-11-20",
       "source": "discovery",
       "note": "Phát hiện 2026-11-19 qua tìm kiếm 'play together vng ไทย'; video PT 7708714759184616725 ngày 16/11 'ขี้เกียจเดิน เลยต้องไปไถรถตุ๊กตุ๊ก' (~6K lượt xem)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-17"
     },
     {
@@ -1552,7 +1552,7 @@
       "added": "2026-11-21",
       "source": "discovery",
       "note": "Look-alike của zbing_z (creator Thái ~738K follower, nội dung đời sống/gaming); video PT 7709837232307260692 ngày 19/11 'นี่ฉันอยากซิ่งรถตุ๊กตุ๊กหรือนี่' (hợp tác chiến dịch tuk-tuk)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-19"
     },
     {
@@ -1561,7 +1561,7 @@
       "added": "2026-11-21",
       "source": "discovery",
       "note": "Look-alike nhóm creator Roblox (creator Thái ~892K follower, chủ yếu Roblox); video PT 7709464388050226453 ngày 18/11 'เดินมันเหนื่อย มานั่งรถตุ๊กตุ๊กไปกับผองเพื่อนกันดีกว่า'",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-02"
     },
     {
@@ -1570,7 +1570,7 @@
       "added": "2026-11-22",
       "source": "discovery",
       "note": "Phát hiện 22/11/2026: video 7710746148507798805 (22/11) #PTGCREATORTH #PLAYTOGETHERVNG; creator Free Fire Thái ~694K follower — look-alike nhóm creator Free Fire (lungtop_taiyang, k2j999zx) trong creator_list_2026",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-22"
     },
     {
@@ -1579,7 +1579,7 @@
       "added": "2026-11-23",
       "source": "discovery",
       "note": "Phát hiện 23/11/2026 (lượt D=22/11): look-alike nhóm creator Roblox (ppdog01, irondaisyyy) — creator Thái ~1.4M follower, chủ yếu Roblox/đời sống; video PT 7709091272371473685 ngày 17/11 'เป็นคนขี้อาย @Play Together VNG Thailand #PlayTogether' (~115.8K like), tìm thấy qua tìm kiếm TikTok 'play together vng ไทย'",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-24"
     },
     {
@@ -1588,7 +1588,7 @@
       "added": "2026-12-03",
       "source": "discovery",
       "note": "look-alike của @oatleraengja / @whitekey19 (creator Free Fire cùng chiến dịch #ตกปลากับPlayTogether #PTGCREATORTH); video bằng chứng 15/11/2026 'เด็กใต้เขาตกปลากันเก่งทั้งนั้นนะ...' #PLAYTOGETHERVNG #PTGCREATORTH; ~1.5M follower, game chính Free Fire; phát hiện 03/12 qua tìm kiếm TikTok 'play together ตกปลา'",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-15",
       "main_game": "Free Fire"
     },
@@ -1598,7 +1598,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua #playtogetherth; look-alike của ranyagaming.th; video tiếng Thái 7722437166961380629 ngày 23/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1607,7 +1607,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "TikTok của kênh YouTube Gameja_review; look-alike của stagflationtv; video tiếng Thái 7722432282048613652 ngày 23/12",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1616,7 +1616,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "Phát hiện 24/12 qua #playtogetherth; video tiếng Thái 7720961001683733780 ngày 19/12 về sự kiện Giáng sinh (125K lượt xem)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-19"
     },
     {
@@ -1625,7 +1625,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "look-alike chiến dịch #playtogethervngthailand; video PT tiếng Thái 23/12, 287 like / 116 bình luận",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1634,7 +1634,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "creator ใจร้าว, kênh YouTube cùng tên đã theo dõi; video PT tiếng Thái 23/12, 19.7K view",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1643,7 +1643,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "video PT tiếng Thái 23/12 tag @Play Together VNG Thailand, 126 like",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1652,7 +1652,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "cozy game creator; video PT tiếng Thái 23/12, 4.3K view",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1661,7 +1661,7 @@
       "added": "2026-12-24",
       "source": "discovery",
       "note": "video PT tiếng Thái 23/12, 3.7K view",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-23"
     },
     {
@@ -1670,7 +1670,7 @@
       "added": "2026-12-25",
       "source": "discovery",
       "note": "7721688319721082113 21/12 tổng hợp 2 sự kiện Giáng sinh; look-alike cùng đợt video với jairaw007",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-21"
     },
     {
@@ -1679,7 +1679,7 @@
       "added": "2026-12-25",
       "source": "discovery",
       "note": "7720641366664957192 18/12 sự kiện Giáng sinh; đã theo dõi kênh YouTube Chalandear",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-12-18"
     },
     {
@@ -1688,7 +1688,7 @@
       "added": "2026-12-25",
       "source": "discovery",
       "note": "video PT 25/11 #PTGCREATORTH; look-alike nhóm creator Free Fire (creator_list_2026)",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_pt_video": "2026-11-25"
     }
   ],

@@ -1,0 +1,243 @@
+{
+  "target_date": "2026-12-29",
+  "time_zone": "Asia/Bangkok",
+  "checked_at": "2026-12-29T23:26:35.536Z",
+  "status": "partial",
+  "added_feedback": 87,
+  "added_ratings": 0,
+  "collection_complete": false,
+  "summary_vn": "Ngày 29/12/2026: thêm 87 phản hồi — Facebook group 86, TikTok 1; YouTube và fanpage không có nội dung mới. Nổi bật: săn cỏ 4 lá và sinh vật sự kiện rất khó ra (nhất là con vàng), người chơi vào bản VNG bị bắt tạo nhân vật mới (có người lấy lại được bằng đăng nhập email). 4 group riêng tư chưa vào được. Sensor Tower bỏ qua theo runbook.",
+  "sensor_tower": {
+    "status": "skipped",
+    "note": "Bỏ qua theo runbook: rating/review store do người dùng tự nhập tay."
+  },
+  "sources": [
+    {
+      "key": "Facebook Group · playtogetherth",
+      "status": "collected",
+      "added_feedback": 71,
+      "detail": "Lượt 30/12: cuộn New posts và Recent activity, mở các bài gần đây lấy bình luận hiển thị (giờ lấy từ creation_time/created_time). Bỏ bài chính thức, quảng cáo ngoài game, lời cảm ơn/emoji/chỉ tag tên; không mở hết chuỗi trả lời."
+    },
+    {
+      "key": "Facebook Group · 815754622673816",
+      "status": "collected",
+      "added_feedback": 11,
+      "detail": "Group chợ; lượt 30/12: tin rao và hỏi đáp tài khoản VNG ngày 29/12."
+    },
+    {
+      "key": "Facebook Group · 1772363333745643",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Group chính thức; lượt 30/12: ngày 29/12 chỉ có bài của ban quản trị (không tính), không có phản hồi người chơi mới."
+    },
+    {
+      "key": "Facebook Group · 562362538882428",
+      "status": "checked",
+      "added_feedback": 0,
+      "detail": "Không mở lại 30/12 (bài mới nhất 14/03/2023); giữ inactive."
+    },
+    {
+      "key": "Facebook Group · 3252260471541104",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư 16K thành viên; chưa là thành viên → cần người dùng tự tham gia."
+    },
+    {
+      "key": "Facebook Group · 356675609124267",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư; chưa vào được (chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 473704433937505",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Lượt 30/12: tin rao shop và câu hỏi tài khoản ngày 29/12."
+    },
+    {
+      "key": "Facebook Group · 847315523442353",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư; chưa vào được (chờ duyệt)."
+    },
+    {
+      "key": "Facebook Group · 253674809721451",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 30/12: không có bài/bình luận ngày 29/12 (bài mới nhất 29/11)."
+    },
+    {
+      "key": "Facebook Group · 493177613552238",
+      "status": "collected",
+      "added_feedback": 2,
+      "detail": "Group trao đổi thẻ; lượt 30/12: bài tìm thẻ và bình luận trao đổi ngày 29/12."
+    },
+    {
+      "key": "Facebook Group · 783603726677761",
+      "status": "blocked",
+      "added_feedback": 0,
+      "detail": "Group riêng tư ~2,0K thành viên; vẫn chưa tham gia."
+    },
+    {
+      "key": "Facebook Fanpage · @playtogetherthailandofficial",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 30/12: mở các bài gần đây, không thấy bình luận người dùng ngày 29/12."
+    },
+    {
+      "key": "LINE OpenChat · Play Together Thailand",
+      "status": "skipped",
+      "added_feedback": 0,
+      "detail": "Nhập tay từ file người dùng gửi; lượt chạy không mở LINE."
+    },
+    {
+      "key": "YouTube",
+      "status": "no_new",
+      "added_feedback": 0,
+      "detail": "Lượt 30/12: RSS 23 kênh đang theo dõi + kênh chính thức + tìm theo từ khoá/hashtag; không có video tiếng Thái mới ngày 29/12 và không có bình luận mới chưa lưu."
+    },
+    {
+      "key": "TikTok",
+      "status": "collected",
+      "added_feedback": 1,
+      "detail": "Lượt 30/12: quét trang nhúng 58 creator + kênh chính thức; không creator theo dõi nào có video Play Together ngày 29/12; đọc bình luận các video Play Together gần đây, lấy bình luận tiếng Thái ngày 29/12."
+    }
+  ],
+  "new_feedback": {
+    "by_source": {
+      "Facebook Group": 86,
+      "TikTok": 1
+    },
+    "by_community": {
+      "Facebook Group · 473704433937505": 2,
+      "Facebook Group · 815754622673816": 11,
+      "Facebook Group · 493177613552238": 2,
+      "Facebook Group · playtogetherth": 71,
+      "TikTok": 1
+    },
+    "by_kind": {
+      "post": 24,
+      "comment": 63
+    },
+    "by_sentiment": {
+      "Neutral": 54,
+      "Negative": 21,
+      "Positive": 11,
+      "Mixed": 1
+    }
+  },
+  "discovery": {
+    "queries": [
+      "facebook groups: \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\"",
+      "youtube: \"play together\", \"play together ไทย\", \"เพลย์ทูเก็ตเตอร์\", \"play together vng\", #playtogethervng, #playtogetherth",
+      "tiktok: \"เพลย์ทูเก็ตเตอร์\", \"play together ไทย\", #playtogetherth",
+      "look-alike: chỉ qua tìm kiếm/hashtag; chưa xem mục tài khoản gợi ý của creator mẫu"
+    ],
+    "added": [],
+    "reactivated": [],
+    "inactivated": [],
+    "rejected": [
+      {
+        "type": "group",
+        "id": "950162762698279",
+        "reason": "Group Việt Nam xuất hiện khi tìm 'play together thailand', không phải cộng đồng Thái"
+      },
+      {
+        "type": "group",
+        "id": "1351192552232743",
+        "reason": "Group Việt Nam xuất hiện khi tìm 'play together thailand', không phải cộng đồng Thái"
+      },
+      {
+        "type": "group",
+        "id": "1036670764134463",
+        "reason": "Group Việt Nam xuất hiện khi tìm 'play together thailand', không phải cộng đồng Thái"
+      },
+      {
+        "type": "group",
+        "id": "533462228872347",
+        "reason": "Group Việt Nam xuất hiện khi tìm 'play together thailand', không phải cộng đồng Thái"
+      },
+      {
+        "type": "group",
+        "id": "563789229776822",
+        "reason": "Group Việt Nam xuất hiện khi tìm 'play together thailand', không phải cộng đồng Thái"
+      },
+      {
+        "type": "tiktok",
+        "id": "nghiane2802st",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "retrailatoi",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "playtgt20",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "liolionex",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "xuannhichan",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "bonplay01",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "tysnake_64",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "khanhlinh2773",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "thinhzukapro",
+        "reason": "Creator Việt Nam (caption tiếng Việt)"
+      },
+      {
+        "type": "tiktok",
+        "id": "geageagame",
+        "reason": "Nội dung tiếng Anh, không thuộc cộng đồng Thái"
+      },
+      {
+        "type": "tiktok",
+        "id": "raijiin_005",
+        "reason": "Creator Việt Nam/tiếng Anh"
+      },
+      {
+        "type": "tiktok",
+        "id": "pt.ribo",
+        "reason": "Creator Hàn Quốc"
+      },
+      {
+        "type": "tiktok",
+        "id": "nhatthunhat_05",
+        "reason": "Creator Việt Nam"
+      },
+      {
+        "type": "tiktok",
+        "id": "nguyenhosonvu1",
+        "reason": "Creator Việt Nam"
+      }
+    ],
+    "needs_user_action": [
+      "Tham gia group riêng tư Drama Together: https://www.facebook.com/groups/783603726677761/",
+      "Tham gia group riêng tư: https://www.facebook.com/groups/3252260471541104/",
+      "Chờ duyệt: https://www.facebook.com/groups/356675609124267/ và https://www.facebook.com/groups/847315523442353/",
+      "Kiểm tra lại handle TikTok algamestar (trang nhúng không đọc được)"
+    ]
+  }
+}
